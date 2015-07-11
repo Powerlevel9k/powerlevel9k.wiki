@@ -1,4 +1,4 @@
-#### Developers Guide
+#### Developers' Guide
 
 The theme has grown a lot lately, so I think a little explanation would be 
 helpful.
