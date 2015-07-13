@@ -1,8 +1,5 @@
 #### Developers' Guide
 
-The theme has grown a lot lately, so I think a little explanation would be 
-helpful.
-
 ##### Basic Knowledge
 
 Our main entry point are the `PROMPT` and `RPROMPT` variables, which are 
