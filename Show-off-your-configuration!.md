@@ -24,3 +24,16 @@ If you have a special configuration show it here!
 Used font is 13pt `SourceCodePro+Powerline+Awesome+Regular`.
 
 Used color scheme is: [Solarized Darcula](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Darcula.itermcolors)
+
+##### giladgo's configuration:
+
+![screen shot 2015-09-29 at 09 58 36](https://cloud.githubusercontent.com/assets/1915716/10157373/44017de4-6692-11e5-9c0f-0854eb882b8c.png)
+
+```
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context dir node_version vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(longstatus history time)
+POWERLEVEL9K_TIME_FORMAT="%D{%H:%M:%S %d/%m/%Y}"
+POWERLEVEL9K_NODE_VERSION_BACKGROUND='022'
+```
+
+The font is 16pt `Inconsolata for Powerline`, with the Solarized Dark color scheme.
