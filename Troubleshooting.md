@@ -23,7 +23,7 @@ terminal, which should yield `256`. If you see something different, try setting
 
 If the segment separators in your prompt are a different shade than the segments themselves, like this:
 
-![]()
+![](https://raw.githubusercontent.com/wiki/bhilburn/powerlevel9k/images/terminal.png)
 
 
 then the issue is your terminal emulator. This issue is most common in OSX's default `Terminal` application. If you are on OSX, you will need to use an alternative emulator, like [iTerm2](https://www.iterm2.com/) to see the proper colors.
