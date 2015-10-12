@@ -1,3 +1,7 @@
+### Wiki Home
+
+Welcome to the `powerlevel9k` wiki!
+
 * [[Install Instructions]]
 * [[Troubleshooting]]
 * [[Show Off Your Config]]
