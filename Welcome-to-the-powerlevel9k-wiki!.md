@@ -1,5 +1,3 @@
-## Welcome to the Powerlevel9k wiki!
-
 ### Index
 
 * [[Install Instructions]]
