@@ -1,6 +1,10 @@
 There are two steps to start using this theme:
 
 1. [Install the Powerlevel9k Theme](#step-1-install-powerlevel9k)
+ 1. [Vanilla ZSH Install](#option-1-install-for-vanilla-zsh)
+ 2. [Oh-My-ZSH Install](#option-2-install-for-oh-my-zsh)
+ 3. [Prezto Install](#option-3-install-for-prezto)
+ 4. [Antigen Install](#option-4-install-for-antigen)
 2. [Install Powerline-Patched Fonts](#step-2-install-powerline-fonts)
 
 To get the most out of Powerlevel9k, you need to install both the theme as well
