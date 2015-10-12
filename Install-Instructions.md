@@ -1,7 +1,7 @@
 There are two steps to start using this theme:
 
-1. [Install the Powerlevel9k theme](#step-1-install-powerlevel9k)
-2. [Install Powerline-patched fonts](#step-2-install-powerline-fonts)
+1. [Install the Powerlevel9k Theme](#step-1-install-powerlevel9k)
+2. [Install Powerline-Patched Fonts](#step-2-install-powerline-fonts)
 
 To get the most out of Powerlevel9k, you need to install both the theme as well
 as Powerline-patched fonts, if you don't have them installed already. If you
