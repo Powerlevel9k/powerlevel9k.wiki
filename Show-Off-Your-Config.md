@@ -2,10 +2,9 @@ If you have a special configuration show it here!
 
 #### Rules
 
-1. Provide a meaningful screenshot, where others can see your special segments (obvious)
-2. Write down your configuration (obvious)
-3. Say your color scheme + font
-
+1. Provide an awesome screenshot.
+2. Provide your configuration.
+3. Share your color scheme & font.
 
 #### Configurations
 
