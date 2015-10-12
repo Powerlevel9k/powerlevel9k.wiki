@@ -6,12 +6,14 @@ Welcome to the `powerlevel9k` wiki!
 * [[Developer's Guide]]
 * [[Kudos]]
 
-### Help us!
+#### Contributions / Bugs / Contact
 
-Help us building this theme! Even if you don't know how to program, we would love to see you participating in improving the readme, or just [[Show off your configuration!]]
+If you have any requests or bug reports, please use the tracker in this Github
+repository.
 
-If you are interested in improving the theme itself, have a look at our short introduction into the code:  [[Developer's Guide]].
+I'm happy to accept code contributions from anyone who has a bug fix, new
+feature, or just a general improvement! Please submit your contribution as
+a Github pull-request.
 
-### What others say
-
-See our [[What others say]] page to get some inspiration on how to use the theme.
+If you would like to contact me directly, you can find my e-mail address on my
+[Github profile page](https://github.com/bhilburn).
