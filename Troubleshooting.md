@@ -1,0 +1,29 @@
+Here are some fixes to some common problems.
+
+#### Gaps Between Segments
+
+You can see this issue in the screenshot, below:
+
+![](http://bhilburn.org/content/images/2014/12/font_issue.png)
+
+Thankfully, this is easy to fix. This happens if you have successfully installed
+Powerline fonts, but did not make a Powerline font the default font in your
+terminal emulator (e.g., 'terminator', 'gnome-terminal', 'konsole', etc.,).
+
+#### Segment Colors are Wrong
+
+If the color display within your terminal seems off, it's possible you are using
+a reduced color set. You can check this by invoking `echotc Co` in your
+terminal, which should yield `256`. If you see something different, try setting
+`xterm-256color` in your `~/.zshrc`:
+
+    TERM=xterm-256color
+
+#### Strange Characters in prompt
+
+If your prompt shows strange character like this:
+
+![](https://cloud.githubusercontent.com/assets/1544760/9156161/e0e584e6-3ed0-11e5-897a-2318a8e32d35.png)
+
+it is most likely that you set `POWERLEVEL9K_MODE="awesome-patched"`, but
+did not install an [awesome-font](https://github.com/gabrielelana/awesome-terminal-fonts). For most other modes, you need a [powerline-patched](https://github.com/powerline/fonts) font.
