@@ -1,5 +1,3 @@
-## powerlevel9k Around the Web
-
 #### Blog Posts
 
   - [ZSH: A shell on steroids](https://blog.confirm.ch/zsh-a-shell-on-steroids/)
