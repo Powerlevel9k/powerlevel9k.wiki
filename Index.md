@@ -1,5 +1,3 @@
-## Welcome
-
 * [[Install Instructions]]
 * [[Troubleshooting]]
 * [[Show Off Your Config]]
