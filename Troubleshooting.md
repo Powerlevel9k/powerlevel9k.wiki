@@ -25,7 +25,8 @@ If the segment separators in your prompt are a different shade than the segments
 
 ![]()
 
-then the issue is your terminal emulator. This issue is most common on OSX's default `Terminal` application. If you are on OSX, you will need to use an alternative emulator, like [iTerm2](https://www.iterm2.com/) to see the proper colors.
+
+then the issue is your terminal emulator. This issue is most common in OSX's default `Terminal` application. If you are on OSX, you will need to use an alternative emulator, like [iTerm2](https://www.iterm2.com/) to see the proper colors.
 
 #### Strange Characters in Prompt
 
