@@ -1,4 +1,4 @@
-### Index
+## Welcome
 
 * [[Install Instructions]]
 * [[Troubleshooting]]
