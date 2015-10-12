@@ -4,6 +4,7 @@ Welcome to the `powerlevel9k` wiki!
 * [[Troubleshooting]]
 * [[Show Off Your Config]]
 * [[Developer's Guide]]
+* [[Kudos]]
 
 ### Help us!
 
