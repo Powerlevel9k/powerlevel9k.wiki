@@ -1,5 +1,12 @@
 ## Welcome to the Powerlevel9k wiki!
 
+### Index
+
+* [[Install Instructions]]
+* [[Troubleshooting]]
+* [[Show Off Your Config]]
+* [[Developer's Guide]]
+
 ### Help us!
 
 Help us building this theme! Even if you don't know how to program, we would love to see you participating in improving the readme, or just [[Show off your configuration!]]
