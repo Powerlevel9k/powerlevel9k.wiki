@@ -36,3 +36,17 @@ POWERLEVEL9K_NODE_VERSION_BACKGROUND='022'
 ```
 
 The font is 16pt `Inconsolata for Powerline`, with the Solarized Dark color scheme.
+
+##### natemccurdy's configuration:
+
+![nate powerlevel9k gif](http://i.imgur.com/wyBVZQy.gif)
+
+```
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(time context dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status rbenv)
+POWERLEVEL9K_STATUS_VERBOSE=false
+POWERLEVEL9K_SHORTEN_STRATEGY="truncate_middle"
+POWERLEVEL9K_SHORTEN_DIR_LENGTH=3
+```
+
+Font is 14pt `Iconsolata for Powerline` with Solarized Dark iterm2 colors.
