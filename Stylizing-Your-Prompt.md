@@ -11,6 +11,16 @@ define `POWERLEVEL9K_PROMPT_ON_NEWLINE` in your `~/.zshrc`:
 
 Here is what it looks like:
 
+![](http://i.imgur.com/7L16E92.png?2)
+
+If you want the right prompt to appear on the newline as well, simply
+define `POWERLEVEL9K_RPROMPT_ON_NEWLINE` as well in your `~/.zshrc`:
+
+    POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+    POWERLEVEL9K_RPROMPT_ON_NEWLINE=true
+
+Here is what it looks like:
+
 ![](http://bhilburn.org/content/images/2015/03/double-line.png)
 
 You can customize the icons used to draw the multiline prompt by setting the
