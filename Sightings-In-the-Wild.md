@@ -6,6 +6,11 @@
   - [Keep your sh together](https://outcoldman.com/en/archive/2015/09/13/keep-your-sh-together/)
   - [ZSH on Ubuntu - Korean](http://linux.systemv.pe.kr/ubuntu-%EC%97%90-zsh-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0/)
 
+#### Stack Overflow
+
+  - [omz has an extra symbol](http://stackoverflow.com/questions/33481750/ohmyzsh-has-an-extra-symbol-in-my-current-git-repository)
+  - [powerline glyphs overlapping](http://stackoverflow.com/questions/33578195/powerline-glyphs-overlapping)
+
 #### Videos
 
   - [A visualization of the git activity](https://www.youtube.com/watch?v=WlT8f4TNpac)
