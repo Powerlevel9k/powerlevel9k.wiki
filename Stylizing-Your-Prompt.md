@@ -49,24 +49,24 @@ Light'](https://github.com/altercation/solarized) users. Check it out:
 
 #### Icon Customization
 
-Each icon used can be customized too by specifying a variable named like
-the icon and prefixed with 'POWERLEVEL9K'. If you want to use another icon
-as segment separators, you can easily do that:
+Each icon in your prompt can be customized by specifying an appropriately named variable. 
+
+Simply prefix the name of the icon from the segment with 'POWERLEVEL9K', and export this as an environment variable set to the font codepoint (glyph code) you would like to use.
+
+As an example, if you wanted to use a different glyph for the segment separators, you can easily do that with this:
 
     POWERLEVEL9K_LEFT_SEGMENT_SEPARATOR=$'\uE0B1'
     POWERLEVEL9K_RIGHT_SEGMENT_SEPARATOR=$'\uE0B3'
 
-You could get a list of all icons defined in random colors, by adding the 
-special segment `icons_test` to your prompt:
+We provide a function that will print every icon name in the theme. To get a full list of icons just type `get_icon_names` in your terminal.
+
+If you want to dump all of the icons you are using, shown in random colors, add the special segment `icons_test` to your prompt:
 
     POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(icons_test)
 
 This special prompt does not work on the right side, as it would be too long,
-and ZSH hides it automatically. Also have in mind, that the output depends on
+and ZSH hides it automatically. Please note that the output depends on
 your `POWERLEVEL9K_MODE` settings.
-
-You can change any icon by setting a environment variable. To get a full list
-of icons just type `get_icon_names` in your terminal.
 
 #### Segment Color Customization
 
