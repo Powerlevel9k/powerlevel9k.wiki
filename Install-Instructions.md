@@ -22,7 +22,7 @@ Oh-My-Zsh, Prezto, and antigen. Do one of the following:
 
 ##### Option 1: Install for Vanilla ZSH
 
-If you use just a vanilla ZSH install, simply clone this repository and
+If you just use a vanilla ZSH install, simply clone this repository and
 reference it in your `~/.zshrc`:
 
     $ git clone https://github.com/bhilburn/powerlevel9k.git
@@ -109,11 +109,6 @@ the following in your `~/.zshrc`:
 If you chose to use already patched fonts, use instead :
 
     POWERLEVEL9K_MODE='awesome-patched'
-
-
-If you choose to make use of this, your prompt will look something like this:
-
-![](https://cloud.githubusercontent.com/assets/1544760/7959660/67612918-09fb-11e5-9ef2-2308363c3c51.png)
 
 Note that if you prefer flat segment transitions, you can use the following with
 `Awesome Powerline Fonts` installed:
