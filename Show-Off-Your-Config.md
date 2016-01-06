@@ -12,7 +12,7 @@ If you have a special configuration show it here!
 
 ![Ben Hilburn's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12149820/af22eb06-b45a-11e5-99b3-8a383659fc5f.png)
 
-This is the **default configuration**!
+This is the default theme configuration with no additional settings.
 
 Color scheme is `Eighties-Dark` from [Gnome-Terminal Base16 Colors Themes](https://github.com/chriskempson/base16-gnome-terminal). Font is `DejaVu Sans Mono for Powerline Book`, 10pt.
 
