@@ -8,6 +8,14 @@ If you have a special configuration show it here!
 
 #### Configurations
 
+##### bhilburn's configuration:
+
+![Ben Hilburn's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12149820/af22eb06-b45a-11e5-99b3-8a383659fc5f.png)
+
+This is the **default configuration**!
+
+Color scheme is "Eighties-Dark" from [Gnome-Terminal Base16 Colors Themes](https://github.com/chriskempson/base16-gnome-terminal).Font is DejaVu Sans Mono 10pt.
+
 ##### dritter's configuration:
 ![bildschirmfoto 2015-09-28 um 23 58 47](https://cloud.githubusercontent.com/assets/1544760/10149938/0740fcae-663d-11e5-89cf-86a54c693a44.png)
 ```zsh
