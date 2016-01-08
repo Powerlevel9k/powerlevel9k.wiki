@@ -117,3 +117,11 @@ Example:
     # If VCS changes are detected:
     POWERLEVEL9K_VCS_MODIFIED_FOREGROUND='red'
     POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='cyan'
+
+#### Glue Segments Together
+
+It is possible to display two segments as one, by adding `_joined` to your segment definition. The segments are always joined with their predecessor. For example, if you want to join `status` and `background_jobs` in your right prompt together, set:
+
+    POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status background_jobs_joined)
+
+This works with every segment, even with custom ones and with conditional ones.
