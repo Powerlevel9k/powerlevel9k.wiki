@@ -90,15 +90,24 @@ For a full list of supported colors, run this little code in your terminal:
 
 #### Special Segment Colors
 
-Some segments have additional color options if you want to customize the look of
-your prompt even further. These Segments are `context`, `vcs`, `rspec_stats`,
-`symfony2_tests`:
+Some segments have state. For example, if you become root, or modify a file in your version
+control system, segments try to reflect this fact by changing the color.
+For these segments you still can modify the color to your needs by setting a variable like 
+`POWERLEVEL9K_<name-of-segment>_<state>_BACKGROUND`.
+Segments with state are `battery`, `context`, `rspec_stats`, `symfony2_tests` and `vcs`:
 
-    # Customizing `context` colors for root and non-root users
-    POWERLEVEL9K_CONTEXT_DEFAULT_BACKGROUND="green"
-    POWERLEVEL9K_CONTEXT_DEFAULT_FOREGROUND="cyan"
-    POWERLEVEL9K_CONTEXT_ROOT_BACKGROUND="red"
-    POWERLEVEL9K_CONTEXT_ROOT_FOREGROUND="blue"
+| Segment        | States                                              |
+|----------------|-----------------------------------------------------|
+| battery        | `LOW`, `CHARGING`, `CHARGED`, `DISCONNECTED`        |
+| context        | `DEFAULT`, `ROOT`                                   |
+| dir            | `HOME`, `DEFAULT`                                   |
+| load           | `CRITICAL`, `WARNING`, `DEFAULT`                    |
+| rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
+| status         | `ERROR`, `OK` (note: only, if verbose is not false) |
+| symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
+| vcs            | `MODIFIED`, per default this has no state           |
+
+Example:
 
     # Advanced `vcs` color customization
     POWERLEVEL9K_VCS_FOREGROUND='blue'
@@ -107,23 +116,3 @@ your prompt even further. These Segments are `context`, `vcs`, `rspec_stats`,
     # If VCS changes are detected:
     POWERLEVEL9K_VCS_MODIFIED_FOREGROUND='red'
     POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='cyan'
-
-    # rspec_stats for good test coverage
-    POWERLEVEL9K_RSPEC_STATS_GOOD_FOREGROUND='blue'
-    POWERLEVEL9K_RSPEC_STATS_GOOD_BACKGROUND='green'
-    # rspec_stats for average test coverage
-    POWERLEVEL9K_RSPEC_STATS_AVG_FOREGROUND='black'
-    POWERLEVEL9K_RSPEC_STATS_AVG_BACKGROUND='cyan'
-    # rspec_stats for poor test coverage
-    POWERLEVEL9K_RSPEC_STATS_BAD_FOREGROUND='red'
-    POWERLEVEL9K_RSPEC_STATS_BAD_BACKGROUND='white'
-
-    # symfony2_tests for good test coverage
-    POWERLEVEL9K_SYMFONY2_TESTS_GOOD_FOREGROUND='blue'
-    POWERLEVEL9K_SYMFONY2_TESTS_GOOD_BACKGROUND='green'
-    # symfony2_tests for average test coverage
-    POWERLEVEL9K_SYMFONY2_TESTS_AVG_FOREGROUND='black'
-    POWERLEVEL9K_SYMFONY2_TESTS_AVG_BACKGROUND='cyan'
-    # symfony2_tests for poor test coverage
-    POWERLEVEL9K_SYMFONY2_TESTS_BAD_FOREGROUND='red'
-    POWERLEVEL9K_SYMFONY2_TESTS_BAD_BACKGROUND='white'
