@@ -106,6 +106,7 @@ Segments with state are `battery`, `context`, `rspec_stats`, `symfony2_tests` an
 | status         | `ERROR`, `OK` (note: only, if verbose is not false) |
 | symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
 | vcs            | `MODIFIED`, per default this has no state           |
+| vi_mode        | `NORMAL`, `INSERT`                                  |
 
 Example:
 
