@@ -123,6 +123,23 @@ POWERLEVEL9K_VCS_MODIFIED_FOREGROUND='red'
 POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='cyan'
 ```
 
+#### Visual Identifiers For Segments
+
+Most segment have a so called "visual identifier" which is (at last) an icon or string that serves as a "logo" for a segment. This identifier is displayed on the left side for left configured segments and on the right for right configured segments.
+Let's assume you have configured the `load` segment. This segment can have different states (`CRITICAL`, `WARNING` and `NORMAL`). Now, we want to display the segment in black and white and colorize only the visual identifier.
+```zsh
+# Segment in black and white
+POWERLEVEL9K_LOAD_CRITICAL_BACKGROUND="black"
+POWERLEVEL9K_LOAD_CRITICAL_FOREGROUND="white"
+POWERLEVEL9K_LOAD_WARNING_BACKGROUND="black"
+POWERLEVEL9K_LOAD_WARNING_FOREGROUND="white"
+POWERLEVEL9K_LOAD_NORMAL_BACKGROUND="black"
+POWERLEVEL9K_LOAD_NORMAL_FOREGROUND="white"
+# Colorize only the visual identifier
+POWERLEVEL9K_LOAD_CRITICAL_VISUAL_IDENTIFIER_COLOR="red"
+POWERLEVEL9K_LOAD_WARNING_VISUAL_IDENTIFIER_COLOR="yellow"
+POWERLEVEL9K_LOAD_NORMAL_VISUAL_IDENTIFIER_COLOR="green"
+```
 #### Glue Segments Together
 
 It is possible to display two segments as one, by adding `_joined` to your segment definition. The segments are always joined with their predecessor. For example, if you want to join `status` and `background_jobs` in your right prompt together, set:
