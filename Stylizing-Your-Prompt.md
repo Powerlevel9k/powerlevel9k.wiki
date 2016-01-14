@@ -142,8 +142,8 @@ POWERLEVEL9K_LOAD_NORMAL_VISUAL_IDENTIFIER_COLOR="green"
 ```
 #### Glue Segments Together
 
-It is possible to display two segments as one, by adding `_joined` to your segment definition. The segments are always joined with their predecessor. For example, if you want to join `status` and `background_jobs` in your right prompt together, set:
+It is possible to display two segments as one, by adding `_joined` to your segment definition. The segments are always joined with their predecessor, so be sure that this is always visible. Otherwise you may get unwanted results. For example, if you want to join `status` and `background_jobs` in your right prompt together, set:
 ```zsh
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status background_jobs_joined)
 ```
-This works with every segment, even with custom ones and with conditional ones.
+This works with every segment, even with custom ones and with conditional (at least the joined segment can be conditional) ones.
