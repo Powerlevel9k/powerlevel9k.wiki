@@ -58,3 +58,19 @@ POWERLEVEL9K_SHORTEN_DIR_LENGTH=3
 ```
 
 Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Dark.itermcolors) iterm2 colors.
+
+
+##### Kayant's configuration:
+![Anthony's configuration screenshot](https://cloud.githubusercontent.com/assets/1627291/12369598/7e94968e-bbf2-11e5-9cf0-e4a58a53c887.png)
+
+```zsh
+POWERLEVEL9K_MODE='awesome-patched'
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(os_icon root_indicator context dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status time)
+POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+POWERLEVEL9K_STATUS_VERBOSE=false
+POWERLEVEL9K_TIME_FORMAT="%D{%H:%M \uE868  %d.%m.%y}"
+export DEFAULT_USER="$USER"
+```
+
+The font is 10pt `SourceCodePro+Powerline+Awesome+Regular`, with the [Base 16 Google Dark](https://github.com/chriskempson/base16-gnome-terminal) color scheme.
