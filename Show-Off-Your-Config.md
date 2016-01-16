@@ -17,6 +17,7 @@ This is the default theme configuration with no additional settings.
 Color scheme is `Eighties-Dark` from [Gnome-Terminal Base16 Colors Themes](https://github.com/chriskempson/base16-gnome-terminal). Font is `DejaVu Sans Mono for Powerline Book`, 10pt.
 
 ##### dritter's configuration:
+
 ![bildschirmfoto 2015-09-28 um 23 58 47](https://cloud.githubusercontent.com/assets/1544760/10149938/0740fcae-663d-11e5-89cf-86a54c693a44.png)
 ```zsh
 POWERLEVEL9K_MODE='awesome-patched'
@@ -31,6 +32,22 @@ POWERLEVEL9K_CHANGESET_HASH_LENGTH=6
 Used font is 13pt `SourceCodePro+Powerline+Awesome+Regular`.
 
 Used color scheme is: [Solarized Darcula](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Darcula.itermcolors)
+
+##### Kayant's configuration:
+
+![Anthony's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12373633/b73e0de8-bc34-11e5-80af-38d512280601.png)
+
+```zsh
+POWERLEVEL9K_MODE='awesome-patched'
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(os_icon root_indicator context dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status time)
+POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+POWERLEVEL9K_STATUS_VERBOSE=false
+POWERLEVEL9K_TIME_FORMAT="%D{%H:%M \uE868  %d.%m.%y}"
+export DEFAULT_USER="$USER"
+```
+
+The font is 10pt `SourceCodePro+Powerline+Awesome+Regular`, with the [Base 16 Google Dark](https://github.com/chriskempson/base16-gnome-terminal) color scheme.
 
 ##### giladgo's configuration:
 
@@ -58,19 +75,3 @@ POWERLEVEL9K_SHORTEN_DIR_LENGTH=3
 ```
 
 Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Dark.itermcolors) iterm2 colors.
-
-
-##### Kayant's configuration:
-![Anthony's configuration screenshot](https://cloud.githubusercontent.com/assets/1627291/12369598/7e94968e-bbf2-11e5-9cf0-e4a58a53c887.png)
-
-```zsh
-POWERLEVEL9K_MODE='awesome-patched'
-POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(os_icon root_indicator context dir vcs)
-POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status time)
-POWERLEVEL9K_PROMPT_ON_NEWLINE=true
-POWERLEVEL9K_STATUS_VERBOSE=false
-POWERLEVEL9K_TIME_FORMAT="%D{%H:%M \uE868  %d.%m.%y}"
-export DEFAULT_USER="$USER"
-```
-
-The font is 10pt `SourceCodePro+Powerline+Awesome+Regular`, with the [Base 16 Google Dark](https://github.com/chriskempson/base16-gnome-terminal) color scheme.
