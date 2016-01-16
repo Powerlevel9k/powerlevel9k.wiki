@@ -10,21 +10,17 @@ define `POWERLEVEL9K_PROMPT_ON_NEWLINE` in your `~/.zshrc`:
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 ```
 
-Here is what it looks like:
-
-![](http://i.imgur.com/7L16E92.png?2)
-
 If you want the right prompt to appear on the newline as well, simply
 define `POWERLEVEL9K_RPROMPT_ON_NEWLINE` as well in your `~/.zshrc`:
 ```zsh
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 POWERLEVEL9K_RPROMPT_ON_NEWLINE=true
 ```
-Here is what it looks like:
+Here is an example of a double-lined prompt where the `RPROMPT` is drawn on the newline:
 
 ![](http://bhilburn.org/content/images/2015/03/double-line.png)
 
-You can customize the icons used to draw the multiline prompt by setting the
+You can customize the icons used to draw the multi-line prompt by setting the
 following variables in your `~/.zshrc`:
 ```zsh
 POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX="↱"
@@ -33,7 +29,7 @@ POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="↳ "
 
 #### Disable Right Prompt
 
-If you do not want a right prompt, you can disable it by setting:
+If you do not want a right prompt, you can completely disable it by setting:
 ```zsh
 POWERLEVEL9K_DISABLE_RPROMPT=true
 ```
@@ -74,9 +70,7 @@ your `POWERLEVEL9K_MODE` settings.
 #### Segment Color Customization
 
 For each segment in your prompt, you can specify a foreground and background
-color by setting them in your `~/.zshrc`. Use the segment names from the above
-section `Segment Customization`. For example, to change the appearance of the
-`time` segment, you would use:
+color by setting them in your `~/.zshrc`. Use the segment names from the [Available Prompt Segments](https://github.com/bhilburn/powerlevel9k/blob/master/README.md#available-prompt-segments) section of the `README.md`. For example, to change the appearance of the `time` segment, you would use:
 ```zsh
 POWERLEVEL9K_TIME_FOREGROUND='red'
 POWERLEVEL9K_TIME_BACKGROUND='blue'
@@ -125,7 +119,8 @@ POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='cyan'
 
 #### Visual Identifiers For Segments
 
-Most segment have a so called "visual identifier" which is (at last) an icon or string that serves as a "logo" for a segment. This identifier is displayed on the left side for left configured segments and on the right for right configured segments.
+Most segment have a so called "visual identifier" which is an icon or string that serves as a "logo" for the segment. This identifier is displayed on the left side for left configured segments and on the right for right configured segments.
+
 Let's assume you have configured the `load` segment. This segment can have different states (`CRITICAL`, `WARNING` and `NORMAL`). Now, we want to display the segment in black and white and colorize only the visual identifier.
 ```zsh
 # Segment in black and white
