@@ -14,6 +14,10 @@
   - [omz has an extra symbol](http://stackoverflow.com/questions/33481750/ohmyzsh-has-an-extra-symbol-in-my-current-git-repository)
   - [powerline glyphs overlapping](http://stackoverflow.com/questions/33578195/powerline-glyphs-overlapping)
 
+#### Other Projects that use powerlevel9k
+
+  - [devstrap](http://indiedotkim.github.io/devstrap)
+
 #### Videos
 
   - [Zsh, TMux, Oh-My-Zsh, Powerline, Powerlevel9k ..Linux!](https://www.youtube.com/watch?v=_GozEp88OA0)
