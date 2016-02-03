@@ -97,7 +97,7 @@ Segments with state are `battery`, `context`, `rspec_stats`, `symfony2_tests` an
 |----------------|-----------------------------------------------------|
 | battery        | `LOW`, `CHARGING`, `CHARGED`, `DISCONNECTED`        |
 | context        | `DEFAULT`, `ROOT`                                   |
-| dir            | `HOME`, `DEFAULT`                                   |
+| dir            | `HOME`, `HOME_SUBFOLDER`, `DEFAULT`                 |
 | load           | `CRITICAL`, `WARNING`, `DEFAULT`                    |
 | rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
 | status         | `ERROR`, `OK` (note: only, if verbose is not false) |
