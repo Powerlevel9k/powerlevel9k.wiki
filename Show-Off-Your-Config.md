@@ -78,7 +78,7 @@ Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com
 
 ##### rjorgenson's configuration:
 
-![rjorgenson powerlevel9k](http://imgur.com/EaYpPff)
+![rjorgenson powerlevel9k](https://camo.githubusercontent.com/271270ea1d1d922b273047e87dda206b95e80e5b/687474703a2f2f692e696d6775722e636f6d2f4c634c31566e502e706e67)
 
 Font is [SourceCodePro+Powerline+Awesome Regular at 10pt](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) with [Solarized Dark](http://ethanschoonover.com/solarized) color scheme.
 
