@@ -78,7 +78,7 @@ Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com
 
 ##### rjorgenson's configuration:
 
-![rjorgenson powerlevel9k](http://i.imgur.com/LcL1VnP.png)
+![rjorgenson powerlevel9k](http://imgur.com/EaYpPff)
 
 Font is [SourceCodePro+Powerline+Awesome Regular at 10pt](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) with [Solarized Dark](http://ethanschoonover.com/solarized) color scheme.
 
@@ -138,4 +138,37 @@ POWERLEVEL9K_TIME_FOREGROUND="249"
 POWERLEVEL9K_TIME_FORMAT="%D{%H:%M:%S} \UE12E"
 POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('status' 'os_icon' 'todo' 'context' 'dir' 'vcs')
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('nvm' 'rvm' 'load' 'ram_joined' 'battery' 'time')
+```
+
+##### sevenfoxes's configuration:
+![sevenfoxes powerlevel9k](http://i.imgur.com/EaYpPff.png)
+
+```zsh
+prompt_zsh_showStatus () {
+  state=`osascript -e 'tell application "Spotify" to player state as string'`;
+  if [ $state = "playing" ]; then
+    artist=`osascript -e 'tell application "Spotify" to artist of current track as string'`;
+    track=`osascript -e 'tell application "Spotify" to name of current track as string'`;
+
+    echo -n "$artist - $track";
+  fi
+}
+
+POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+POWERLEVEL9K_RPROMPT_ON_NEWLINE=true
+POWERLEVEL9K_MODE='awesome-patched'
+POWERLEVEL9K_SHORTEN_DIR_LENGTH=3
+POWERLEVEL9K_SHORTEN_STRATEGY="truncate_middle"
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(root_indicator dir nvm vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status zsh_showStatus)
+POWERLEVEL9K_NVM_BACKGROUND='28'
+POWERLEVEL9K_NVM_FOREGROUND='15'
+POWERLEVEL9K_TIME_FORMAT="%D{%H:%M \uE868  %d.%m}"
+```
+Used font is 13pt `SourceCodePro+Powerline+Awesome+Regular`.
+Used color scheme is: [Neutron](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Neutron.itermcolors)
+
+To get the Currently playing Spotify track to work:
+```zsh
+brew install shpotify
 ```
