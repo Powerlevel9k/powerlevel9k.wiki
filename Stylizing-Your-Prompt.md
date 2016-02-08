@@ -91,7 +91,7 @@ Some segments have state. For example, if you become root, or modify a file in y
 control system, segments try to reflect this fact by changing the color.
 For these segments you still can modify the color to your needs by setting a variable like 
 `POWERLEVEL9K_<name-of-segment>_<state>_BACKGROUND`.
-Segments with state are `battery`, `context`, `rspec_stats`, `symfony2_tests` and `vcs`:
+Segments with state are:
 
 | Segment        | States                                              |
 |----------------|-----------------------------------------------------|
