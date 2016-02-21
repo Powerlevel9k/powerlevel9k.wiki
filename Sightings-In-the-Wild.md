@@ -10,6 +10,7 @@
   - [ZSH on Ubuntu - Korean](http://linux.systemv.pe.kr/ubuntu-%EC%97%90-zsh-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0/)
   - [Apreendendo a automatizar tarefas da pior maneira possível - Portuguese](https://medium.com/@ViniciusSouza/apreendendo-a-automatizar-tarefas-da-pior-maneira-poss%C3%ADvel-e431c82e0885#.q8ojddcdd)
   - [Arch, i3](https://plus.google.com/+Arda%C3%9Cnl%C3%BC/posts/RPgNUik4pRy)
+  - [Powerlevel9k Terminal](https://plus.google.com/+PerJohanHalsli/posts/co3jJdeBbAh)
 
 #### Stack Overflow
 
