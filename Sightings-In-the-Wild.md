@@ -6,7 +6,7 @@
   - [Add some color in your life](https://plus.google.com/+WorldofGnomeOrg/posts/QBYEB2QJ36n)
   - [DNF integration with Gnome on Fedora](https://plus.google.com/+WorldofGnomeOrg/posts/ft5Vv7yPLkA)
   - [Beautify your terminal experience](http://goodheads.io/2015/09/13/beautify-your-terminal-experience/)
-  - [Keep your sh together](https://outcoldman.com/en/archive/2015/09/13/keep-your-sh-together/)
+  - [Keep your sh together](https://www.outcoldman.com/en/archive/2015/09/13/keep-your-sh-together/)
   - [ZSH on Ubuntu - Korean](http://linux.systemv.pe.kr/ubuntu-%EC%97%90-zsh-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0/)
   - [Apreendendo a automatizar tarefas da pior maneira possível - Portuguese](https://medium.com/@ViniciusSouza/apreendendo-a-automatizar-tarefas-da-pior-maneira-poss%C3%ADvel-e431c82e0885#.q8ojddcdd)
   - [Arch, i3](https://plus.google.com/+Arda%C3%9Cnl%C3%BC/posts/RPgNUik4pRy)
