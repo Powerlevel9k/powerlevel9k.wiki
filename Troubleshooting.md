@@ -36,3 +36,13 @@ If your prompt shows strange character like this:
 
 it is most likely that you set `POWERLEVEL9K_MODE="awesome-patched"`, but
 did not install an [awesome-font](https://github.com/gabrielelana/awesome-terminal-fonts). For most other modes, you need a [powerline-patched](https://github.com/powerline/fonts) font.
+
+#### Strange Character / Segment Spacing
+
+If your prompt looks like this:
+
+![](https://cloud.githubusercontent.com/assets/1775878/13372667/ed7b7514-dd4d-11e5-9a8a-b7a8b1f07e1f.png)
+
+It's likely you are using [iTerm2](https://www.iterm2.com/) and have "Double-Width Characters" enabled. Be sure this setting is **disabled**.
+
+![](https://cloud.githubusercontent.com/assets/1775878/13372685/f8a0ef90-dd4e-11e5-9321-92f007dedf76.png)
