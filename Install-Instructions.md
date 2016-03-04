@@ -162,7 +162,7 @@ terminal to use a Powerline-patched font!
 
 ##### Option 2: Install Awesome Powerline Fonts
 
-Alternatively, you can install [Awesome Powerline
+Alternatively, you can install [Awesome Terminal
 Fonts](https://github.com/gabrielelana/awesome-terminal-fonts), which provide
 a number of additional glyphs.
 
@@ -171,7 +171,7 @@ the following in your `~/.zshrc`:
 
     POWERLEVEL9K_MODE='awesome-fontconfig'
 
-If you chose to use already patched fonts, use instead :
+If you chose to use [already patched fonts](https://github.com/gabrielelana/awesome-terminal-fonts/tree/patching-strategy/patched), use instead :
 
     POWERLEVEL9K_MODE='awesome-patched'
 
