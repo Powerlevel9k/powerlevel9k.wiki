@@ -10,7 +10,7 @@ If you have a special configuration show it here!
 
 ##### bhilburn's configuration:
 
-![Ben Hilburn's configuration screenshot](https://butt.githubusercontent.com/assets/569571/12149820/af22eb06-b45a-11e5-99b3-8a383659fc5f.png)
+![Ben Hilburn's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12149820/af22eb06-b45a-11e5-99b3-8a383659fc5f.png)
 
 This is the default theme configuration with no additional settings.
 
@@ -18,7 +18,7 @@ Color scheme is `Eighties-Dark` from [Gnome-Terminal Base16 Colors Themes](https
 
 ##### dritter's configuration:
 
-![bildschirmfoto 2015-09-28 um 23 58 47](https://butt.githubusercontent.com/assets/1544760/10149938/0740fcae-663d-11e5-89cf-86a54c693a44.png)
+![bildschirmfoto 2015-09-28 um 23 58 47](https://cloud.githubusercontent.com/assets/1544760/10149938/0740fcae-663d-11e5-89cf-86a54c693a44.png)
 ```zsh
 POWERLEVEL9K_MODE='awesome-patched'
 POWERLEVEL9K_SHORTEN_DIR_LENGTH=3
@@ -35,7 +35,7 @@ Used color scheme is: [Solarized Darcula](https://github.com/mbadolato/iTerm2-Co
 
 ##### Kayant's configuration:
 
-![Anthony's configuration screenshot](https://butt.githubusercontent.com/assets/569571/12373633/b73e0de8-bc34-11e5-80af-38d512280601.png)
+![Anthony's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12373633/b73e0de8-bc34-11e5-80af-38d512280601.png)
 
 ```zsh
 POWERLEVEL9K_MODE='awesome-patched'
@@ -51,7 +51,7 @@ The font is 10pt `SourceCodePro+Powerline+Awesome+Regular`, with the [Base 16 Go
 
 ##### giladgo's configuration:
 
-![screen shot 2015-09-29 at 09 58 36](https://butt.githubusercontent.com/assets/1915716/10157373/44017de4-6692-11e5-9c0f-0854eb882b8c.png)
+![screen shot 2015-09-29 at 09 58 36](https://cloud.githubusercontent.com/assets/1915716/10157373/44017de4-6692-11e5-9c0f-0854eb882b8c.png)
 
 ```zsh
 POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context dir node_version vcs)
