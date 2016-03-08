@@ -166,6 +166,8 @@ Alternatively, you can install [Awesome Terminal
 Fonts](https://github.com/gabrielelana/awesome-terminal-fonts), which provide
 a number of additional glyphs.
 
+**Note:** This setting must be set before you source/apply the theme
+
 You then need to indicate that you wish to use the additional glyphs by defining
 the following in your `~/.zshrc`:
 
