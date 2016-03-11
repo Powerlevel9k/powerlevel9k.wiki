@@ -30,14 +30,22 @@ out on which side we should draw the segment. This information is
 used at the time we call the actual segment-drawing function:
 `$1_prompt_segment`. To make the magic color-overwrite mechanism to
 work, we have to pass our function name as first argument. Usually
-this is just `$0`. Second parameter is a default background color,
-third the default foreground color. And finally we pass our content
-to the function. So our function could look somewhat like this:
+this is just `$0`. Second parameter is the array index of the current
+segment. This is an internal value, to correctly determine if we need
+to glue segments together. This index is already given as second 
+parameter to your function (from `build_left_prompt` or 
+`build_right_prompt`). Third parameter is a default background color,
+fourth the default foreground color. Fifth parameter is our content.
+And finally we pass an "visual identifier" (here just a hash; but it
+could be a unicode codepoint, string, etc.). The visual identifier is,
+for left segments, displayed at the beginning, for right segments it
+is displayed at the end.
+So our function could look somewhat like this:
 
 ```zsh
     prompt_echo() {
         local content='Hello World!'
-        $1_prompt_segment $0 blue red $content
+        $1_prompt_segment "$0" "$2" "blue" "red" "$content" "#"
     }
 ```
 
