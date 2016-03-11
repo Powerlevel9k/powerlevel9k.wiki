@@ -47,3 +47,8 @@ At this point we can overwrite our blue-on-red segment by putting
     POWERLEVEL9K_ECHO_BACKGROUND="040"
 
 in our `~/.zshrc`. We now have a pink-on-green segment. Yay!
+
+##### Throughput
+
+[![Throughput Graph](https://graphs.waffle.io/bhilburn/powerlevel9k/throughput.svg)](https://waffle.io/bhilburn/powerlevel9k/metrics)
+
