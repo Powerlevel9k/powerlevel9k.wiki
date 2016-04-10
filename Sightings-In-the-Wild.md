@@ -12,6 +12,8 @@
   - [Arch, i3](https://plus.google.com/+Arda%C3%9Cnl%C3%BC/posts/RPgNUik4pRy)
   - [Powerlevel9k Terminal](https://plus.google.com/+PerJohanHalsli/posts/co3jJdeBbAh)
   - [Developer Street Cred](http://www.mikelindegarde.com/post/2016/03/10/feeling-like-a-real-developer.aspx)
+  - [Personalizar terminal en ubuntu - Spanish](http://soyandreshernandez.com/personalizar-terminal-en-ubuntu/)
+  - [Oh my ZSH - French](http://timotheearnauld.com/?p=113)
 
 #### Stack Overflow
 
