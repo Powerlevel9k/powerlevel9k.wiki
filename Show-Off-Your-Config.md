@@ -20,7 +20,7 @@ Color scheme is `Eighties-Dark` from [Gnome-Terminal Base16 Colors Themes](https
 
 ![screenshot](http://i.imgur.com/2sLVZ3R.png)
 
-``
+```
 #DISABLE_AUTO_TITLE="true"
 
 POWERLEVEL9K_BATTERY_CHARGING='yellow'
@@ -50,7 +50,7 @@ POWERLEVEL9K_TIME_FORMAT="%D{\uf017 %H:%M \uf073 %d.%m.%y}"
 POWERLEVEL9K_STATUS_VERBOSE=false
 
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
-``
+```
 
 colorscheme is Solarized Dark for gnome terminal. Font is input mono regular patched with font-awesome
 
