@@ -52,7 +52,7 @@ POWERLEVEL9K_STATUS_VERBOSE=false
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 ```
 
-colorscheme is Solarized Dark for gnome terminal. Font is input mono regular patched with font-awesome
+Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular patched with font-awesome
 
 ##### dritter's configuration:
 
