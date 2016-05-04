@@ -140,4 +140,4 @@ It is possible to display two segments as one, by adding `_joined` to your segme
 ```zsh
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status background_jobs_joined)
 ```
-This works with every segment, even with custom ones and with conditional (at least the joined segment can be conditional) ones.
+This works with every segment, even with custom ones and with conditional ones.
