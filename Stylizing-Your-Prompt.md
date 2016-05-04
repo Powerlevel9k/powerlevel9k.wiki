@@ -102,19 +102,18 @@ Segments with state are:
 | rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
 | status         | `ERROR`, `OK` (note: only, if verbose is not false) |
 | symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
-| vcs            | `MODIFIED`                                          |
+| vcs            | `CLEAN`, `UNTRACKED`, `MODIFIED`                    |
 | vi_mode        | `NORMAL`, `INSERT`                                  |
 
 Example:
 ```zsh
 # Advanced `vcs` color customization
-POWERLEVEL9K_VCS_FOREGROUND='blue'
-POWERLEVEL9K_VCS_DARK_FOREGROUND='black'
-POWERLEVEL9K_VCS_BACKGROUND='green'
-
-# If VCS changes are detected:
+POWERLEVEL9K_VCS_CLEAN_FOREGROUND='blue'
+POWERLEVEL9K_VCS_CLEAN_BACKGROUND='black'
+POWERLEVEL9K_VCS_UNTRACKED_FOREGROUND='yellow'
+POWERLEVEL9K_VCS_UNTRACKED_BACKGROUND='black'
 POWERLEVEL9K_VCS_MODIFIED_FOREGROUND='red'
-POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='cyan'
+POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='black'
 ```
 
 #### Visual Identifiers For Segments
