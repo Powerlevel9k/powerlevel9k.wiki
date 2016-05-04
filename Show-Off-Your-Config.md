@@ -275,7 +275,7 @@ export DEFAULT_USER="$USER"
 #### letientai299's configuration
 Two lines prompt with time segment on the second line left promt.
 
-![letientai299 terminal theme](https://raw.githubusercontent.com/letientai299/dotfiles/zplug/images/terminal.png)
+![letientai299 terminal theme](https://raw.githubusercontent.com/letientai299/dotfiles/master/images/terminal.png)
 
 ```bash
 POWERLEVEL9K_SHORTEN_DIR_LENGTH=2
