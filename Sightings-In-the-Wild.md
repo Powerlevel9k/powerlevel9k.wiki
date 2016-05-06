@@ -14,6 +14,7 @@
   - [Developer Street Cred](http://www.mikelindegarde.com/post/2016/03/10/feeling-like-a-real-developer.aspx)
   - [Personalizar terminal en ubuntu - Spanish](http://soyandreshernandez.com/personalizar-terminal-en-ubuntu/)
   - [Oh my ZSH - French](http://timotheearnauld.com/?p=113)
+  - [Feeling like a real developer](http://mikelindegarde.com/post/2016/03/10/feeling-like-a-real-developer.aspx) - Powerlevel9k on windows
 
 #### Stack Overflow
 
