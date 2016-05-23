@@ -75,7 +75,7 @@ Note that you should define any customizations at the top of your `.zshrc`
 To install this theme for use in [Zplug](https://github.com/b4b4r07/zplug), just add this 
 in your `~/.zshrc`:
 
-    zplug "bhilburn/powerlevel9k", of:powerlevel9k.zsh-theme
+    zplug "bhilburn/powerlevel9k", use:powerlevel9k.zsh-theme
 
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
