@@ -8,7 +8,7 @@ If you have a special configuration show it here!
 
 #### Configurations
 
-##### tunnckoCore's configuration:
+##### tunnckoCore configuration:
 
 ![Charlike Mike Reagent zsh theme screenshot](https://cloud.githubusercontent.com/assets/5038030/15469159/0fc514f4-20f1-11e6-9145-a6b8f8b1bebe.png)
 
