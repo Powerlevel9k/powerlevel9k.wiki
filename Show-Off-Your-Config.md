@@ -8,6 +8,27 @@ If you have a special configuration show it here!
 
 #### Configurations
 
+##### tunnckoCore's configuration:
+
+![Charlike Mike Reagent zsh theme screenshot](https://cloud.githubusercontent.com/assets/5038030/15469159/0fc514f4-20f1-11e6-9145-a6b8f8b1bebe.png)
+
+Almost the default config. Font is `SourceCodePro+Powerline+Awesome Regular 12`
+
+```sh
+POWERLEVEL9K_MODE='awesome-patched'
+POWERLEVEL9K_SHORTEN_DIR_LENGTH=2
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(os_icon dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status nvm node_version)
+
+POWERLEVEL9K_OS_ICON_BACKGROUND="white"
+POWERLEVEL9K_OS_ICON_FOREGROUND="blue"
+POWERLEVEL9K_DIR_HOME_FOREGROUND="white"
+POWERLEVEL9K_DIR_HOME_SUBFOLDER_FOREGROUND="white"
+POWERLEVEL9K_DIR_DEFAULT_FOREGROUND="white"
+```
+
+OS is ArchLinux, terminal is `gnome-terminal`, theme is `Use colors from system theme` which is `Arc-Dark`, and the pallete is built-in `Tango`.
+
 ##### bhilburn's configuration:
 
 ![Ben Hilburn's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12149820/af22eb06-b45a-11e5-99b3-8a383659fc5f.png)
