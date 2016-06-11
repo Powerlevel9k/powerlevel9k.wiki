@@ -323,3 +323,73 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status nvm rvm background_jobs ram battery)
 
 * Font is [Source Code Pro + Powerline Awesome Regular](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) at 14pt (for bot Regular and Non-ASCII font). Copied from Falkor's config.
 * The color scheme is [aci](https://github.com/Mayccoll/Gogh/blob/master/content/themes.md#aci) from [Mayccoll/Gogh](https://github.com/Mayccoll/Gogh)
+
+### Tritlo's configuration
+
+![Tritlo's terminal theme](http://i.imgur.com/rNjW58X.png)
+
+Powerelevel9k is loaded with `zgen` and `prezto` (with `zgen` being bootstrapped if it is not found, so a fresh install can be made with `rm -rf .zgen`) as follows:
+```sh
+# Keep powerlevel9k in distinct file
+source ~/.powerlevel9k
+
+# === ZGEN stuff ===
+if [ !  -f ~/.zgen/zgen.zsh ]; then
+    echo "Zgen not found, bootstrapping."
+    mkdir -p ~/.zgen
+    curl -L https://raw.githubusercontent.com/tarjoilija/zgen/master/zgen.zsh > ~/.zgen/zgen.zsh
+fi
+
+source ~/.zgen/zgen.zsh
+if ! zgen saved; then
+    # Bootstrap fonts
+
+    # Load skwp theme, in case powerlevel9k doesn't work.
+    zgen prezto prompt theme 'skwp'
+    zgen prezto syntax-highlighting color 'yes'
+
+    # prezto and modules
+    zgen prezto
+
+    zgen prezto git
+    zgen prezto command-not-found
+    zgen prezto syntax-highlighting
+    zgen prezto history-substring-search
+    zgen prezto completion
+    zgen prezto fasd
+
+    zgen load tarruda/zsh-autosuggestions
+    if [[ ! $TERM =~ linux ]];
+    then
+        zgen load bhilburn/powerlevel9k powerlevel9k.zsh-theme
+    fi
+
+    prompt skwp
+fi
+```
+
+Powerlevel9k is then configured as follows:
+```sh
+
+    POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(os_icon context time dir)
+    POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status vcs ip battery docker_machine)
+    POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+    POWERLEVEL9K_RPROMPT_ON_NEWLINE=true
+    POWERLEVEL9K_BATTERY_ICON="B"
+    POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX=""
+
+    local user_symbol="$"
+    if [[ $(print -P "%#") =~ "#" ]]; then
+        user_symbol = "#"
+    fi
+
+    POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="%{%B%F{yellow}%K{blue}%} $user_symbol%{%b%f%k%F{blue}%} %{%f%}"
+
+    POWERLEVEL9K_SHOW_CHANGESET=true
+    POWERLEVEL9K_CHANGESET_HASH_LENGTH=6
+    POWERLEVEL9K_TIME_FORMAT="%D{%F %T}"
+```
+
+* The font is [Pragmata Pro](http://www.fsd.it/shop/fonts/pragmatapro/)
+* The terminal is iTerm 3.
+* The colour scheme is [Molokai](https://github.com/mbadolato/iTerm2-Color-Schemes#molokai)
