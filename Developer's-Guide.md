@@ -1,5 +1,11 @@
 #### Developers' Guide
 
+#### Branches
+
+Our stable branch is `master`, and our development branch is `next`. The general rule of thumb is that bug fixes can be submitted against `master`, but that all new development should be submitted to `next`. 
+
+If you are ever uncertain, submitting your PR against `next` is the safe bet!
+
 ##### Basic Knowledge
 
 Our main entry point are the `PROMPT` and `RPROMPT` variables, which are 
