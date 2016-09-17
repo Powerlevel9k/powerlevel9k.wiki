@@ -393,3 +393,50 @@ Powerlevel9k is then configured as follows:
 * The font is [Pragmata Pro](http://www.fsd.it/shop/fonts/pragmatapro/)
 * The terminal is iTerm 3.
 * The colour scheme is [Molokai](https://github.com/mbadolato/iTerm2-Color-Schemes#molokai)
+
+### Miguelcarax's configuration
+
+![Carax's terminal](https://s15.postimg.org/h8hgfgo7f/Captura_de_pantalla_de_2016_09_17_17_08_59.png)
+
+```
+# Configuracion POWERLVEL9K
+POWERLEVEL9K_MODE='awesome-patched'
+
+POWERLEVEL9K_SHORTEN_DIR_LENGTH=2
+POWERLEVEL9K_SHORTEN_STRATEGY="truncate_middle"
+
+# Elementos de la barra
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status rbenv virtualenv vi_mode)
+POWERLEVEL9K_STATUS_VERBOSE=false
+
+POWERLEVEL9K_DIR_HOME_BACKGROUND='09'
+POWERLEVEL9K_DIR_DEFAULT_BACKGROUND='09'
+POWERLEVEL9K_DIR_HOME_SUBFOLDER_BACKGROUND='009'
+POWERLEVEL9K_DIR_HOME_FOREGROUND='236'
+POWERLEVEL9K_DIR_DEFAULT_FOREGROUND='236'
+POWERLEVEL9K_DIR_HOME_SUBFOLDER_FOREGROUND='236'
+
+# `git hub colors`
+POWERLEVEL9K_VCS_CLEAN_BACKGROUND='236'
+POWERLEVEL9K_VCS_CLEAN_BACKGROUND='119'
+POWERLEVEL9K_VCS_CLEAN_FOREGROUND='236'
+POWERLEVEL9K_VCS_UNTRACKED_BACKGROUND='214'
+POWERLEVEL9K_VCS_UNTRACKED_FOREGROUND='236'
+POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='196'
+POWERLEVEL9K_VCS_MODIFIED_FOREGROUND='236'
+
+# Quitar iconos del inicio
+POWERLEVEL9K_HOME_ICON=''
+POWERLEVEL9K_HOME_SUB_ICON=''
+POWERLEVEL9K_FOLDER_ICON=''
+
+# Vi-Mode
+POWERLEVEL9K_VI_MODE_INSERT_BACKGROUND='005'
+POWERLEVEL9K_VI_MODE_INSERT_FOREGROUND='236'
+POWERLEVEL9K_VI_MODE_NORMAL_BACKGROUND='245'
+POWERLEVEL9K_VI_MODE_NORMAL_FOREGROUND='236'
+```
+* Font is [Monaco for powerline](https://gist.github.com/epegzz/1634235)
+* The terminal is **zsh**
+* Colour scheme is [gruvbox](https://github.com/morhetz/gruvbox)
