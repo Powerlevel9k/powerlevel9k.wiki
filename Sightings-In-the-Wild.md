@@ -15,6 +15,12 @@
   - [Personalizar terminal en ubuntu - Spanish](http://soyandreshernandez.com/personalizar-terminal-en-ubuntu/)
   - [Oh my ZSH - French](http://timotheearnauld.com/?p=113)
   - [Feeling like a real developer](http://mikelindegarde.com/post/2016/03/10/feeling-like-a-real-developer.aspx) - Powerlevel9k on windows
+  - [安装zsh 主题 Powerlevel9k](http://blog.freedomlang.com/716.html)
+  - [كيفية تخصيص الكونسول الخاص بتوزيعتك](https://aosus.org/t/topic/468)
+  - [Set up Powerlevel9k on Oh My ZSH](http://blog.natetodd.com/set-up-powerlevel9k-on-oh-my-zsh/)
+  - [OH-MY-ZSH unter Ubuntu](https://www.tscheckenbach.me/blog/oh-my-zsh-installer)
+  - [Terminal优化](https://looneyren.gitbooks.io/mac-setup/content/setup/terminal.html)
+  - [UBUNTU INSTALLING OHMYZSH AND NUMIX](http://log-oh786.rhcloud.com/ubuntu-installing-ohmyzsh-and-numix/)
 
 #### Stack Overflow
 
