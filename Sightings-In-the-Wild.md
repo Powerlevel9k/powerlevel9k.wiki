@@ -30,6 +30,7 @@
 #### Other Projects that use powerlevel9k
 
   - [devstrap](http://indiedotkim.github.io/devstrap)
+  - [bklyn-zsh](https://github.com/gporrata/bklyn-zsh) - A ZSH theme based on powerlevel9k
 
 #### Videos
 
