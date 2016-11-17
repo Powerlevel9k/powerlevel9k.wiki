@@ -21,6 +21,7 @@
   - [OH-MY-ZSH unter Ubuntu](https://www.tscheckenbach.me/blog/oh-my-zsh-installer)
   - [Terminal优化](https://looneyren.gitbooks.io/mac-setup/content/setup/terminal.html)
   - [UBUNTU INSTALLING OHMYZSH AND NUMIX](http://log-oh786.rhcloud.com/ubuntu-installing-ohmyzsh-and-numix/)
+  - [Pretty Terminal](http://apanatshka.github.io/compsci/2016/07/23/pretty-terminal/)
 
 #### Stack Overflow
 
