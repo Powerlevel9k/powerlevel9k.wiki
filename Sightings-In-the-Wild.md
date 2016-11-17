@@ -23,6 +23,7 @@
   - [UBUNTU INSTALLING OHMYZSH AND NUMIX](http://log-oh786.rhcloud.com/ubuntu-installing-ohmyzsh-and-numix/)
   - [Pretty Terminal](http://apanatshka.github.io/compsci/2016/07/23/pretty-terminal/)
   - [What Terminal Is Leo Using?](https://leocardz.com/what-terminal-is-leo-using-83c4b9af9e18#.sbus65rvn)
+  - [Mejora tu flujo de trabajo : Optimizar la Shell](https://kaosdev.xyz/mejora-tu-flujo-de-trabajo-optimizar-la-shell-236124983959#.8hbjdafzv)
 
 #### Stack Overflow
 
