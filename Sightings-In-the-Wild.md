@@ -22,6 +22,7 @@
   - [Terminal优化](https://looneyren.gitbooks.io/mac-setup/content/setup/terminal.html)
   - [UBUNTU INSTALLING OHMYZSH AND NUMIX](http://log-oh786.rhcloud.com/ubuntu-installing-ohmyzsh-and-numix/)
   - [Pretty Terminal](http://apanatshka.github.io/compsci/2016/07/23/pretty-terminal/)
+  - [What Terminal Is Leo Using?](https://leocardz.com/what-terminal-is-leo-using-83c4b9af9e18#.sbus65rvn)
 
 #### Stack Overflow
 
