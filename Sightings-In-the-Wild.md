@@ -26,6 +26,8 @@
   - [Mejora tu flujo de trabajo : Optimizar la Shell](https://kaosdev.xyz/mejora-tu-flujo-de-trabajo-optimizar-la-shell-236124983959#.8hbjdafzv)
   - [Supercharge Your Shell](https://medium.com/@crobin/supercharge-your-command-line-605e49938de3#.ywkqcw8fw)
   - [Make your linux look SICK](https://medium.com/@yashwanthreddy.g/make-your-linux-look-sick-325a13da928b#.qwnm60kno)
+  - [My Current Terminal - Mukesh Thawani](http://mukeshthawani.com/my-terminal)
+  - [มาใช้ zsh กัน มัน Cool กว่าเยอะ]()
 
 #### Stack Overflow
 
