@@ -28,6 +28,7 @@
   - [Make your linux look SICK](https://medium.com/@yashwanthreddy.g/make-your-linux-look-sick-325a13da928b#.qwnm60kno)
   - [My Current Terminal - Mukesh Thawani](http://mukeshthawani.com/my-terminal)
   - [มาใช้ zsh กัน มัน Cool กว่าเยอะ]()
+  - [This Week in Solus Install](https://solus-project.com/2016/12/11/this-week-in-solus-install-40/)
 
 #### Stack Overflow
 
