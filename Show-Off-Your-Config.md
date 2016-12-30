@@ -139,7 +139,7 @@ Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com
 
 ![rjorgenson powerlevel9k](https://camo.githubusercontent.com/271270ea1d1d922b273047e87dda206b95e80e5b/687474703a2f2f692e696d6775722e636f6d2f4c634c31566e502e706e67)
 
-Font is [SourceCodePro+Powerline+Awesome Regular at 10pt](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) with [Solarized Dark](http://ethanschoonover.com/solarized) color scheme.
+Font is [SourceCodePro+Powerline+Awesome Regular at 10pt](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) with [Solarized Dark High Contrast](https://gist.github.com/heisters/1015503) color scheme for [iTerm2](https://www.iterm2.com/).
 
 ```zsh
 POWERLEVEL9K_MODE='awesome-patched'
