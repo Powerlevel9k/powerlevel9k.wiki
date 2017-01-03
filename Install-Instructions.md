@@ -119,11 +119,11 @@ To install this theme for use in ZIM, clone this repository into your
     $ git clone https://github.com/bhilburn/powerlevel9k.git ~/.zim/modules/prompt/external-themes/powerlevel9k
     $ ln -s ~/.zim/modules/prompt/external-themes/powerlevel9k/powerlevel9k.zsh-theme ~/.zim/modules/prompt/functions/prompt_powerlevel9k_setup
 
-Add this in your `~/.zshrc`:
+Add this at the beginning of your `~/.zshrc`:
 
     POWERLEVEL9K_INSTALLATION_PATH=~/.zim/modules/prompt/external-themes/powerlevel9k/powerlevel9k.zsh-theme
 
-You then need to select this theme in your `~/.zim`:
+You then need to select this theme in your `~/.zimrc`:
 
     zprompt_theme='powerlevel9k'
 
