@@ -293,7 +293,7 @@ export DEFAULT_USER="$USER"
 * Color scheme is [Darkside](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Darkside.itermcolors)
 
 
-#### letientai299's configuration
+##### letientai299's configuration
 Two lines prompt with time segment on the second line left promt.
 
 ![letientai299 terminal theme](https://raw.githubusercontent.com/letientai299/dotfiles/master/images/terminal.png)
@@ -324,7 +324,7 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status nvm rvm background_jobs ram battery)
 * Font is [Source Code Pro + Powerline Awesome Regular](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) at 14pt (for bot Regular and Non-ASCII font). Copied from Falkor's config.
 * The color scheme is [aci](https://github.com/Mayccoll/Gogh/blob/master/content/themes.md#aci) from [Mayccoll/Gogh](https://github.com/Mayccoll/Gogh)
 
-### Tritlo's configuration
+##### Tritlo's configuration
 
 ![Tritlo's terminal theme](http://i.imgur.com/rNjW58X.png)
 
@@ -394,7 +394,7 @@ Powerlevel9k is then configured as follows:
 * The terminal is iTerm 3.
 * The colour scheme is [Molokai](https://github.com/mbadolato/iTerm2-Color-Schemes#molokai)
 
-### Miguelcarax's configuration
+##### Miguelcarax's configuration
 
 ![Carax's terminal](https://s15.postimg.org/h8hgfgo7f/Captura_de_pantalla_de_2016_09_17_17_08_59.png)
 
@@ -441,7 +441,7 @@ POWERLEVEL9K_VI_MODE_NORMAL_FOREGROUND='236'
 * The terminal is **zsh**
 * Colour scheme is [gruvbox](https://github.com/morhetz/gruvbox)
 
-#### CPAllianceP's configuration:
+##### CPAllianceP's configuration:
 
 ![CPAllianceP's terminal](http://img-host.org.ua/images/term.jpg)
 
