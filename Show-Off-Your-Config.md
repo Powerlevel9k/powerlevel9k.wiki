@@ -440,3 +440,38 @@ POWERLEVEL9K_VI_MODE_NORMAL_FOREGROUND='236'
 * Font is [Monaco for powerline](https://gist.github.com/epegzz/1634235)
 * The terminal is **zsh**
 * Colour scheme is [gruvbox](https://github.com/morhetz/gruvbox)
+
+#### CPAllianceP's configuration:
+
+![CPAllianceP's terminal](http://i12.pixs.ru/storage/5/0/4/termjpg_2766109_24686504.jpg)
+
+```sh
+POWERLEVEL9K_MODE='awesome-patched'
+POWERLEVEL9K_NODE_VERSION_BACKGROUND='28'
+POWERLEVEL9K_NODE_VERSION_FOREGROUND='15'
+POWERLEVEL9K_BACKGROUND_JOBS_ICON=''
+POWERLEVEL9K_VCS_STAGED_ICON='\u00b1'
+POWERLEVEL9K_VCS_UNTRACKED_ICON='\u25CF'
+POWERLEVEL9K_VCS_UNSTAGED_ICON='\u00b1'
+POWERLEVEL9K_VCS_INCOMING_CHANGES_ICON='\u2193'
+POWERLEVEL9K_VCS_OUTGOING_CHANGES_ICON='\u2191'
+POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='yellow'
+POWERLEVEL9K_VCS_UNTRACKED_BACKGROUND='yellow'
+POWERLEVEL9K_STATUS_OK_BACKGROUND="black"
+POWERLEVEL9K_STATUS_OK_FOREGROUND="green"
+POWERLEVEL9K_STATUS_ERROR_BACKGROUND="black"
+POWERLEVEL9K_STATUS_ERROR_FOREGROUND="red"
+POWERLEVEL9K_TIME_FORMAT="%D{%H:%M  \uE868  %d.%m.%y}"
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(status background_jobs root_indicator context dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(virtualenv nvm load ram rbenv time)
+POWERLEVEL9K_CHANGESET_HASH_LENGTH=6
+POWERLEVEL9K_SHORTEN_STRATEGY="truncate_middle"
+POWERLEVEL9K_SHORTEN_DIR_LENGTH=4
+POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX=""
+POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX=" ❯ "
+```
+* OS is Arch Linux
+* Font is [Droid Sans Mono Slashed for Powerline Regular 14pt](https://github.com/powerline/fonts/tree/master/DroidSansMonoSlashed)
+* The terminal is [Terminix](https://github.com/gnunn1/terminix)
+* The color scheme is [Material Colors](https://github.com/Mayccoll/Gogh/blob/master/content/themes.md#material-colors)
