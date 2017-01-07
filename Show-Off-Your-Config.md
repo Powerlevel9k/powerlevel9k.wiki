@@ -472,6 +472,6 @@ POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX=""
 POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX=" ❯ "
 ```
 * OS is Arch Linux
-* Font is [Droid Sans Mono Slashed for Powerline Regular 14pt](https://github.com/powerline/fonts/tree/master/DroidSansMonoSlashed)
+* Font is [Source Code Pro Medium 11pt](https://github.com/adobe-fonts/source-code-pro)
 * The terminal is [Terminix](https://github.com/gnunn1/terminix)
 * The color scheme is [Material Colors](https://github.com/Mayccoll/Gogh/blob/master/content/themes.md#material-colors)
