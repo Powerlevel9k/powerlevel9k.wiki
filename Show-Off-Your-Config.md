@@ -443,7 +443,7 @@ POWERLEVEL9K_VI_MODE_NORMAL_FOREGROUND='236'
 
 #### CPAllianceP's configuration:
 
-![CPAllianceP's terminal](http://i12.pixs.ru/storage/5/0/4/termjpg_2766109_24686504.jpg)
+![CPAllianceP's terminal](http://img-host.org.ua/images/term.jpg)
 
 ```sh
 POWERLEVEL9K_MODE='awesome-patched'
