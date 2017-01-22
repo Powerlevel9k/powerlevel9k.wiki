@@ -29,6 +29,7 @@
   - [My Current Terminal - Mukesh Thawani](http://mukeshthawani.com/my-terminal)
   - [มาใช้ zsh กัน มัน Cool กว่าเยอะ]()
   - [This Week in Solus Install](https://solus-project.com/2016/12/11/this-week-in-solus-install-40/)
+  - [Kevin Smets installation instructions](https://gist.github.com/kevin-smets/8568070)
 
 #### Stack Overflow
 
