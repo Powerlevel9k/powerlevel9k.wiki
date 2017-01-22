@@ -10,7 +10,13 @@ There are two steps to start using this theme:
  7. [Antibody Install](#option-7-install-for-antibody)
  8. [ZPM Install](#option-8-install-for-zpm)
  9. [ZIM Install](#option-9-install-for-zim)
-2. [Install Powerline-Patched Fonts](#step-2-install-powerline-fonts)
+2. [Install a Powerline Font](#step-2-install-a-powerline-font)
+ 1. [Option 1: Use a Font that is Powerline Ready](#option-1-use-a-font-that-is-powerline-ready)
+ 2. [Option 2: Install Powerline Fonts](#option-2-install-powerline-fonts)
+ 3. [Option 3: Install Awesome Powerline Fonts](#option-3-install-awesome-powerline-fonts)
+
+
+
 
 To get the most out of Powerlevel9k, you need to install both the theme as well
 as Powerline-patched fonts, if you don't have them installed already. If you
@@ -130,19 +136,22 @@ You then need to select this theme in your `~/.zimrc`:
 Note that you should define any customizations at the top of your `.zshrc` just below `POWERLEVEL9K_INSTALLATION_PATH`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-#### Step 2: Install Powerline Fonts
-Technically, you don't *have* to install Powerline fonts. If you are using
-a font that has some of the basic glyphs we need, you can use the theme in
-`compatible` mode - see the third option, below.
+#### Step 2: Install a Powerline Font
+In order for the theme to render properly, you need a font that has the "Powerline" glyphs. These are used at the start & end of the segments to produce the "powerline" appearance. Additionally, if your font includes any of the expanded gif set, Powerlevel9k is capable of making use of those to produce a very nice prompt.
 
-To get the most out of theme, though, you'll want Powerline-patched fonts. There
-are two varieties of these: 'Powerline Fonts' and 'Awesome Powerline
-Fonts'. The latter includes additional glyphs that aren't required for a normal
-install.
+**N.B.:** If Powerlevel9k is not working properly, it is almost always the case that the fonts were not properly installed, or you have not configured your terminal to use a Powerline-patched font!
 
-Do one of the following:
+There are four ways you can get a Powerline font:
 
-##### Option 1: Install Powerline Fonts
+##### Option 1: Use a Font that is Powerline-Ready
+
+There are now some fonts, meant specifically for software programmers, that not only have the necessary powerline glyphs but also many of the additional glyphs from [Font Awesome](fontawesome.io). The most well-known is [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro), which is usually available from your OS's package manager.
+
+Once you have installed the font, configure your terminal to use that font. Powerlevel9k should then work immediately, with no additional configuration. If you wish to take advantage of the additional glyphs, put the following in your `~/.zshrc`:
+
+    POWERLEVEL9K_MODE='awesome-fontconfig'
+
+##### Option 2: Install Powerline Fonts
 
 You can find the [installation instructions for Powerline Fonts here]
 (https://powerline.readthedocs.org/en/latest/installation/linux.html#fonts-installation).
@@ -156,11 +165,7 @@ emulator the Powerline font you want to use.
 This is the default mode for `Powerlevel9k`, and no further configuration is
 necessary.
 
-**N.B.:** If Powerlevel9k is not working properly, it is almost always the case
-that the fonts were not properly installed, or you have not configured your
-terminal to use a Powerline-patched font!
-
-##### Option 2: Install Awesome Powerline Fonts
+##### Option 3: Install Awesome Powerline Fonts
 
 Alternatively, you can install [Awesome Terminal
 Fonts](https://github.com/gabrielelana/awesome-terminal-fonts), which provide
@@ -185,18 +190,3 @@ Note that if you prefer flat segment transitions, you can use the following with
 Which looks like this:
 
 ![](https://cloud.githubusercontent.com/assets/1544760/7981324/76d0eb5a-0aae-11e5-9608-d662123d0b0a.png)
-
-##### Option 3: Compatible Mode
-
-This option is best if you prefer not to install additional fonts. This option
-will work out-of-the-box if your your terminal font supports the segment
-separator characters `\uE0B0` (left segment separator) and `\uE0B2` (right
-segment separator).
-
-All you need to do to in this case is install the `Powerlevel9k` theme itself,
-as explained above, and then define the following in your `~/.zshrc`:
-
-    POWERLEVEL9K_MODE='compatible'
-
-Note that depending on your terminal font, this may still not render
-appropriately. This configuration should be used as a back-up.
