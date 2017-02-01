@@ -145,7 +145,7 @@ There are four ways you can get a Powerline font:
 
 ##### Option 1: Use a Font that is Powerline-Ready
 
-There are now some fonts, meant specifically for software programmers, that not only have the necessary powerline glyphs but also many of the additional glyphs from [Font Awesome](fontawesome.io). The most well-known is [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro), which is usually available from your OS's package manager.
+There are now some fonts, meant specifically for software programmers, that not only have the necessary powerline glyphs but also many of the additional glyphs from [Font Awesome](http://fontawesome.io/). The most well-known is [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro), which is usually available from your OS's package manager.
 
 Once you have installed the font, configure your terminal to use that font. Powerlevel9k should then work immediately, with no additional configuration. If you wish to take advantage of the additional glyphs, put the following in your `~/.zshrc` **before you specify the powerlevel9k theme**:
 
