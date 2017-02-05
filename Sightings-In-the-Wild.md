@@ -30,6 +30,7 @@
   - [มาใช้ zsh กัน มัน Cool กว่าเยอะ]()
   - [This Week in Solus Install](https://solus-project.com/2016/12/11/this-week-in-solus-install-40/)
   - [Kevin Smets installation instructions](https://gist.github.com/kevin-smets/8568070)
+  - [Carl Alexander - 2016 Macbook pro setup](https://carlalexander.ca/2016-macbook-pro-setup/)
 
 #### Stack Overflow
 
