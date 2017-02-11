@@ -31,6 +31,7 @@
   - [This Week in Solus Install](https://solus-project.com/2016/12/11/this-week-in-solus-install-40/)
   - [Kevin Smets installation instructions](https://gist.github.com/kevin-smets/8568070)
   - [Carl Alexander - 2016 Macbook pro setup](https://carlalexander.ca/2016-macbook-pro-setup/)
+  - [Fscking about with zsh, p9k and nerd-fonts](https://ubuntu-mate.community/t/fscking-about-with-zsh-pl9k-and-nerd-fonts/11272)
 
 #### Stack Overflow
 
