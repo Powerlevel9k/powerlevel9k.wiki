@@ -27,6 +27,17 @@ POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX="↱"
 POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="↳ "
 ```
 
+#### Adding Newline After Prompt
+
+If you would like to add a newline after each prompt / print loop, like what's shown in the picture below:
+
+![](https://cloud.githubusercontent.com/assets/13166286/23095963/5b3d05da-f64e-11e6-8334-58e9cb1da3ab.png)
+
+Then just set the following in your `~/.zshrc`:
+```zsh
+POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
+```
+
 #### Disable Right Prompt
 
 If you do not want a right prompt, you can completely disable it by setting:
