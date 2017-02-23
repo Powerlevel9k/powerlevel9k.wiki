@@ -32,6 +32,7 @@
   - [Kevin Smets installation instructions](https://gist.github.com/kevin-smets/8568070)
   - [Carl Alexander - 2016 Macbook pro setup](https://carlalexander.ca/2016-macbook-pro-setup/)
   - [Fscking about with zsh, p9k and nerd-fonts](https://ubuntu-mate.community/t/fscking-about-with-zsh-pl9k-and-nerd-fonts/11272)
+  - [【Sierra対応】mac開発環境構築の自動化](http://qiita.com/AkkeyLab/items/68680a397d545a2dfaff)
 
 #### Stack Overflow
 
