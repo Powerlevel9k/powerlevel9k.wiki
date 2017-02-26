@@ -139,7 +139,7 @@ Note that you should define any customizations at the top of your `.zshrc` just 
 #### Step 2: Install a Powerline Font
 In order for the theme to render properly, you need a font that has the "Powerline" glyphs. These are used at the start & end of the segments to produce the "powerline" appearance. Additionally, if your font includes any of the expanded gif set, Powerlevel9k is capable of making use of those to produce a very nice prompt.
 
-**N.B.:** If Powerlevel9k is not working properly, it is almost always the case that the fonts were not properly installed, or you have not configured your terminal to use a Powerline-patched font!
+**N.B.:** If Powerlevel9k is not working properly, it is almost always the case that the fonts were not properly installed, or you have not configured your terminal to use a Powerline-patched font - ([you must change it](https://github.com/powerline/fonts/issues/185))!
 
 There are four ways you can get a Powerline font:
 
