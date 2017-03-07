@@ -33,6 +33,7 @@
   - [Carl Alexander - 2016 Macbook pro setup](https://carlalexander.ca/2016-macbook-pro-setup/)
   - [Fscking about with zsh, p9k and nerd-fonts](https://ubuntu-mate.community/t/fscking-about-with-zsh-pl9k-and-nerd-fonts/11272)
   - [【Sierra対応】mac開発環境構築の自動化](http://qiita.com/AkkeyLab/items/68680a397d545a2dfaff)
+  - [IOS Dev setup - customize your terminal](https://medium.com/jen-hamilton/ios-dev-setup-customize-your-terminal-6048e7a43041#.ixbrb2don)
 
 #### Stack Overflow
 
