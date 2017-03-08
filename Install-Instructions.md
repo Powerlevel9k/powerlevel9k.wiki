@@ -135,7 +135,7 @@ Note that you should define any customizations at the top of your `.zshrc` just 
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
 #### Step 2: Install a Powerline Font
-In order for the theme to render properly, you need a font that has the "Powerline" glyphs. These are used at the start & end of the segments to produce the "powerline" appearance. Additionally, if your font includes any of the expanded gif set, Powerlevel9k is capable of making use of those to produce a very nice prompt.
+In order for the theme to render properly, you need a font that has the "Powerline" glyphs. These are used at the start & end of the segments to produce the "powerline" appearance. Additionally, if your font includes any of the expanded glyph set, Powerlevel9k is capable of making use of those to produce a very nice prompt.
 
 **N.B.:** If Powerlevel9k is not working properly, it is almost always the case that the fonts were not properly installed, or you have not configured your terminal to use a Powerline-patched font - ([you must change it](https://github.com/powerline/fonts/issues/185))!
 
@@ -143,9 +143,11 @@ There are four ways you can get a Powerline font:
 
 ##### Option 1: Use a Font that is Powerline-Ready
 
-There are now some fonts, meant specifically for software programmers, that not only have the necessary powerline glyphs but also many of the additional glyphs from [Font Awesome](http://fontawesome.io/). The most well-known is [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro), which is usually available from your OS's package manager.
+There are now some fonts, meant specifically for software programmers, that not only provide the necessary powerline glyphs but may also have some of the additional glyphs from [Font Awesome](http://fontawesome.io/). The most well-known is [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro), which is usually available from your OS's package manager.
 
-Once you have installed the font, configure your terminal to use that font. Powerlevel9k should then work immediately, with no additional configuration. If you wish to take advantage of the additional glyphs, put the following in your `~/.zshrc` **before you specify the powerlevel9k theme**:
+Once you have installed the font, configure your terminal to use that font. Powerlevel9k should then work immediately, with no additional configuration.
+
+If you wish to take advantage of the additional glyphs, put the following in your `~/.zshrc` **before you specify the powerlevel9k theme**:
 
     POWERLEVEL9K_MODE='awesome-fontconfig'
 
@@ -185,6 +187,6 @@ Note that if you prefer flat segment transitions, you can use the following with
 
 ##### Option 4: Install Nerd-Fonts
 
-The [Nerd-Fonts](https://github.com/ryanoasis/nerd-fonts) project is an effort to create fonts truly tricked out with as many glyphs as possible. You can use a nerd-font by configuring the following in your `~/.zshrc`:
+The [Nerd-Fonts](https://github.com/ryanoasis/nerd-fonts) project is an effort to create fonts truly tricked out with as many glyphs as possible. After installing `nerd-fonts` and configuring your terminal emulator to use one, configure Powerlevel9k by putting the following in your `~/.zshrc`:
 
     POWERLEVEL9K_MODE='nerdfont-fontconfig'
