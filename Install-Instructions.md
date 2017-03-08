@@ -14,9 +14,7 @@ There are two steps to start using this theme:
  1. [Option 1: Use a Font that is Powerline Ready](#option-1-use-a-font-that-is-powerline-ready)
  2. [Option 2: Install Powerline Fonts](#option-2-install-powerline-fonts)
  3. [Option 3: Install Awesome Powerline Fonts](#option-3-install-awesome-powerline-fonts)
-
-
-
+ 4. [Option 4: Install Nerd-Fonts](#option-4-install-nerd-fonts)
 
 To get the most out of Powerlevel9k, you need to install both the theme as well
 as Powerline-patched fonts, if you don't have them installed already. If you
@@ -185,6 +183,8 @@ Note that if you prefer flat segment transitions, you can use the following with
 
     POWERLEVEL9K_MODE='flat'
 
-Which looks like this:
+##### Option 4: Install Nerd-Fonts
 
-![](https://cloud.githubusercontent.com/assets/1544760/7981324/76d0eb5a-0aae-11e5-9608-d662123d0b0a.png)
+The [Nerd-Fonts](https://github.com/ryanoasis/nerd-fonts) project is an effort to create fonts truly tricked out with as many glyphs as possible. You can use a nerd-font by configuring the following in your `~/.zshrc`:
+
+    POWERLEVEL9K_MODE='nerdfont-fontconfig'
