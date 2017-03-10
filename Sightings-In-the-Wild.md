@@ -1,3 +1,6 @@
+#### Announcements
+  - ['Shattered', the SHA1 hash breakage, features Powerlevel9k in its screenshots](http://shattered.io/)
+
 #### Blog Posts
 
   - [ZSH: A shell on steroids](https://blog.confirm.ch/zsh-a-shell-on-steroids/)
