@@ -8,6 +8,99 @@ If you have a special configuration show it here!
 
 #### Configurations
 
+##### Semartin's Configuration: 
+![Semartin's Setup](http://imgur.com/a/QHJvP)
+
+Font is `SourceCodePro+Powerline+Awesome Regular 14`. 
+
+The setup below plays the current spotify track and gives the current internet status. A blue space shuttle if there is an ethernet connection, red power symbol if no internet, and wifi with color corresponding to signal quality. Enjoy!
+
+```sh
+POWERLEVEL9K_MODE='awesome-fontconfig'
+ZSH_THEME="powerlevel9k/powerlevel9k"
+
+prompt_zsh_showStatus () {
+	local color='%F{white}'
+  state=`osascript -e 'tell application "Spotify" to player state as string'`;
+  if [ $state = "playing" ]; then
+    artist=`osascript -e 'tell application "Spotify" to artist of current track as string'`;
+    track=`osascript -e 'tell application "Spotify" to name of current track as string'`;
+
+    echo -n "%{$color%}  $artist - $track ";
+  fi
+}
+
+# Tries to detect internet and falls back to wifi signal quality
+## \uf1eb is wifi symbol ()
+### red - unusable (< -85dB)
+### yellow - acceptable (< -75dB)
+### green - excellent (< -55dB)
+### blue - near perfect (> -55dB)
+## \uf197 is space shuttle () when internet connection
+### blue - connected by hardline (no wifi signal)
+## \uf011 is a power off button () when no internet
+### red - no connection
+
+zsh_internet_signal(){
+  local signal=$(airport -I | grep agrCtlRSSI | awk '{print $2}')
+  local net=$(curl -D- -o /dev/null -s http://www.google.com | grep HTTP/1.1 | awk '{print $2}')
+  local color='%F{yellow}'
+  local symbol='\uf197'
+
+  if [[ ! -z "${signal// }" ]] && [[ $signal -lt -85 ]] ; 
+    then color='%F{red}' ; symbol="\uf1eb" ;
+  fi
+
+  if [[ ! -z "${signal// }" ]] && [[ $signal -gt -85 ]] ; 
+    then color='%F{yellow}' ; symbol="\uf1eb" ;
+  fi
+
+  if [[ ! -z "${signal// }" ]] && [[ $signal -gt -75 ]] ; 
+    then color='%F{green}' ; symbol="\uf1eb" ;
+  fi
+
+  if [[ ! -z "${signal// }" ]] && [[ $signal -gt -55 ]] ; 
+    then color='%F{blue}' ; symbol="\uf011" ;
+  fi
+
+  if [[ -z "${signal// }" ]] && [[ "$net" -eq 200 ]] ; 
+    then color='%F{blue}' ;
+  fi
+
+  if [[ -z "${signal// }" ]] && [[ "$net" -ne 200 ]] ; 
+    then color='%F{red}' ; symbol="\uf011" ;
+  fi
+  echo -n "%{$color%}$symbol " # \f1eb is wifi bars
+}
+
+## POWERLEVEL9K SETTINGS ##
+POWERLEVEL9K_STATUS_VERBOSE=false
+POWERLEVEL9K_STATUS_OK_IN_NON_VERBOSE=true
+POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX=''
+POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="%K{white}%F{black} \UE12E `date +%T` %f%k%F{white}%f "
+POWERLEVEL9K_SHORTEN_DIR_LENGTH=2
+POWERLEVEL9K_CUSTOM_INTERNET_SIGNAL="zsh_internet_signal"
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(custom_internet_signal os_icon  dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status zsh_showStatus)
+POWERLEVEL9K_OS_ICON_BACKGROUND="white"
+POWERLEVEL9K_OS_ICON_FOREGROUND="blue"
+POWERLEVEL9K_DIR_HOME_FOREGROUND="white"
+POWERLEVEL9K_DIR_HOME_SUBFOLDER_FOREGROUND="white"
+POWERLEVEL9K_DIR_DEFAULT_FOREGROUND="white"
+POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
+##
+```
+OS is `OSX El Capitan`, terminal is `iTerm`, theme is based off of `Cobalt2` with customized pallette.
+
+To get the Currently playing Spotify track to work:
+OSX
+```zsh
+brew install shpotify
+```
+
+Spotify implementation from [Sevenfoxes Config (Below)](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#sevenfoxess-configuration)
+
 ##### tunnckoCore configuration:
 
 ![Charlike Mike Reagent zsh theme screenshot](https://cloud.githubusercontent.com/assets/5038030/15469159/0fc514f4-20f1-11e6-9145-a6b8f8b1bebe.png)
