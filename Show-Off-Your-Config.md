@@ -9,7 +9,7 @@ If you have a special configuration show it here!
 #### Configurations
 
 ##### Semartin's Configuration: 
-![Semartin's Setup](http://imgur.com/a/QHJvP)
+![Semartin's Setup](http://i.imgur.com/krA7mFu.png)
 
 Font is `SourceCodePro+Powerline+Awesome Regular 14`. 
 
