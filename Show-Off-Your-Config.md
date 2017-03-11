@@ -13,7 +13,7 @@ If you have a special configuration show it here!
 
 Font is `SourceCodePro+Powerline+Awesome Regular 14`. 
 
-The setup below plays the current spotify track and gives the current internet status. A blue space shuttle if there is an ethernet connection, red power symbol if no internet, and wifi with color corresponding to signal quality. Enjoy!
+The setup below displays the currently playing spotify track and gives the current internet status as a colored symbol. There is a blue space shuttle if there is an ethernet connection, red power symbol if no internet, and wifi symbol with color corresponding to signal quality. Enjoy!
 
 ```sh
 POWERLEVEL9K_MODE='awesome-fontconfig'
