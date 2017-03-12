@@ -13,7 +13,9 @@ If you have a special configuration show it here!
 
 Font is `SourceCodePro+Powerline+Awesome Regular 14`. 
 
-The setup below displays the currently playing spotify track and gives the current internet status as a colored symbol. There is a blue space shuttle if there is an ethernet connection, red power symbol if no internet, and wifi symbol with color corresponding to signal quality. Enjoy!
+The setup below displays the currently playing spotify track and gives the current internet status as a colored symbol. There is a blue space shuttle if there is an ethernet connection, red power symbol if no detectable internet, and a color-coded wifi symbol that corresponds to [Signal Quality](http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html)!
+
+Enjoy. 👍 
 
 ```sh
 POWERLEVEL9K_MODE='awesome-fontconfig'
@@ -26,50 +28,54 @@ prompt_zsh_showStatus () {
     artist=`osascript -e 'tell application "Spotify" to artist of current track as string'`;
     track=`osascript -e 'tell application "Spotify" to name of current track as string'`;
 
-    echo -n "%{$color%}  $artist - $track ";
+      echo -n "%{$color%}  $artist - $track " ; 
+
   fi
 }
 
-# Tries to detect internet and falls back to wifi signal quality
-## \uf1eb is wifi symbol ()
-### red - unusable (< -85dB)
-### yellow - acceptable (< -75dB)
-### green - excellent (< -55dB)
-### blue - near perfect (> -55dB)
-## \uf197 is space shuttle () when internet connection
-### blue - connected by hardline (no wifi signal)
-## \uf011 is a power off button () when no internet
-### red - no connection
-
 zsh_internet_signal(){
+  #source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
+  #source on signal levels  - http://www.speedguide.net/faq/how-to-read-rssisignal-and-snrnoise-ratings-440
   local signal=$(airport -I | grep agrCtlRSSI | awk '{print $2}')
+  local noise=$(airport -I | grep agrCtlNoise | awk '{print $2}')
   local net=$(curl -D- -o /dev/null -s http://www.google.com | grep HTTP/1.1 | awk '{print $2}')
   local color='%F{yellow}'
-  local symbol='\uf197'
+  local symbol="\uf197"
 
-  if [[ ! -z "${signal// }" ]] && [[ $signal -lt -85 ]] ; 
-    then color='%F{red}' ; symbol="\uf1eb" ;
+  # Excellent Signal (5 bars)
+  if [[ ! -z "${signal// }" ]] && [[ $signal/$noise -gt 40 ]] ; 
+    then color='%F{blue}' ; symbol="\uf1eb" ;
   fi
 
-  if [[ ! -z "${signal// }" ]] && [[ $signal -gt -85 ]] ; 
-    then color='%F{yellow}' ; symbol="\uf1eb" ;
-  fi
-
-  if [[ ! -z "${signal// }" ]] && [[ $signal -gt -75 ]] ; 
+  # Good Signal (3-4 bars)
+  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 40 -a $signal/$noise -gt 25 ] ; 
     then color='%F{green}' ; symbol="\uf1eb" ;
   fi
 
-  if [[ ! -z "${signal// }" ]] && [[ $signal -gt -55 ]] ; 
-    then color='%F{blue}' ; symbol="\uf011" ;
+  # Low Signal (2 bars)
+  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 25 -a $signal/$noise -gt 15 ] ; 
+    then color='%F{yellow}' ; symbol="\uf1eb" ;
   fi
 
-  if [[ -z "${signal// }" ]] && [[ "$net" -eq 200 ]] ; 
-    then color='%F{blue}' ;
+  # Very Low Signal (1 bar)
+  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 15 -a $signal/$noise -gt 10 ] ; 
+    then color='%F{red}' ; symbol="\uf1eb" ;
+  fi
+
+  # No Signal - No Internet
+  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 10 ] ; 
+    then color='%F{red}' ; symbol="\uf011";
   fi
 
   if [[ -z "${signal// }" ]] && [[ "$net" -ne 200 ]] ; 
     then color='%F{red}' ; symbol="\uf011" ;
   fi
+
+  # Ethernet Connection (no wifi, hardline)
+  if [[ -z "${signal// }" ]] && [[ "$net" -eq 200 ]] ; 
+    then color='%F{blue}' ; symbol="\uf197" ;
+  fi
+
   echo -n "%{$color%}$symbol " # \f1eb is wifi bars
 }
 
@@ -93,12 +99,17 @@ POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 ```
 OS is `OSX El Capitan`, terminal is `iTerm`, theme is based off of `Cobalt2` with customized pallette.
 
-To get the Currently playing Spotify track to work:
+To get the Currently playing Spotify track to work, you need to install a small snippet:
 OSX
 ```zsh
 brew install shpotify
 ```
 
+To get the wireless signal monitoring to work, you need to create a symlink to your airport utility:
+OSX
+```zsh
+sudo ln -s /System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport /usr/sbin/airport
+```
 Spotify implementation from [Sevenfoxes Config (Below)](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#sevenfoxess-configuration)
 
 ##### tunnckoCore configuration:
