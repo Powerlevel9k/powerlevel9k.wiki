@@ -36,34 +36,36 @@ prompt_zsh_showStatus () {
 zsh_internet_signal(){
   #source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
   #source on signal levels  - http://www.speedguide.net/faq/how-to-read-rssisignal-and-snrnoise-ratings-440
-  local signal=$(airport -I | grep agrCtlRSSI | awk '{print $2}')
-  local noise=$(airport -I | grep agrCtlNoise | awk '{print $2}')
+	local signal=$(airport -I | grep agrCtlRSSI | awk '{print $2}' | sed 's/-//g')
+  local noise=$(airport -I | grep agrCtlNoise | awk '{print $2}' | sed 's/-//g')
+  local SNR=$(bc <<<"scale=2; $signal / $noise")
+
   local net=$(curl -D- -o /dev/null -s http://www.google.com | grep HTTP/1.1 | awk '{print $2}')
   local color='%F{yellow}'
   local symbol="\uf197"
 
   # Excellent Signal (5 bars)
-  if [[ ! -z "${signal// }" ]] && [[ $signal/$noise -gt 40 ]] ; 
+  if [[ ! -z "${signal// }" ]] && [[ $SNR -gt .40 ]] ; 
     then color='%F{blue}' ; symbol="\uf1eb" ;
   fi
 
   # Good Signal (3-4 bars)
-  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 40 -a $signal/$noise -gt 25 ] ; 
+  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .40 ]] && [[ $SNR -gt .25 ]] ; 
     then color='%F{green}' ; symbol="\uf1eb" ;
   fi
 
   # Low Signal (2 bars)
-  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 25 -a $signal/$noise -gt 15 ] ; 
+  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .25 ]] && [[ $SNR -gt .15 ]] ; 
     then color='%F{yellow}' ; symbol="\uf1eb" ;
   fi
 
   # Very Low Signal (1 bar)
-  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 15 -a $signal/$noise -gt 10 ] ; 
+  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .15 ]] && [[ $SNR -gt .10 ]] ; 
     then color='%F{red}' ; symbol="\uf1eb" ;
   fi
 
   # No Signal - No Internet
-  if [[ ! -z "${signal// }" ]] && [ ! $signal/$noise -gt 10 ] ; 
+  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .10 ]] ; 
     then color='%F{red}' ; symbol="\uf011";
   fi
 
