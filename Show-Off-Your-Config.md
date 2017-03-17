@@ -662,7 +662,7 @@ export DEFAULT_USER="v1rgul"
 export TERM="xterm-256color"
 export ZSH=/home/v1rgul/.oh-my-zsh
 
-ZSH_THEME="powerlevel9kMine/powerlevel9k"
+ZSH_THEME="powerlevel9k/powerlevel9k"
 POWERLEVEL9K_MODE="awesome-fontconfig"
 
 
