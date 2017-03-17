@@ -749,5 +749,5 @@ bindkey '^o' ranger-cd
 * OS is Ubuntu
 * Font is (Ubuntu) Monospace Regular
 * The terminal is gnome-terminal
-* The color scheme is Base 16 3024 Dark
+* The color scheme is `Base 16 3024 Dark`
 
