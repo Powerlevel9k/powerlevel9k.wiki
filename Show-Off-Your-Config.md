@@ -1,14 +1,14 @@
 If you have a special configuration show it here!
 
-#### Rules
+# Rules
 
 1. Provide an awesome screenshot.
 2. Provide your configuration.
 3. Share your color scheme & font.
 
-#### Configurations
+# Configurations
 
-##### Semartin's Configuration: 
+## Semartin's Configuration: 
 Several stacked terminal windows below to show different internet states...
 
 ![Semartin's Setup](http://i.imgur.com/krA7mFu.png)
@@ -116,7 +116,7 @@ sudo ln -s /System/Library/PrivateFrameworks/Apple80211.framework/Versions/Curre
 ```
 Spotify implementation from [Sevenfoxes Config (Below)](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#sevenfoxess-configuration)
 
-##### tunnckoCore configuration:
+## tunnckoCore configuration:
 
 ![Charlike Mike Reagent zsh theme screenshot](https://cloud.githubusercontent.com/assets/5038030/15469159/0fc514f4-20f1-11e6-9145-a6b8f8b1bebe.png)
 
@@ -137,7 +137,7 @@ POWERLEVEL9K_DIR_DEFAULT_FOREGROUND="white"
 
 OS is ArchLinux, terminal is `gnome-terminal`, theme is `Use colors from system theme` which is `Arc-Dark`, and the pallete is built-in `Tango`.
 
-##### bhilburn's configuration:
+## bhilburn's configuration:
 
 ![Ben Hilburn's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12149820/af22eb06-b45a-11e5-99b3-8a383659fc5f.png)
 
@@ -145,7 +145,7 @@ This is the default theme configuration with no additional settings.
 
 Color scheme is `Eighties-Dark` from [Gnome-Terminal Base16 Colors Themes](https://github.com/chriskempson/base16-gnome-terminal). Font is `DejaVu Sans Mono for Powerline Book`, 10pt.
 
-##### tacolizard's configuration:
+## tacolizard's configuration:
 
 ![screenshot](http://i.imgur.com/2sLVZ3R.png)
 
@@ -183,7 +183,7 @@ POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 
 Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular patched with font-awesome
 
-##### dritter's configuration:
+## dritter's configuration:
 
 ![bildschirmfoto 2015-09-28 um 23 58 47](https://cloud.githubusercontent.com/assets/1544760/10149938/0740fcae-663d-11e5-89cf-86a54c693a44.png)
 ```zsh
@@ -216,7 +216,7 @@ export DEFAULT_USER="$USER"
 
 The font is 10pt `SourceCodePro+Powerline+Awesome+Regular`, with the [Base 16 Google Dark](https://github.com/chriskempson/base16-gnome-terminal) color scheme.
 
-##### giladgo's configuration:
+## giladgo's configuration:
 
 ![screen shot 2015-09-29 at 09 58 36](https://cloud.githubusercontent.com/assets/1915716/10157373/44017de4-6692-11e5-9c0f-0854eb882b8c.png)
 
@@ -229,7 +229,7 @@ POWERLEVEL9K_NODE_VERSION_BACKGROUND='022'
 
 The font is 16pt `Inconsolata for Powerline`, with the [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Dark.itermcolors) color scheme.
 
-##### natemccurdy's configuration:
+## natemccurdy's configuration:
 
 ![nate powerlevel9k gif](http://i.imgur.com/wyBVZQy.gif)
 
@@ -243,7 +243,7 @@ POWERLEVEL9K_SHORTEN_DIR_LENGTH=3
 
 Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Dark.itermcolors) iterm2 colors.
 
-##### rjorgenson's configuration:
+## rjorgenson's configuration:
 
 ![rjorgenson powerlevel9k](https://camo.githubusercontent.com/271270ea1d1d922b273047e87dda206b95e80e5b/687474703a2f2f692e696d6775722e636f6d2f4c634c31566e502e706e67)
 
@@ -307,7 +307,7 @@ POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('status' 'os_icon' 'todo' 'context' 'dir' 'vc
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('nvm' 'rvm' 'load' 'ram_joined' 'battery' 'time')
 ```
 
-##### sevenfoxes's configuration:
+## sevenfoxes's configuration:
 ![sevenfoxes powerlevel9k](http://i.imgur.com/EaYpPff.png)
 
 ```zsh
@@ -358,7 +358,7 @@ prompt_zsh_showStatus () {
 ```
 
 
-##### Falkor's configuration:
+## Falkor's configuration:
 ![Falkor powerlevel9k](https://github.com/Falkor/dotfiles/blob/master/screenshots/screenshot_falkor_iterm.png)
 
 ~~~zsh
@@ -401,7 +401,7 @@ export DEFAULT_USER="$USER"
 * Color scheme is [Darkside](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Darkside.itermcolors)
 
 
-##### letientai299's configuration
+## letientai299's configuration
 Two lines prompt with time segment on the second line left promt.
 
 ![letientai299 terminal theme](https://raw.githubusercontent.com/letientai299/dotfiles/master/images/terminal.png)
@@ -432,7 +432,7 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status nvm rvm background_jobs ram battery)
 * Font is [Source Code Pro + Powerline Awesome Regular](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) at 14pt (for bot Regular and Non-ASCII font). Copied from Falkor's config.
 * The color scheme is [aci](https://github.com/Mayccoll/Gogh/blob/master/content/themes.md#aci) from [Mayccoll/Gogh](https://github.com/Mayccoll/Gogh)
 
-##### Tritlo's configuration
+## Tritlo's configuration
 
 ![Tritlo's terminal theme](http://i.imgur.com/rNjW58X.png)
 
@@ -502,7 +502,7 @@ Powerlevel9k is then configured as follows:
 * The terminal is iTerm 3.
 * The colour scheme is [Molokai](https://github.com/mbadolato/iTerm2-Color-Schemes#molokai)
 
-##### Miguelcarax's configuration
+## Miguelcarax's configuration
 
 ![Carax's terminal](https://s15.postimg.org/h8hgfgo7f/Captura_de_pantalla_de_2016_09_17_17_08_59.png)
 
@@ -549,7 +549,7 @@ POWERLEVEL9K_VI_MODE_NORMAL_FOREGROUND='236'
 * The terminal is **zsh**
 * Colour scheme is [gruvbox](https://github.com/morhetz/gruvbox)
 
-##### CPAllianceP's configuration:
+## CPAllianceP's configuration:
 
 ![CPAllianceP's terminal](http://img-host.org.ua/images/term.jpg)
 
@@ -586,7 +586,7 @@ POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX=" ❯ "
 
 
 
-##### Nselimis's configuration:
+## Nselimis's configuration:
 
 ![Nselimis's terminal](https://i.imgur.com/9WwwSTo.png)
 
@@ -652,4 +652,102 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('load' 'ram' 'history' 'todo' 'time')
 * Font is Knack Regular Nerd FOnt COmplete 14pt
 * The terminal is iTerm2
 * The color scheme is Seti
+
+## V1rgul's configuration:
+
+![V1rgul's terminal](https://gifyu.com/images/p9k_2_.gif)
+
+```sh
+export DEFAULT_USER="v1rgul"
+export TERM="xterm-256color"
+export ZSH=/home/v1rgul/.oh-my-zsh
+
+ZSH_THEME="powerlevel9kMine/powerlevel9k"
+POWERLEVEL9K_MODE="awesome-fontconfig"
+
+
+POWERLEVEL9K_FOLDER_ICON=''
+POWERLEVEL9K_HOME_SUB_ICON='$(print_icon "HOME_ICON")'
+POWERLEVEL9K_DIR_PATH_SEPARATOR=' $(print_icon "LEFT_SUBSEGMENT_SEPARATOR") '
+
+POWERLEVEL9K_COMMAND_EXECUTION_TIME_THRESHOLD=0
+
+POWERLEVEL9K_DIR_OMIT_FIRST_CHARACTER=true
+
+POWERLEVEL9K_BACKGROUND_JOBS_FOREGROUND='black'
+POWERLEVEL9K_BACKGROUND_JOBS_BACKGROUND='178'
+POWERLEVEL9K_NVM_BACKGROUND="238"
+POWERLEVEL9K_NVM_FOREGROUND="green"
+POWERLEVEL9K_CONTEXT_DEFAULT_FOREGROUND="blue"
+POWERLEVEL9K_DIR_WRITABLE_FORBIDDEN_FOREGROUND="015"
+
+POWERLEVEL9K_TIME_BACKGROUND='255'
+#POWERLEVEL9K_COMMAND_TIME_FOREGROUND='gray'
+POWERLEVEL9K_COMMAND_EXECUTION_TIME_BACKGROUND='245'
+POWERLEVEL9K_COMMAND_EXECUTION_TIME_FOREGROUND='black'
+
+POWERLEVEL9K_TIME_FORMAT="%D{%H:%M}"
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(root_indicator context dir dir_writable vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status background_jobs command_execution_time time)
+POWERLEVEL9K_SHOW_CHANGESET=true
+
+HYPHEN_INSENSITIVE="true"
+COMPLETION_WAITING_DOTS="true"
+# /!\ do not use with zsh-autosuggestions
+
+plugins=(k tig gitfast colored-man colorize command-not-found cp dirhistory autojump sudo zsh-syntax-highlighting)
+# /!\ zsh-syntax-highlighting and then zsh-autosuggestions must be at the end
+
+source $ZSH/oh-my-zsh.sh
+
+
+ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets pattern cursor)
+ZSH_HIGHLIGHT_STYLES[cursor]='bold'
+
+ZSH_HIGHLIGHT_STYLES[alias]='fg=green,bold'
+ZSH_HIGHLIGHT_STYLES[suffix-alias]='fg=green,bold'
+ZSH_HIGHLIGHT_STYLES[builtin]='fg=green,bold'
+ZSH_HIGHLIGHT_STYLES[function]='fg=green,bold'
+ZSH_HIGHLIGHT_STYLES[command]='fg=green,bold'
+ZSH_HIGHLIGHT_STYLES[precommand]='fg=green,bold'
+ZSH_HIGHLIGHT_STYLES[hashed-command]='fg=green,bold'
+
+
+rule () {
+	print -Pn '%F{blue}'
+	local columns=$(tput cols)
+	for ((i=1; i<=columns; i++)); do
+	   printf "\u2588"
+	done
+	print -P '%f'
+}
+
+function _my_clear() {
+	echo
+	rule
+	zle clear-screen
+}
+zle -N _my_clear
+bindkey '^l' _my_clear
+
+
+# Ctrl-O opens zsh at the current location, and on exit, cd into ranger's last location.
+ranger-cd() {
+	tempfile=$(mktemp)
+	ranger --choosedir="$tempfile" "${@:-$(pwd)}" < $TTY
+	test -f "$tempfile" &&
+	if [ "$(cat -- "$tempfile")" != "$(echo -n `pwd`)" ]; then
+	cd -- "$(cat "$tempfile")"
+	fi
+	rm -f -- "$tempfile"
+	# hacky way of transferring over previous command and updating the screen
+	VISUAL=true zle edit-command-line
+}
+zle -N ranger-cd
+bindkey '^o' ranger-cd
+```
+* OS is Ubuntu
+* Font is (Ubuntu) Monospace Regular
+* The terminal is gnome-terminal
+* The color scheme is Base 16 3024 Dark
 
