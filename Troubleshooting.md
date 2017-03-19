@@ -37,6 +37,12 @@ If your prompt shows strange character like this:
 it is most likely that you set `POWERLEVEL9K_MODE="awesome-patched"`, but
 did not install an [awesome-terminal-font](https://github.com/gabrielelana/awesome-terminal-fonts). For most other modes, you need a [powerline-patched](https://github.com/powerline/fonts) font.
 
+#### Wrong Icons in prompt
+
+a.k.a. "Mediumgate". If you use `POWERLEVEL9K_MODE="awesome-fontconfig"` and some icons are wrong (like status showing the green Medium.com-"M" instead of a checkmark, this is most likely because the internal codepoints have changed. We are already in the process of fixing this (see #385).
+
+![](https://cloud.githubusercontent.com/assets/1544760/24082770/2bd1a600-0ccb-11e7-82bc-9f7fa0989376.png)
+
 #### Strange Character / Segment Spacing
 
 If your prompt looks like this:
