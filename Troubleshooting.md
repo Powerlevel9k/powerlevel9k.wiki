@@ -35,7 +35,7 @@ If your prompt shows strange character like this:
 ![](https://cloud.githubusercontent.com/assets/1544760/9156161/e0e584e6-3ed0-11e5-897a-2318a8e32d35.png)
 
 it is most likely that you set `POWERLEVEL9K_MODE="awesome-patched"`, but
-did not install an [awesome-font](https://github.com/gabrielelana/awesome-terminal-fonts). For most other modes, you need a [powerline-patched](https://github.com/powerline/fonts) font.
+did not install an [awesome-terminal-font](https://github.com/gabrielelana/awesome-terminal-fonts). For most other modes, you need a [powerline-patched](https://github.com/powerline/fonts) font.
 
 #### Strange Character / Segment Spacing
 
