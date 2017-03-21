@@ -1,20 +1,20 @@
 There are two steps to start using this theme:
 
 1. [Install the Powerlevel9k Theme](#step-1-install-powerlevel9k)
- 1. [Vanilla ZSH Install](#option-1-install-for-vanilla-zsh)
- 2. [Oh-My-ZSH Install](#option-2-install-for-oh-my-zsh)
- 3. [Prezto Install](#option-3-install-for-prezto)
- 4. [Antigen Install](#option-4-install-for-antigen)
- 5. [Zplug Install](#option-5-install-for-zplug)
- 6. [Zgen Install](#option-6-install-for-zgen)
- 7. [Antibody Install](#option-7-install-for-antibody)
- 8. [ZPM Install](#option-8-install-for-zpm)
- 9. [ZIM Install](#option-9-install-for-zim)
+    1. [Vanilla ZSH Install](#option-1-install-for-vanilla-zsh)
+    2. [Oh-My-ZSH Install](#option-2-install-for-oh-my-zsh)
+    3. [Prezto Install](#option-3-install-for-prezto)
+    4. [Antigen Install](#option-4-install-for-antigen)
+    5. [Zplug Install](#option-5-install-for-zplug)
+    6. [Zgen Install](#option-6-install-for-zgen)
+    7. [Antibody Install](#option-7-install-for-antibody)
+    8. [ZPM Install](#option-8-install-for-zpm)
+    9. [ZIM Install](#option-9-install-for-zim)
 2. [Install a Powerline Font](#step-2-install-a-powerline-font)
- 1. [Option 1: Use a Font that is Powerline Ready](#option-1-use-a-font-that-is-powerline-ready)
- 2. [Option 2: Install Powerline Fonts](#option-2-install-powerline-fonts)
- 3. [Option 3: Install Awesome Powerline Fonts](#option-3-install-awesome-powerline-fonts)
- 4. [Option 4: Install Nerd-Fonts](#option-4-install-nerd-fonts)
+    1. [Option 1: Use a Font that is Powerline Ready](#option-1-use-a-font-that-is-powerline-ready)
+    2. [Option 2: Install Powerline Fonts](#option-2-install-powerline-fonts)
+    3. [Option 3: Install Awesome Powerline Fonts](#option-3-install-awesome-powerline-fonts)
+    4. [Option 4: Install Nerd-Fonts](#option-4-install-nerd-fonts)
 
 To get the most out of Powerlevel9k, you need to install both the theme as well
 as Powerline-patched fonts, if you don't have them installed already. If you
