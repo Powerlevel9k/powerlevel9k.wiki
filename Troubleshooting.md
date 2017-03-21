@@ -39,7 +39,7 @@ did not install an [awesome-terminal-font](https://github.com/gabrielelana/aweso
 
 #### Wrong Icons in prompt
 
-a.k.a. "Mediumgate". If you use `POWERLEVEL9K_MODE="awesome-fontconfig"` and some icons are wrong (like status showing the green Medium.com-"M" instead of a checkmark, this is most likely because the internal codepoints have changed. We fixed this when it occurred, and updating your Powerlevel9k code should solve the problem (see [#382](https://github.com/bhilburn/powerlevel9k/issues/382)).
+a.k.a. "Mediumgate". If you use `POWERLEVEL9K_MODE="awesome-fontconfig"` and some icons are wrong (like status showing the green Medium.com-"M" instead of a checkmark, this is most likely because the codepoints of your font changed. We try to fix these as soon as we discover that fonts have changed codepoints, and updating your Powerlevel9k code should solve the problem (see [#382](https://github.com/bhilburn/powerlevel9k/issues/382) for an example).
 
 ![](https://cloud.githubusercontent.com/assets/1544760/24082770/2bd1a600-0ccb-11e7-82bc-9f7fa0989376.png)
 
