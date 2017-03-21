@@ -153,8 +153,7 @@ If you wish to take advantage of the additional glyphs, put the following in you
 
 ##### Option 2: Install Powerline Fonts
 
-You can find the [installation instructions for Powerline Fonts here]
-(https://powerline.readthedocs.org/en/latest/installation/linux.html#fonts-installation).
+You can find the [installation instructions for Powerline Fonts here](https://powerline.readthedocs.org/en/latest/installation/linux.html#fonts-installation).
 You can also find the raw font files [in this Github
 repository](https://github.com/powerline/fonts) if you want to manually install
 them for your OS.
@@ -165,9 +164,9 @@ emulator the Powerline font you want to use.
 This is the default mode for `Powerlevel9k`, and no further configuration is
 necessary.
 
-##### Option 3: Install Awesome Powerline Fonts
+##### Option 3: Install Awesome-Powerline Fonts
 
-Alternatively, you can install [Awesome Terminal
+Alternatively, you can install [Awesome-Terminal
 Fonts](https://github.com/gabrielelana/awesome-terminal-fonts), which provide
 a number of additional glyphs.
 
