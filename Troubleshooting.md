@@ -71,3 +71,12 @@ Some terminal emulators have a feature to reduce the opacity of the background. 
 Fix: Reduce the transparency in the settings of your terminal emulator (screenshot from iTerm):
 
 ![](https://cloud.githubusercontent.com/assets/1544760/24234168/283ba076-0f97-11e7-9232-15f16f0abfd9.png)
+
+#### Broken Umlauts/UTF-8 characters
+
+If your mother tongue is not english, it is quite likely that you set your computers `locale` to your language. To display the icons in your prompt correctly we set a default locale. We chose `en_US.utf8`, because it is probably the most widespread locale around. So, it might happen that you have `en_US.utf8` not installed, wich will break your local characters. Folder names will appear like this:
+
+![](https://cloud.githubusercontent.com/assets/1544760/24264322/55d01a62-1000-11e7-8812-d6b983187c8a.png)
+
+To fix this problem, please install `en_US.utf8`. Don't worry, you do not have to overwrite your own locale.
+To get a list of installed locales, type `locale -a`.
