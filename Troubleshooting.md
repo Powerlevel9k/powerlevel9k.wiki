@@ -56,6 +56,7 @@ It's likely you are using [iTerm2](https://www.iterm2.com/) and have "Double-Wid
 #### Icons are cut off
 
 If you notice cut off icons like this:
+
 ![](https://cloud.githubusercontent.com/assets/8657284/24179146/b80bea5e-0e83-11e7-8aa8-7341bb7df76e.jpeg)
 
 It's probably because your terminal emulator is not capable of displaying double-width glyphs. KDEs `Konsole` is well known for such a behaviour. Luckily there is a workaround for that. Try adding a whitespace after the code point, example: `POWERLEVEL9K_HOME_SUB_ICON=$'\UE18D '`.
