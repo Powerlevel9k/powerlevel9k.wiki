@@ -61,3 +61,13 @@ If you notice cut off icons like this:
 
 It's probably because your terminal emulator is not capable of displaying double-width glyphs. KDEs `Konsole` is well known for such a behaviour. Luckily there is a workaround for that. Try adding a whitespace after the code point, example: `POWERLEVEL9K_HOME_SUB_ICON=$'\UE18D ' # <- Whitespace added`.
 You can get a list of all icons by calling `get_icon_names`.
+
+#### Background transparency
+
+Some terminal emulators have a feature to reduce the opacity of the background. That does not play with powerline-like shell themes, because the segment separators are print in the foreground (so, are like text) and the transparency feature just adjusts the opacity of the background. So your segments will look like this:
+
+![](https://cloud.githubusercontent.com/assets/1544760/24234122/fe7cdbb0-0f96-11e7-8120-5a556dd8808f.png)
+
+Fix: Reduce the transparency in the settings of your terminal emulator (screenshot from iTerm):
+
+![](https://cloud.githubusercontent.com/assets/1544760/24234168/283ba076-0f97-11e7-9232-15f16f0abfd9.png)
