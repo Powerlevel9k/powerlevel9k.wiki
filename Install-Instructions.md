@@ -25,11 +25,11 @@ No configuration is necessary post-installation if you like the default
 settings, but there is plenty of segment configuration available if you are
 interested.
 
-#### Step 1: Install Powerlevel9k
+## Step 1: Install Powerlevel9k
 There are several ways to install and use the Powerlevel9k theme: vanilla ZSH,
 Oh-My-Zsh, Prezto, Antigen, Zgen, Antibody, ZPM and ZIM. Do **one** of the following, depending on how you use ZSH.
 
-##### Option 1: Install for Vanilla ZSH
+### Option 1: Install for Vanilla ZSH
 
 If you just use a vanilla ZSH install, simply clone this repository and
 reference it in your `~/.zshrc`:
@@ -37,7 +37,7 @@ reference it in your `~/.zshrc`:
     $ git clone https://github.com/bhilburn/powerlevel9k.git ~/powerlevel9k
     $ echo 'source  ~/powerlevel9k/powerlevel9k.zsh-theme' >> ~/.zshrc
 
-##### Option 2: Install for Oh-My-ZSH
+### Option 2: Install for Oh-My-ZSH
 
 To install this theme for use in
 [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh), clone this repository
@@ -49,7 +49,7 @@ You then need to select this theme in your `~/.zshrc`:
 
     ZSH_THEME="powerlevel9k/powerlevel9k"
 
-##### Option 3: Install for Prezto
+### Option 3: Install for Prezto
 
 To install this theme for use in Prezto, clone this repository into your
 [Prezto](https://github.com/sorin-ionescu/prezto) `prompt/external` directory.
@@ -63,7 +63,7 @@ You then need to select this theme in your `~/.zpreztorc`:
 
 Please note if you plan to set a `POWERLEVEL9K_MODE` to use a specific font, [as described in this section of the Wiki](https://github.com/bhilburn/powerlevel9k/wiki/Install-Instructions#option-2-install-awesome-powerline-fonts), you must set the `MODE` **before** `prezto` is loaded.
 
-##### Option 4: Install for antigen
+### Option 4: Install for antigen
 
 To install this theme for use in [antigen](https://github.com/zsh-users/antigen), just add this
 in your `~/.zshrc`:
@@ -74,7 +74,7 @@ in your `~/.zshrc`:
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-##### Option 5: Install for Zplug
+### Option 5: Install for Zplug
 
 To install this theme for use in [Zplug](https://github.com/b4b4r07/zplug), just add this 
 in your `~/.zshrc`:
@@ -84,7 +84,7 @@ in your `~/.zshrc`:
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-##### Option 6: Install for Zgen
+### Option 6: Install for Zgen
 
 To install this theme for use in [zgen](https://github.com/tarjoilija/zgen), just add this 
 in your `~/.zshrc`:
@@ -94,7 +94,7 @@ in your `~/.zshrc`:
 Note that you should define any customizations at the top of your .zshrc
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-##### Option 7: Install for Antibody
+### Option 7: Install for Antibody
 
 To install this theme for use in [Antibody](https://github.com/caarlos0/antibody), just add this 
 in your `~/.zshrc`:
@@ -104,7 +104,7 @@ in your `~/.zshrc`:
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-##### Option 8: Install for ZPM
+### Option 8: Install for ZPM
 
 To install this theme for use in [ZPM](https://github.com/horosgrisa/ZPM), just add this 
 in your `~/.zshrc`:
@@ -115,7 +115,7 @@ in your `~/.zshrc`:
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-##### Option 9: Install for ZIM
+### Option 9: Install for ZIM
 
 To install this theme for use in ZIM, clone this repository into your
 [ZIM](https://github.com/Eriner/zim) `prompt/external-themes` directory.
@@ -134,14 +134,14 @@ You then need to select this theme in your `~/.zimrc`:
 Note that you should define any customizations at the top of your `.zshrc` just below `POWERLEVEL9K_INSTALLATION_PATH`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-#### Step 2: Install a Powerline Font
+## Step 2: Install a Powerline Font
 In order for the theme to render properly, you need a font that has the "Powerline" glyphs. These are used at the start & end of the segments to produce the "powerline" appearance. Additionally, if your font includes any of the expanded glyph set, Powerlevel9k is capable of making use of those to produce a very nice prompt.
 
 **N.B.:** If Powerlevel9k is not working properly, it is almost always the case that the fonts were not properly installed, or you have not configured your terminal to use a Powerline-patched font - ([you must change it](https://github.com/powerline/fonts/issues/185))!
 
 There are four ways you can get a Powerline font:
 
-##### Option 1: Use a Font that is Powerline-Ready
+### Option 1: Use a Font that is Powerline-Ready
 
 There are now some fonts, meant specifically for software programmers, that not only provide the necessary powerline glyphs but may also have some of the additional glyphs from [Font Awesome](http://fontawesome.io/). The most well-known is [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro), which is usually available from your OS's package manager.
 
@@ -151,7 +151,7 @@ If you wish to take advantage of the additional glyphs, put the following in you
 
     POWERLEVEL9K_MODE='awesome-fontconfig'
 
-##### Option 2: Install Powerline Fonts
+### Option 2: Install Powerline Fonts
 
 You can find the [installation instructions for Powerline Fonts here](https://powerline.readthedocs.org/en/latest/installation/linux.html#fonts-installation).
 You can also find the raw font files [in this Github
@@ -164,7 +164,7 @@ emulator the Powerline font you want to use.
 This is the default mode for `Powerlevel9k`, and no further configuration is
 necessary.
 
-##### Option 3: Install Awesome-Powerline Fonts
+### Option 3: Install Awesome-Powerline Fonts
 
 Alternatively, you can install [Awesome-Terminal
 Fonts](https://github.com/gabrielelana/awesome-terminal-fonts), which provide
@@ -184,7 +184,7 @@ Note that if you prefer flat segment transitions, you can use the following with
 
     POWERLEVEL9K_MODE='flat'
 
-##### Option 4: Install Nerd-Fonts
+### Option 4: Install Nerd-Fonts
 
 The [Nerd-Fonts](https://github.com/ryanoasis/nerd-fonts) project is an effort to create fonts truly tricked out with as many glyphs as possible. After installing `nerd-fonts` and configuring your terminal emulator to use one, configure Powerlevel9k by putting the following in your `~/.zshrc`:
 
