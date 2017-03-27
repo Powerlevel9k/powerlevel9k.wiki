@@ -756,8 +756,8 @@ bindkey '^o' ranger-cd
 ## querentCode's TaskWarrior Newline-Prompt Wrapper:
 
 ![pltask demo](https://gifyu.com/images/pltask.gif)
-<script src="https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96.js"></script>
-[pltask gist](https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96)
+
+[link to pltask github gist](https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96)
 ```sh
 
 #pltask functions
