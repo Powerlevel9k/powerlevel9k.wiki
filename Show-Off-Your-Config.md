@@ -760,7 +760,7 @@ bindkey '^o' ranger-cd
 
 [TaskWarrior Download/Build/Install Docs](https://taskwarrior.org/download/)
 
-[link to pltask github gist](https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96)
+[link to pltask github gist](https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96) (Star it if you end up using it! 😄) 
 
 ```sh
 
