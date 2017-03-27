@@ -753,7 +753,7 @@ bindkey '^o' ranger-cd
 
 ## querentCode's TaskWarrior Newline-Prompt Wrapper:
 
-![pltask demo](https://gifyu.com/images/p9k_2_.gif)
+![pltask demo](https://gifyu.com/images/pltask.gif)
 
 ```sh
 
