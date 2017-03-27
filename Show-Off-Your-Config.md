@@ -747,7 +747,7 @@ zle -N ranger-cd
 bindkey '^o' ranger-cd
 ```
 * OS is Ubuntu
-* Font is (Ubuntu) Monospace Regular
+* Font is DejaVuSansMono Book https://github.com/powerline/fonts/tree/master/DejaVuSansMono
 * The terminal is gnome-terminal
 * The color scheme is `Base 16 3024 Dark`
 
