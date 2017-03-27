@@ -751,11 +751,13 @@ bindkey '^o' ranger-cd
 * The terminal is gnome-terminal
 * The color scheme is `Base 16 3024 Dark`
 
+
+
 ## querentCode's TaskWarrior Newline-Prompt Wrapper:
 
 ![pltask demo](https://gifyu.com/images/pltask.gif)
 
-![pltask gist](https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96)
+[pltask gist](https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96)
 ```sh
 
 #pltask functions
