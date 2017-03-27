@@ -755,6 +755,7 @@ bindkey '^o' ranger-cd
 
 ![pltask demo](https://gifyu.com/images/pltask.gif)
 
+![pltask gist](https://gist.github.com/querentCode/25f3ece8582103360cb835e9cab13a96)
 ```sh
 
 #pltask functions
