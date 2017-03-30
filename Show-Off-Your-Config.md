@@ -655,7 +655,7 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('load' 'ram' 'history' 'todo' 'time')
 
 ## V1rgul's configuration:
 
-![V1rgul's terminal](https://gifyu.com/images/p9k_2_.gif)
+![V1rgul's terminal](http://gifyu.com/images/p9knew.gif)
 
 ```sh
 export DEFAULT_USER="v1rgul"
@@ -747,7 +747,7 @@ zle -N ranger-cd
 bindkey '^o' ranger-cd
 ```
 * OS is Ubuntu
-* Font is DejaVuSansMono Book https://github.com/powerline/fonts/tree/master/DejaVuSansMono
+* Font is DejaVuSansMono Book https://github.com/powerline/fonts/tree/master/DejaVuSansMono (see https://github.com/bhilburn/powerlevel9k/issues/370#issuecomment-290494529 )
 * The terminal is gnome-terminal
 * The color scheme is `Base 16 3024 Dark`
 
