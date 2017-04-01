@@ -54,3 +54,4 @@
   - [A visualization of the git activity](https://www.youtube.com/watch?v=WlT8f4TNpac)
   - [Linux Weekly Daily Newsletter - Final Flashdown](https://youtu.be/NSYxQLbsm7Y?t=1077)
   - [Tips&Tricks #02 - Instalacja ZSH oraz pluginu Z](https://youtu.be/bTNHq-l5hcw?t=337)
+  - [Supercharge Your Terminal with the Zsh Shell](https://youtu.be/KUKAKX26anA?t=746)
