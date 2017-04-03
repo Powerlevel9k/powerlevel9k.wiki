@@ -80,3 +80,11 @@ If your mother tongue is not english, it is quite likely that you set your compu
 
 To fix this problem, please install `en_US.utf8`. Don't worry, you do not have to overwrite your own locale.
 To get a list of installed locales, type `locale -a`.
+
+#### Gap After Right Prompt
+
+Right Prompts (RPROMPTs) in ZSH have a gap between the last character of the prompt and the edge of your terminal emulator. You can see this in the image, below, where the top line is P9k and the bottom line is `tmux`:
+
+![](https://cloud.githubusercontent.com/assets/8690075/24028137/e1f0ceae-0b20-11e7-8fec-984f47fc47ff.png)
+
+Unfortunately, as explained [here](https://github.com/bhilburn/powerlevel9k/issues/420#issuecomment-283753317), this is a bug in ZSH. The workaround is to set `ZLE_RPROMPT_INDENT=0`, but this has the side effect of shifting your cursor when you press `TAB` (see [#364](https://github.com/bhilburn/powerlevel9k/issues/364)).
