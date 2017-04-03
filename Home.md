@@ -4,6 +4,8 @@ Welcome to the `powerlevel9k` wiki!
 
 Check out the [[Install Instructions]] page for a step-by-step guide to prompt awesomeness.
 
+If you are confused about font installation, check out the [[About Fonts]] page for details.
+
 #### Further Configuration
 
 This theme is highly configurable! For a deep dive on configuration, check out the [[Stylizing Your Prompt]] page.
