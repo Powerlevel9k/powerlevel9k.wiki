@@ -5,7 +5,7 @@ P9k, and many of the segments it contains, uses special characters not included 
 There are three different ways to configure your terminal and P9k to use these fonts:
   1. Use a font that already contains all necessary characters. That is called using a "patched" font. The advantage of this method is that you just need to install one font. The disadvantage is that you are limited to the icons provided by that font.
   2. Use a method of falling back from one font to another - if the character you want to display is not in one font, then automatically check the next one, and so on. This requires the use of an additional program, `fontconfig`. The advantage of this method is that you can configure many fonts and use characters from all of them. The disadvantage is that the setup is more complicated.
- 3. Some terminal emulators (like `iTerm2`) allow you to configure *text* and *non-ASCII* fonts separately. This provides yet another method for font configuration. This is something of a special case and is not covered in detail, here.
+ 3. Some terminal emulators (like `iTerm2`) allow you to configure *text* and *non-ASCII* fonts separately. This provides yet another method for font configuration. This is something of a special case and is not covered in detail here.
 
 ## P9k Configurations
 
