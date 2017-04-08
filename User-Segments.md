@@ -15,6 +15,7 @@ This segment came from [#455](https://github.com/bhilburn/powerlevel9k/issues/45
 
 #pltask functions
 ## pltask is a lightweight facade to taskwarrior for use with Powerlevel9k's Second Prompt Prefix (by dmidlo @querentCode)
+## Be sure to set search.case.sensitive=no within .taskrc
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX="\n"
