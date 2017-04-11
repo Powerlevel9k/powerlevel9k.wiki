@@ -68,6 +68,14 @@ As an example, if you wanted to use a different glyph for the segment separators
 POWERLEVEL9K_LEFT_SEGMENT_SEPARATOR=$'\uE0B1'
 POWERLEVEL9K_RIGHT_SEGMENT_SEPARATOR=$'\uE0B3'
 ```
+If you are using `git` and would like to customize the icon, please note that the icon is selected as follows:
+| Version    | Icon to override         |
+|------------|--------------------------|
+| Github     | `VCS_GIT_GITHUB_ICON`    |
+| BitBucket  | `VCS_GIT_BITBUCKET_ICON` |
+| GitLab     | `VCS_GIT_GITLAB_ICON`    |
+| All others | `VCS_GIT_ICON`           |
+
 We provide a function that will print every icon name in the theme. To get a full list of icons just type `get_icon_names` in your terminal.
 
 If you want to dump all of the icons you are using, shown in random colors, add the special segment `icons_test` to your prompt:
