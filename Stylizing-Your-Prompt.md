@@ -69,6 +69,7 @@ POWERLEVEL9K_LEFT_SEGMENT_SEPARATOR=$'\uE0B1'
 POWERLEVEL9K_RIGHT_SEGMENT_SEPARATOR=$'\uE0B3'
 ```
 If you are using `git` and would like to customize the icon, please note that the icon is selected as follows:
+
 | Version    | Icon to override         |
 |------------|--------------------------|
 | Github     | `VCS_GIT_GITHUB_ICON`    |
