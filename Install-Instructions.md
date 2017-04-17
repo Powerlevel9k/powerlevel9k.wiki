@@ -65,14 +65,19 @@ Please note if you plan to set a `POWERLEVEL9K_MODE` to use a specific font, [as
 
 ### Option 4: Install for antigen
 
-To install this theme for use in [antigen](https://github.com/zsh-users/antigen), just add this
-in your `~/.zshrc`:
+To install this theme for use in [antigen](https://github.com/zsh-users/antigen), just add this at the beginning
+of your `~/.zshrc`:
+
+    POWERLEVEL9K_INSTALLATION_PATH=$ANTIGEN_BUNDLES/bhilburn/powerlevel9k.zsh-theme
+
+And this anywhere after:
 
     antigen theme bhilburn/powerlevel9k powerlevel9k
     antigen apply
 
-Note that you should define any customizations at the top of your `.zshrc`
-(i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
+Note that you should define any customizations at the top of your `.zshrc` (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
+
+You may need to do a `rm -rf ~/.antigen` to force a reinstall of all the antigen bundles. Also, remember to restart your terminal emulator after this step.
 
 ### Option 5: Install for Zplug
 
