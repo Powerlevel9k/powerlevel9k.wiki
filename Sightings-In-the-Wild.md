@@ -38,6 +38,7 @@
   - [【Sierra対応】mac開発環境構築の自動化](http://qiita.com/AkkeyLab/items/68680a397d545a2dfaff)
   - [IOS Dev setup - customize your terminal](https://medium.com/jen-hamilton/ios-dev-setup-customize-your-terminal-6048e7a43041#.ixbrb2don)
   - [Howto: iTerm2 · Pimp your macOS Terminal](https://www.aptgetupdate.de/2017/04/12/howto-iterm2-pimp-your-macos-terminal/)
+  - [macOS ohmyzsh + tmux + vim + iTerm2 + Powerlevel9k = Badass terminal](http://jessicadeen.com/tech/macos-ohmyzsh-tmux-vim-iterm2-powerlevel9k-badass-terminal/)
 
 #### Stack Overflow
 
