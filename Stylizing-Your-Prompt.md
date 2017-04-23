@@ -118,6 +118,7 @@ Segments with state are:
 | battery        | `LOW`, `CHARGING`, `CHARGED`, `DISCONNECTED`        |
 | context        | `DEFAULT`, `ROOT`                                   |
 | dir            | `HOME`, `HOME_SUBFOLDER`, `DEFAULT`                 |
+| dir_writable   | `FORBIDDEN`                                         |
 | load           | `CRITICAL`, `WARNING`, `DEFAULT`                    |
 | rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
 | status         | `ERROR`, `OK` (note: only, if verbose is not false) |
