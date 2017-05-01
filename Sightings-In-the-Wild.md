@@ -40,6 +40,7 @@
   - [Howto: iTerm2 · Pimp your macOS Terminal](https://www.aptgetupdate.de/2017/04/12/howto-iterm2-pimp-your-macos-terminal/)
   - [macOS ohmyzsh + tmux + vim + iTerm2 + Powerlevel9k = Badass terminal](http://jessicadeen.com/tech/macos-ohmyzsh-tmux-vim-iterm2-powerlevel9k-badass-terminal/)
   - [Terminal Kaio-Ken](https://computercalledvarun.wordpress.com/2017/01/18/terminal-kaio-ken/)
+  - [Ubuntu Configuration](http://gujjucoders.me/blog/ubuntu-configuration/)
 
 #### Stack Overflow
 
