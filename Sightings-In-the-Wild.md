@@ -41,6 +41,7 @@
   - [macOS ohmyzsh + tmux + vim + iTerm2 + Powerlevel9k = Badass terminal](http://jessicadeen.com/tech/macos-ohmyzsh-tmux-vim-iterm2-powerlevel9k-badass-terminal/)
   - [Terminal Kaio-Ken](https://computercalledvarun.wordpress.com/2017/01/18/terminal-kaio-ken/)
   - [Ubuntu Configuration](http://gujjucoders.me/blog/ubuntu-configuration/)
+  - [Awesomify your Mac Terminal](https://justechi.com/awesomify-your-mac-terminal/)
 
 #### Stack Overflow
 
