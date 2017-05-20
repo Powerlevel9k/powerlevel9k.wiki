@@ -59,6 +59,7 @@
   - [Zsh, TMux, Oh-My-Zsh, Powerline, Powerlevel9k ..Linux!](https://www.youtube.com/watch?v=_GozEp88OA0)
   - [A visualization of the git activity](https://www.youtube.com/watch?v=WlT8f4TNpac)
   - [Linux Weekly Daily Newsletter - Final Flashdown](https://youtu.be/NSYxQLbsm7Y?t=1077)
+  - [Tips&Tricks #01 - ZSH & Powerline](https://www.youtube.com/watch?v=_rH16pPFeXU)
   - [Tips&Tricks #02 - Instalacja ZSH oraz pluginu Z](https://youtu.be/bTNHq-l5hcw?t=337)
   - [Supercharge Your Terminal with the Zsh Shell](https://youtu.be/KUKAKX26anA?t=746)
   - [With the Power of Power Mode! ha! | HyperTerm!](https://www.youtube.com/watch?v=VMDjTXT30Ow)
