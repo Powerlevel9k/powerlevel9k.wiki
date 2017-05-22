@@ -42,6 +42,7 @@
   - [Terminal Kaio-Ken](https://computercalledvarun.wordpress.com/2017/01/18/terminal-kaio-ken/)
   - [Ubuntu Configuration](http://gujjucoders.me/blog/ubuntu-configuration/)
   - [Awesomify your Mac Terminal](https://justechi.com/awesomify-your-mac-terminal/)
+  - [ターミナルでアイコンフォントを使う理由](http://eng-blog.iij.ad.jp/archives/421)
 
 #### Stack Overflow
 
