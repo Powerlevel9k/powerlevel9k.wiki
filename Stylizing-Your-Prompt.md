@@ -110,7 +110,8 @@ for code ({000..255}) print -P -- "$code: %F{$code}This is how your text would l
 Some segments have state. For example, if you become root, or modify a file in your version
 control system, segments try to reflect this fact by changing the color.
 For these segments you still can modify the color to your needs by setting a variable like 
-`POWERLEVEL9K_<name-of-segment>_<state>_BACKGROUND`.
+`POWERLEVEL9K_<name-of-segment>_<state>_[BACKGROUND|FOREGROUND]`.
+
 Segments with state are:
 
 | Segment        | States                                              |
@@ -119,10 +120,12 @@ Segments with state are:
 | context        | `DEFAULT`, `ROOT`                                   |
 | dir            | `HOME`, `HOME_SUBFOLDER`, `DEFAULT`                 |
 | dir_writable   | `FORBIDDEN`                                         |
+| host           | `LOCAL`, `REMOTE`                                   |
 | load           | `CRITICAL`, `WARNING`, `DEFAULT`                    |
 | rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
 | status         | `ERROR`, `OK` (note: only, if verbose is not false) |
 | symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
+| user           | `DEFAULT`, `ROOT`                                   |
 | vcs            | `CLEAN`, `UNTRACKED`, `MODIFIED`                    |
 | vi_mode        | `NORMAL`, `INSERT`                                  |
 
