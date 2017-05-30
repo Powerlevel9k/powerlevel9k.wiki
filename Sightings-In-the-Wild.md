@@ -65,3 +65,4 @@
   - [Tips&Tricks #02 - Instalacja ZSH oraz pluginu Z](https://youtu.be/bTNHq-l5hcw?t=337)
   - [Supercharge Your Terminal with the Zsh Shell](https://youtu.be/KUKAKX26anA?t=746)
   - [With the Power of Power Mode! ha! | HyperTerm!](https://www.youtube.com/watch?v=VMDjTXT30Ow)
+  - [Satisfying Terminal with iTerm2 + ohmyzsh + powerlevel9k](https://www.youtube.com/watch?v=bg-jYamutkQ)
