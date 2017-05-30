@@ -43,6 +43,7 @@
   - [Ubuntu Configuration](http://gujjucoders.me/blog/ubuntu-configuration/)
   - [Awesomify your Mac Terminal](https://justechi.com/awesomify-your-mac-terminal/)
   - [ターミナルでアイコンフォントを使う理由](http://eng-blog.iij.ad.jp/archives/421)
+  - [The DOM & Oh My Zsh!](https://medium.com/@sethalexander/the-dom-oh-my-zsh-2bc6a601a72)
 
 #### Stack Overflow
 
