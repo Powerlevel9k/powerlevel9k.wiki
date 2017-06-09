@@ -27,7 +27,11 @@ interested.
 
 ## Step 1: Install Powerlevel9k
 There are several ways to install and use the Powerlevel9k theme: vanilla ZSH,
-Oh-My-Zsh, Prezto, Antigen, Zgen, Antibody, ZPM and ZIM. Do **one** of the following, depending on how you use ZSH.
+Oh-My-Zsh, Prezto, Antigen, Zgen, Antibody, ZPM and ZIM. Some Distributions like Arch Linux also provides a package. Do **one** of the following, depending on how you use ZSH.
+
+### Arch Linux
+
+`pacman -Syu zsh-theme-powerlevel9k`
 
 ### Option 1: Install for Vanilla ZSH
 
