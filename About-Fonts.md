@@ -21,9 +21,9 @@ But there are fonts out there that contain a *lot* of icons, like [Nerd-Fonts](h
 
 The different `POWERLEVEL9K_MODE`s are for:
 
-default | `awesome-fontconfig` | `awesome-patched` | `nerdfont-fontconfig`
+default | `awesome-fontconfig` | `awesome-patched` | `nerdfont-complete`
 ------- | ---------------------- | ----------------- | ----------------------
-regular powerline | Awesome Terminal Fonts (`fontconfig`) | Awesome Terminal Fonts (pre-patched) | Nerd-Font (`fontconfig`)
+regular powerline | Awesome Terminal Fonts (`fontconfig`) | Awesome Terminal Fonts (pre-patched) | Nerd-Font (pre-patched)
 
 To configure your system, you need to install the font or font-package of your choosing, tell your terminal to use that font, and set your `POWERLEVEL9K_MODE` appropriately. Remember to set the `POWERLEVEL9K_MODE` before you apply/specify the theme in your `~/.zshrc`.
 
