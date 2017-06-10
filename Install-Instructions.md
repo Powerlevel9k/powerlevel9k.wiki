@@ -73,7 +73,7 @@ Please note if you plan to set a `POWERLEVEL9K_MODE` to use a specific font, [as
 To install this theme for use in [antigen](https://github.com/zsh-users/antigen), just add this at the beginning
 of your `~/.zshrc`:
 
-    POWERLEVEL9K_INSTALLATION_PATH=$ANTIGEN_BUNDLES/bhilburn/powerlevel9k.zsh-theme
+    POWERLEVEL9K_INSTALLATION_PATH=$ANTIGEN_BUNDLES/bhilburn/powerlevel9k
 
 And this anywhere after:
 
