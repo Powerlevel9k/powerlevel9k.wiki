@@ -877,12 +877,8 @@ POWERLEVEL9K_CUSTOM_BATT_BACKGROUND="red"
 POWERLEVEL9K_CUSTOM_BATT_FOREGROUND="black"
 ```
 ## JulienLemonde' Configuration: 
+![Terminal Theme](https://user-images.githubusercontent.com/12799580/27830307-d30fde20-6093-11e7-95ba-5609afe94349.png)
 
-![Terminal Theme](https://ibb.co/jey1Za)
-
-Terminal:
-
-- Ubuntu
 - Terminator: Solarized dark
 - 10 pt: SourceCodePro+Powerline+Awsome Regular
 
