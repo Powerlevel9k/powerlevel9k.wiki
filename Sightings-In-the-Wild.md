@@ -45,6 +45,9 @@
   - [ターミナルでアイコンフォントを使う理由](http://eng-blog.iij.ad.jp/archives/421)
   - [The DOM & Oh My Zsh!](https://medium.com/@sethalexander/the-dom-oh-my-zsh-2bc6a601a72)
   - [Add Bling to the ‘ls’ Bash Command with Colorls](http://www.omgubuntu.co.uk/2017/07/add-bling-ls-bash-command-colorls)
+  - [Working with WSL](http://www.ayulin.net/blog/2017/working-with-wsl/)
+  - [Make A Nice Terminal](https://zhujia.info/2017/06/17/MakeANiceTerminal/)
+  - [Linux Power Terminal with Oh My Zsh and Powerlevel9k](http://diego-pacheco.blogspot.de/2017/07/linux-power-terminal-with-oh-my-zsh-and.html#more)
 
 #### Stack Overflow
 
