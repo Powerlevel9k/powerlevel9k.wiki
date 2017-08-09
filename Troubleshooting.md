@@ -68,7 +68,11 @@ Some terminal emulators have a feature to reduce the opacity of the background. 
 
 ![](https://cloud.githubusercontent.com/assets/1544760/24234122/fe7cdbb0-0f96-11e7-8120-5a556dd8808f.png)
 
-Fix: Reduce the transparency in the settings of your terminal emulator (screenshot from iTerm):
+Best fix: Some terminal emulators, like iTerm, allow you to keep background colors opaque while still making the terminal background transparent. This is the best solution:
+
+![](https://user-images.githubusercontent.com/569571/29137170-64b02fca-7d0d-11e7-96de-e2bb4a939eb2.png)
+
+Next best fix: Reduce the transparency in the settings of your terminal emulator (screenshot from iTerm):
 
 ![](https://cloud.githubusercontent.com/assets/1544760/24234168/283ba076-0f97-11e7-9232-15f16f0abfd9.png)
 
