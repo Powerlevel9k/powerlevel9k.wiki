@@ -116,3 +116,5 @@ POWERLEVEL9K_STATUS_VERBOSE="true"
 But it doesn't print anything... :-/
 
 **Answer**: You can get a very verbose output by adding `set -xe` in your `.zshrc`-file and restarting your terminal. In this specific case, then something tried to call a removed RVM-script. 
+
+In this specific case, then it was Adobe Dreamweaver which had put the call into a `.zlogin`-file. By removing that line, then it got resolved. 
