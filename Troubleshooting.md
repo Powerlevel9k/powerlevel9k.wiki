@@ -92,3 +92,27 @@ Right Prompts (RPROMPTs) in ZSH have a gap between the last character of the pro
 ![](https://cloud.githubusercontent.com/assets/8690075/24028137/e1f0ceae-0b20-11e7-8fec-984f47fc47ff.png)
 
 Unfortunately, as explained [here](https://github.com/bhilburn/powerlevel9k/issues/420#issuecomment-283753317), this is a bug in ZSH. The workaround is to set `ZLE_RPROMPT_INDENT=0`, but this has the side effect of shifting your cursor when you press `TAB` (see [#364](https://github.com/bhilburn/powerlevel9k/issues/364)).
+
+#### Orange (or wierd) colors in Powerlevel9k
+
+**Question:** I've been Googling this for more than an hour, - and I can't find any answer to it. I've tried a various of difference flags in my .zshrc-file, without any result. 
+
+![Orange folders directories in Powerlevel9k](https://cdn-pro.droplr.net/files/acc_556691/peeEJZ)
+
+Are there a documentation of where the colors are being displayed? Or how can I remove the colors in the specific case? 
+
+**Answer**: ... ?
+
+#### Show error from the status-section
+
+Why do I get an error, when I start my terminal or a new tab? It disappears as soon as I write a valid command:
+
+![powerlevel9k error when startup](https://i.stack.imgur.com/PBiXH.png)
+
+I can't get it to print the status-error, now matter what I do. I've tried setting this command in the .zshrc-file:
+
+POWERLEVEL9K_STATUS_VERBOSE="true"
+
+But it doesn't print anything... :-/
+
+**Answer**: You can get a very verbose output by adding `set -xe` in your `.zshrc`-file and restarting your terminal. In this specific case, then something tried to call a removed RVM-script. 
