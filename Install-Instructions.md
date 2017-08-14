@@ -32,7 +32,7 @@ Oh-My-Zsh, Prezto, Antigen, Zgen, Antibody, ZPM and ZIM. Some Distributions like
 
 ### Arch Linux
 
-`pacman -Syu zsh-theme-powerlevel9k`
+`sudo pacman -S zsh-theme-powerlevel9k`
 
 ### Option 1: Install for Vanilla ZSH
 
