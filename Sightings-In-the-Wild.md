@@ -49,6 +49,7 @@
   - [Make A Nice Terminal](https://zhujia.info/2017/06/17/MakeANiceTerminal/)
   - [Linux Power Terminal with Oh My Zsh and Powerlevel9k](http://diego-pacheco.blogspot.de/2017/07/linux-power-terminal-with-oh-my-zsh-and.html#more)
   - [Beautiful Terminalation - Ohmyzsh on Ubuntu](http://jr0cket.co.uk/2017/08/beautiful-terminalation-ohmyzsh-on-ubuntu.html)
+  - [You need a fancy async prompt, and here's why](https://vagr9k.me/you-need-a-fancy-async-prompt-and-heres-why/)
 
 #### Stack Overflow
 
