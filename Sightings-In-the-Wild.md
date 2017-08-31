@@ -51,6 +51,7 @@
   - [Beautiful Terminalation - Ohmyzsh on Ubuntu](http://jr0cket.co.uk/2017/08/beautiful-terminalation-ohmyzsh-on-ubuntu.html)
   - [You need a fancy async prompt, and here's why](https://vagr9k.me/you-need-a-fancy-async-prompt-and-heres-why/)
   - [Z shell with Oh My Zsh Config Guide](https://blog.funspaces.org/2017/02/13/z-shell-with-oh-my-zsh-config-guide/)
+  - [zsh tunning prompt!](http://mordor-lab.com/blog/zsh-tunning-prompt/)
 
 #### Stack Overflow
 
