@@ -976,7 +976,7 @@ POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 ```
 
 # Martmists's configuration:
-![](https://light-theme-hurts.my-ey.es/a3e226.png)
+![](https://light-theme-hurts.my-ey.es/2e492f.png)
 
 - Terminal: `Termite`
 - Font: `Noto Mono 11`
@@ -1029,13 +1029,16 @@ POWERLEVEL9K_PYENV_FOREGROUND="blue"
 POWERLEVEL9K_PYENV_BACKGROUND="black"
 POWERLEVEL9K_STATUS_FOREGROUND="red"
 POWERLEVEL9K_STATUS_BACKGROUND="black"
+POWERLEVEL9K_TIME_FOREGROUND="white"
+POWERLEVEL9K_TIME_BACKGROUND="black"
 
 # Same as #1c1c1c
 POWERLEVEL9K_CUSTOM_NEWLINE_FOREGROUND="234"
 POWERLEVEL9K_CUSTOM_NEWLINE_BACKGROUND="234"
 
 # Prompt Elements
-POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('os_icon' 'context' 'dir' 'custom_newline' 'os_icon_joined' 'vcs' 'dir_writable' 'status')
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('os_icon' 'context' 'time' 'dir'
+'dir_writable' 'custom_newline' 'os_icon_joined' 'vcs' 'status')
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('pyenv' 'ram' 'disk_usage' 'battery')
 
 # `Pyenv` is deprecated, use `python -v` instead
