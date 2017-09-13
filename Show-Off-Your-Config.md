@@ -976,7 +976,7 @@ POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 ```
 
 # Martmists's configuration:
-![](https://light-theme-hurts.my-ey.es/f7d2c0.png)
+![](https://light-theme-hurts.my-ey.es/8c14c3.png)
 
 - Terminal: `Termite`
 - Font: `Noto Mono 11`
@@ -988,16 +988,33 @@ POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 POWERLEVEL9K_MODE='nerdfont-complete'
 ZSH_THEME="powerlevel9k/powerlevel9k"
 
-# Edit defaults
+# Change defaults
 POWERLEVEL9K_STATUS_VERBOSE=false
 POWERLEVEL9K_DIR_OMIT_FIRST_CHARACTER=true
 POWERLEVEL9K_CHANGESET_HASH_LENGTH=6
 POWERLEVEL9K_SHOW_CHANGESET=true
+
 POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 
-# Separators
 POWERLEVEL9K_LEFT_SUBSEGMENT_SEPARATOR=""
 POWERLEVEL9K_RIGHT_SUBSEGMENT_SEPARATOR=""
+
+# Custom pylint script
+zsh_pylint(){
+  if [[ -w . ]] then  # Check if we can write here
+    FILES=$(echo *(.) | grep -Eo " [a-zA-Z0-9_\-]+\.py")
+    if [[ -n $FILES ]] then  # Check if any .py files exist
+      python3 -m pylint $(echo $FILES) > .temp.pylint  # Write pylint to file
+      WARN=$(grep -Eo '^[CWR]' .temp.pylint | wc -l)  # Get warnings
+      ERR=$(grep -Eo '^[EF]' .temp.pylint | wc -l)  # Get errors
+      echo "$WARN \u2757$ERR \u2717"
+      rm .temp.pylint  # Remove file
+    fi
+  fi
+}
+
+# Register custom command
+POWERLEVEL9K_CUSTOM_PYLINT="zsh_pylint"
 
 # Colors
 POWERLEVEL9K_DIR_HOME_FOREGROUND="blue"
@@ -1021,13 +1038,14 @@ POWERLEVEL9K_PYENV_FOREGROUND="blue"
 POWERLEVEL9K_PYENV_BACKGROUND="black"
 POWERLEVEL9K_STATUS_FOREGROUND="red"
 POWERLEVEL9K_STATUS_BACKGROUND="black"
-POWERLEVEL9K_TIME_FOREGROUND="white"
-POWERLEVEL9K_TIME_BACKGROUND="black"
+POWERLEVEL9K_CUSTOM_PYLINT_BACKGROUND="black"
+POWERLEVEL9K_CUSTOM_PYLINT_FOREGROUND="red"
 
-# Prompt Elements
-POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('os_icon' 'context' 'dir'
-'dir_writable' 'newline' 'os_icon_joined' 'vcs' 'status')
-POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('pyenv' 'ram' 'disk_usage' 'battery')
+# Prompts
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('os_icon' 'context' 'dir' 'vcs'
+'dir_writable' 'newline' 'os_icon_joined')
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('status' 'custom_pylint' 'pyenv')
+
 
 # `Pyenv` is deprecated, use `python -v` instead
 alias pyenv="echo $(python -V | grep -Eo '[0-9\.]+$')"
