@@ -976,7 +976,7 @@ POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 ```
 
 # Martmists's configuration:
-![](https://light-theme-hurts.my-ey.es/2e492f.png)
+![](https://light-theme-hurts.my-ey.es/f7d2c0.png)
 
 - Terminal: `Termite`
 - Font: `Noto Mono 11`
@@ -998,14 +998,6 @@ POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 # Separators
 POWERLEVEL9K_LEFT_SUBSEGMENT_SEPARATOR=""
 POWERLEVEL9K_RIGHT_SUBSEGMENT_SEPARATOR=""
-
-# Icons
-POWERLEVEL9K_BATTERY_CHARGING_ICON=" "
-POWERLEVEL9K_DISK_ICON=" "
-POWERLEVEL9K_RAM_ICON=" "
-
-# Newline
-POWERLEVEL9K_CUSTOM_NEWLINE="echo '\n%K{black}'"
 
 # Colors
 POWERLEVEL9K_DIR_HOME_FOREGROUND="blue"
@@ -1032,13 +1024,9 @@ POWERLEVEL9K_STATUS_BACKGROUND="black"
 POWERLEVEL9K_TIME_FOREGROUND="white"
 POWERLEVEL9K_TIME_BACKGROUND="black"
 
-# Same as #1c1c1c
-POWERLEVEL9K_CUSTOM_NEWLINE_FOREGROUND="234"
-POWERLEVEL9K_CUSTOM_NEWLINE_BACKGROUND="234"
-
 # Prompt Elements
-POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('os_icon' 'context' 'time' 'dir'
-'dir_writable' 'custom_newline' 'os_icon_joined' 'vcs' 'status')
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=('os_icon' 'context' 'dir'
+'dir_writable' 'newline' 'os_icon_joined' 'vcs' 'status')
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('pyenv' 'ram' 'disk_usage' 'battery')
 
 # `Pyenv` is deprecated, use `python -v` instead
