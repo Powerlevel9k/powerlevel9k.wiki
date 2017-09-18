@@ -1001,20 +1001,55 @@ POWERLEVEL9K_RIGHT_SUBSEGMENT_SEPARATOR=""
 
 # Custom pylint script
 zsh_pylint(){
-  if [[ -w . ]] then  # Check if we can write here
-    FILES=$(echo *(.) | grep -Eo " [a-zA-Z0-9_\-]+\.py")
-    if [[ -n $FILES ]] then  # Check if any .py files exist
-      python3 -m pylint $(echo $FILES) > .temp.pylint  # Write pylint to file
-      WARN=$(grep -Eo '^[CWR]' .temp.pylint | wc -l)  # Get warnings
-      ERR=$(grep -Eo '^[EF]' .temp.pylint | wc -l)  # Get errors
-      echo "$WARN \u2757$ERR \u2717"
-      rm .temp.pylint  # Remove file
+  if [[ -w . ]] then
+    if [[ -e ".git" ]] then
+      VER=$(cat .git/$(cat .git/HEAD | grep -Eo 'refs/heads/.+'))
+      if [[ -e ".temp.git" ]] then
+        if [[ $(cat .temp.git) = $VER ]] then
+          WARN=$(grep -Eo '^[CWR]' .temp.pylint | wc -l)
+          ERR=$(grep -Eo '^[EF]' .temp.pylint | wc -l)
+          echo "$WARN\u2757$ERR \u2717"
+          return
+        fi
+      fi
+      echo $VER > .temp.git
+    fi
+
+    # Since doing this in python is easier than doing this in bash
+    CODE="import os, sys
+files = []
+
+def check_files(path):
+    found = False
+    for file in sorted(list(os.scandir(path)), key=lambda x: not x.is_file()):
+        if file.name == '.temp.py':
+            continue
+
+        if file.is_file() and file.name.endswith('.py'):
+            found = True
+            files.append(f'{path}/{file.name}')
+        elif not file.is_file():
+            if found:
+                check_files(f'{path}/{file.name}')
+
+check_files('.')
+x = ' '.join(files)
+print(x)"
+    FILES=$(python -c $CODE)
+    if [[ -n $FILES ]] then
+      # I disabled stuff I don't care about
+      python -m pylint --disable=no-name-in-module,missing-docstring,too-few-public-methods,invalid-name,too-many-branches,too-many-return-statements,redefined-builtin,protected-access,relative-beyond-top-level,too-many-instance-attributes,attribute-defined-outside-init,too-many-arguments,unused-argument $(echo $FILES) > .temp.pylint
+      WARN=$(grep -Eo '^[CWR]' .temp.pylint | wc -l)
+      ERR=$(grep -Eo '^[EF]' .temp.pylint | wc -l)
+      echo "$WARN\u2757$ERR \u2717"
     fi
   fi
 }
 
-# Register custom command
 POWERLEVEL9K_CUSTOM_PYLINT="zsh_pylint"
+
+# Custom command to get pylint logs without re-running
+alias pylog="if [[ -e ".temp.pylint" ]] then; cat .temp.pylint; fi"
 
 # Colors
 POWERLEVEL9K_DIR_HOME_FOREGROUND="blue"
