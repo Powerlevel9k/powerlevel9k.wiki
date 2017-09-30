@@ -10,7 +10,9 @@ If you have a special configuration show it here!
 
 ## Tony Lambiris' Configuration: 
 
-![dot.zshrc](https://i.imgur.com/3S1JI0V.png)
+![screenshot1](https://i.imgur.com/3S1JI0V.png)
+
+![screenshot2](https://i.imgur.com/2ILKrow.png)
 
 Font is `ShureTechMono Nerd Font Regular (pt. 13)`.
 
