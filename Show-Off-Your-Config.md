@@ -14,7 +14,7 @@ If you have a special configuration show it here!
 
 Font is `ShureTechMono Nerd Font Regular (pt. 13)`.
 
-My zshrc can be located in my ![dotfiles repository](https://github.com/tonylambiris/dotfiles).
+My zshrc can be located in my [dotfiles repository](https://github.com/tonylambiris/dotfiles).
 
 Ever-evolving scheme which leans heavily towards a sort of LCARS interface.
 
