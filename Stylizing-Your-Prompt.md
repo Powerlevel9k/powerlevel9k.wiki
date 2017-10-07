@@ -68,6 +68,12 @@ As an example, if you wanted to use a different glyph for the segment separators
 POWERLEVEL9K_LEFT_SEGMENT_SEPARATOR=$'\uE0B1'
 POWERLEVEL9K_RIGHT_SEGMENT_SEPARATOR=$'\uE0B3'
 ```
+You can use this same approach to add additional spacing in your prompt. For example, if you would like to add a space after the "branch" icon in the `vcs` segment, you can simply add a space after the codepoint for that icon:
+
+```
+POWERLEVEL9K_VCS_BRANCH_ICON=$'\uF126 '
+```
+
 If you are using `git` and would like to customize the icon, please note that the icon is selected as follows:
 
 | Version    | Icon to override         |
