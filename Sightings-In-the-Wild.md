@@ -52,6 +52,7 @@
   - [You need a fancy async prompt, and here's why](https://vagr9k.me/you-need-a-fancy-async-prompt-and-heres-why/)
   - [Z shell with Oh My Zsh Config Guide](https://blog.funspaces.org/2017/02/13/z-shell-with-oh-my-zsh-config-guide/)
   - [zsh tunning prompt!](http://mordor-lab.com/blog/zsh-tunning-prompt/)
+  - [Badass Terminal in WSL](http://jessicadeen.com/tech/microsoft/badass-terminal-fcu-wsl-edition-oh-my-zsh-powerlevel9k-tmux-and-more/)
 
 #### Stack Overflow
 
