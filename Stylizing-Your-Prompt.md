@@ -20,6 +20,14 @@ Here is an example of a double-lined prompt where the `RPROMPT` is drawn on the 
 
 ![](http://bhilburn.org/content/images/2015/03/double-line.png)
 
+If you want to split your segments up between two lines, make use of the `newline` segment in segment list. For example:
+```zsh
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(dir newline vcs)
+```
+
+Will give you this left-side prompt:
+![](https://user-images.githubusercontent.com/569571/32179732-89335734-bd66-11e7-9e21-80d345e6827c.png)
+
 You can customize the icons used to draw the multi-line prompt by setting the
 following variables in your `~/.zshrc`:
 ```zsh
