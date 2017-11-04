@@ -1124,5 +1124,5 @@ POWERLEVEL9K_VCS_GIT_GITHUB_ICON='\uE1AA'
 POWERLEVEL9K_HIDE_BRANCH_ICON=true
 ```
 
-Whole .zshrc along with Terminator config etc. can be found in my [dotfiles](https://github.com/cvuorinen/dotfiles)
+Whole .zshrc along with Terminator config etc. can be found in my [dotfiles](https://github.com/cvuorinen/dotfiles/tree/2017-11-04)
 
