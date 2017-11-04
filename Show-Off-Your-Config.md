@@ -1099,3 +1099,30 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('status' 'custom_pylint' 'pyenv')
 alias pyenv="echo $(python -V | grep -Eo '[0-9\.]+$')"
 ```
 
+# cvuorinen's configuration:
+
+![screenshot from 2017-11-04 19-24-12](https://user-images.githubusercontent.com/1764167/32407728-d49c6eee-c195-11e7-8c85-ee147503e3da.png)
+
+- Terminal: `Terminator`
+- Font: `SourceCodePro+Powerline+Awesome Regular, 13`
+- OS: Ubuntu
+- Theme: Custom (Terminator palette: `"#263238:#ec407a:#8bc34a:#ffa726:#2196f3:#9575cd    :#00bcd4:#eceff1:#617d8a:#ec407a:#9ccc65:#ffb74d:#42a5f5:#b39ddb:#26c6da:#ffffff"`)
+
+```sh
+POWERLEVEL9K_MODE='awesome-patched'
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(status context dir dir_writable vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(time)
+POWERLEVEL9K_SHORTEN_DIR_LENGTH=2
+POWERLEVEL9K_DIR_WRITABLE_FORBIDDEN_FOREGROUND="white"
+POWERLEVEL9K_STATUS_VERBOSE=false
+POWERLEVEL9K_TIME_BACKGROUND="black"
+POWERLEVEL9K_TIME_FOREGROUND="249"
+POWERLEVEL9K_TIME_FORMAT="%D{%H:%M} \uE12E"
+POWERLEVEL9K_COLOR_SCHEME='light'
+POWERLEVEL9K_VCS_GIT_ICON='\uE1AA'
+POWERLEVEL9K_VCS_GIT_GITHUB_ICON='\uE1AA'
+POWERLEVEL9K_HIDE_BRANCH_ICON=true
+```
+
+Whole .zshrc along with Terminator config etc. can be found in my [dotfiles](https://github.com/cvuorinen/dotfiles)
+
