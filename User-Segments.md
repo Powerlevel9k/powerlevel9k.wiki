@@ -14,7 +14,7 @@ This segment came from [#455](https://github.com/bhilburn/powerlevel9k/issues/45
 ```sh
 
 #pltask functions
-## pltask is a lightweight facade to taskwarrior for use with Powerlevel9k's Second Prompt Prefix (by dmidlo @querentCode)
+## pltask is a lightweight facade to taskwarrior for use with Powerlevel9k's Last Prompt Prefix (by dmidlo @querentCode)
 ## Be sure to set search.case.sensitive=no within .taskrc
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
@@ -22,7 +22,7 @@ POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX="\n"
 
 pltask () {
     setNewlinePrompt () {
-        POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="%K{white}%F{black}\n $1 %f%k%F{white}%f $ "
+        POWERLEVEL9K_MULTILINE_LAST_PROMPT_PREFIX="%K{white}%F{black}\n $1 %f%k%F{white}%f $ "
     }
 
     if [ -n "$3" ]; then
@@ -41,7 +41,7 @@ pltask () {
     elif [[ $1 = "_print" || $1 = "_p" ]]; then
          echo $PLTASK
     elif [[ $1 = "help" || $1 = "h" ]]; then
-        echo "\n pltask is a lightweight facade to taskwarrior for use with Powerlevel9k's Second Prompt Prefix\n"
+        echo "\n pltask is a lightweight facade to taskwarrior for use with Powerlevel9k's Last Prompt Prefix\n"
         echo   Options:
         echo -----------------------------------------------------------------------------
         echo   "  No args           ---   Calls first available task from taskwarrior."
