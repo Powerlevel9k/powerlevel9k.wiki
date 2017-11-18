@@ -2,15 +2,16 @@ There are two steps to start using this theme:
 
 1. [Install the Powerlevel9k Theme](#step-1-install-powerlevel9k)
     1. [Arch Linux](#arch-linux)
-    2. [Vanilla ZSH Install](#option-1-install-for-vanilla-zsh)
-    3. [Oh-My-ZSH Install](#option-2-install-for-oh-my-zsh)
-    4. [Prezto Install](#option-3-install-for-prezto)
-    5. [Antigen Install](#option-4-install-for-antigen)
-    6. [Zplug Install](#option-5-install-for-zplug)
-    7. [Zgen Install](#option-6-install-for-zgen)
-    8. [Antibody Install](#option-7-install-for-antibody)
-    9. [ZPM Install](#option-8-install-for-zpm)
-    10. [ZIM Install](#option-9-install-for-zim)
+    2. [NixOS](#nixos)
+    3. [Vanilla ZSH Install](#option-1-install-for-vanilla-zsh)
+    4. [Oh-My-ZSH Install](#option-2-install-for-oh-my-zsh)
+    5. [Prezto Install](#option-3-install-for-prezto)
+    6. [Antigen Install](#option-4-install-for-antigen)
+    7. [Zplug Install](#option-5-install-for-zplug)
+    8. [Zgen Install](#option-6-install-for-zgen)
+    9. [Antibody Install](#option-7-install-for-antibody)
+    10. [ZPM Install](#option-8-install-for-zpm)
+    11. [ZIM Install](#option-9-install-for-zim)
 2. [Install a Powerline Font](#step-2-install-a-powerline-font)
     1. [Option 1: Install Powerline Fonts](#option-1-install-powerline-fonts)
     2. [Option 2: Use a Programmer Font](#option-2-use-a-programmer-font)
@@ -33,6 +34,11 @@ Oh-My-Zsh, Prezto, Antigen, Zgen, Antibody, ZPM and ZIM. Some Distributions like
 ### Arch Linux
 
 `sudo pacman -S zsh-theme-powerlevel9k`
+
+### NixOS
+
+Add this line to your `configuration.nix`
+programs.zsh.promptInit = "source ${pkgs.zsh-powerlevel9k}/share/zsh-powerlevel9k/powerlevel9k.zsh-theme";
 
 ### Option 1: Install for Vanilla ZSH
 
