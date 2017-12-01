@@ -1138,7 +1138,8 @@ Whole .zshrc along with Terminator config etc. can be found in my [dotfiles](htt
 - Theme: `Arc-Dark`
 - Icons: `Arc`
 
-`ZSH_THEME="powerlevel9k/powerlevel9k"
+```
+ZSH_THEME="powerlevel9k/powerlevel9k"
 
 POWERLEVEL9K_MODE='awesome-fontconfig'
 
@@ -1170,4 +1171,5 @@ POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 POWERLEVEL9K_STATUS_VERBOSE=true
 POWERLEVEL9K_DISABLE_RPROMPT=true
 POWERLEVEL9K_RPROMPT_ON_NEWLINE=true
-POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="\u03bb/ "`
+POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="\u03bb/ "
+```
