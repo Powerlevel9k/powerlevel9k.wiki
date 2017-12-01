@@ -1126,3 +1126,48 @@ POWERLEVEL9K_HIDE_BRANCH_ICON=true
 
 Whole .zshrc along with Terminator config etc. can be found in my [dotfiles](https://github.com/cvuorinen/dotfiles/tree/2017-11-04)
 
+
+# EmilZahariev's config:
+
+![Screenshot](https://i.imgur.com/39sFwsk.png)
+
+- Terminal: `mate-terminal`
+- Terminal Font: `IBM 3270 Medium, 12`
+- System Font: `IBM 3270 Medium, 12`
+- OS: Arch Linux x86_64
+- Theme: `Arc-Dark`
+- Icons: `Arc`
+
+`ZSH_THEME="powerlevel9k/powerlevel9k"
+
+POWERLEVEL9K_MODE='awesome-fontconfig'
+
+# Advanced `vcs` color customization
+POWERLEVEL9K_VCS_CLEAN_FOREGROUND='blue'
+POWERLEVEL9K_VCS_CLEAN_BACKGROUND='black'
+POWERLEVEL9K_VCS_UNTRACKED_FOREGROUND='yellow'
+POWERLEVEL9K_VCS_UNTRACKED_BACKGROUND='black'
+# If VCS changes are detected:
+POWERLEVEL9K_VCS_MODIFIED_FOREGROUND='red'
+POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='black'
+# enable the vcs segment in general
+#POWERLEVEL9K_SHOW_CHANGESET=true
+
+# Segment in black and white
+POWERLEVEL9K_LOAD_CRITICAL_BACKGROUND="black"
+POWERLEVEL9K_LOAD_CRITICAL_FOREGROUND="white"
+POWERLEVEL9K_LOAD_WARNING_BACKGROUND="black"
+POWERLEVEL9K_LOAD_WARNING_FOREGROUND="white"
+POWERLEVEL9K_LOAD_NORMAL_BACKGROUND="black"
+POWERLEVEL9K_LOAD_NORMAL_FOREGROUND="white"
+# Colorize only the visual identifier
+POWERLEVEL9K_LOAD_CRITICAL_VISUAL_IDENTIFIER_COLOR="red"
+POWERLEVEL9K_LOAD_WARNING_VISUAL_IDENTIFIER_COLOR="yellow"
+POWERLEVEL9K_LOAD_NORMAL_VISUAL_IDENTIFIER_COLOR="green"
+
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(os_icon context dir root_indicator vcs)
+POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+POWERLEVEL9K_STATUS_VERBOSE=true
+POWERLEVEL9K_DISABLE_RPROMPT=true
+POWERLEVEL9K_RPROMPT_ON_NEWLINE=true
+POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="\u03bb/ "`
