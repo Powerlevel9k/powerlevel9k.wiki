@@ -101,7 +101,7 @@ If your terminal opens new windows or tabs reporting an error, which then goes a
 
 To figure out what is generating a failure code, add `set -xe` to your `.zshrc` and restart your terminal. 
 
-This was discovered in [this StackOverflow question](https://stackoverflow.com/questions/45513763/zshell-starting-with-an-error-showed-in-powerline9k-theme/45604612?noredirect=1#comment78204853_45604612)
+This was discovered in [this StackOverflow question](https://stackoverflow.com/questions/45513763/zshell-starting-with-an-error-showed-in-powerline9k-theme/45604612?noredirect=1#comment78204853_45604612).
 
 #### Deletion of Characters when Tab-Completing
 
