@@ -93,21 +93,15 @@ Right Prompts (RPROMPTs) in ZSH have a gap between the last character of the pro
 
 Unfortunately, as explained [here](https://github.com/bhilburn/powerlevel9k/issues/420#issuecomment-283753317), this is a bug in ZSH. The workaround is to set `ZLE_RPROMPT_INDENT=0`, but this has the side effect of shifting your cursor when you press `TAB` (see [#364](https://github.com/bhilburn/powerlevel9k/issues/364)).
 
-#### Show error from the status-section
+#### Terminal Starts with Error Code in Status Segment
 
-Why do I get an error, when I start my terminal or a new tab? It disappears as soon as I write a valid command:
+If your terminal opens new windows or tabs reporting an error, which then goes away when you execute a command, it's usually something in your ZSH startup.
 
 ![powerlevel9k error when startup](https://i.stack.imgur.com/PBiXH.png)
 
-I can't get it to print the status-error, now matter what I do. I've tried setting this command in the .zshrc-file:
+To figure out what is generating a failure code, add `set -xe` to your `.zshrc` and restart your terminal. 
 
-POWERLEVEL9K_STATUS_VERBOSE="true"
-
-But it doesn't print anything... :-/
-
-**Answer**: You can get a very verbose output by adding `set -xe` in your `.zshrc`-file and restarting your terminal. In this specific case, then something tried to call a removed RVM-script. 
-
-In this specific case, then it was Adobe Dreamweaver which had put the call into a `.zlogin`-file. By removing that line, then it got resolved. You can read the whole process here: [Powerlevel9k rvm error](https://stackoverflow.com/questions/45513763/zshell-starting-with-an-error-showed-in-powerline9k-theme/45604612?noredirect=1#comment78204853_45604612)
+This was discovered in [this StackOverflow question](https://stackoverflow.com/questions/45513763/zshell-starting-with-an-error-showed-in-powerline9k-theme/45604612?noredirect=1#comment78204853_45604612)
 
 #### Deletion of Characters when Tab-Completing
 
