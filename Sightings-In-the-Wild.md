@@ -52,6 +52,7 @@
   - [zsh tunning prompt!](http://mordor-lab.com/blog/zsh-tunning-prompt/)
   - [Running i3 Window Manager on Bash for Windows](https://brianketelsen.com/blog/i3-windows/)
   - [Badass Terminal in WSL](http://jessicadeen.com/tech/microsoft/badass-terminal-fcu-wsl-edition-oh-my-zsh-powerlevel9k-tmux-and-more/)
+  - [ZSH mit Powerlevel9k](https://www.triology.de/blog/zsh-mit-powerlevel9k)
 
 #### Stack Overflow
 
@@ -63,6 +64,9 @@
   - [devstrap](http://indiedotkim.github.io/devstrap)
   - [bklyn-zsh](https://github.com/gporrata/bklyn-zsh) - A ZSH theme based on powerlevel9k
   - [convox](https://convox.com/docs/cli/)
+
+#### Misc
+  - [Hexbin Stickers](http://hexb.in/)
 
 #### Videos
 
