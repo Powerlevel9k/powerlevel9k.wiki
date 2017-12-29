@@ -1212,11 +1212,12 @@ if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
         then symbol="\uf240" ; color='%F{green}' ;
         #100%
         fi
-if [ $(pmset -g batt | grep "discharging")]
-   then ;
+pmset -g batt | grep "discharging" >& /dev/null
+if [ $? -eq 0 ]; then
+    true;
 else ;
    color='%F{green}' ;
-fi    
+fi
 echo -n "%{$color%}$symbol " 
 }
 zsh_internet_signal(){
