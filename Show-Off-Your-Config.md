@@ -1177,7 +1177,7 @@ POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="\u03bb/ "
 # AtomicCoding's Configuration
 ![Screenshot](https://i.imgur.com/PFFh6aj.png)
 - Terminal: `iTerm2`
-- Font: `Menlo Nerd Font`
+- Font: `Menlo Full Nerd Font`
 - OS: MacOS
 - Color Scheme: Material Design
 
