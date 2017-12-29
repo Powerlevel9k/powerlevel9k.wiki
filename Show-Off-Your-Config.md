@@ -1179,7 +1179,7 @@ POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="\u03bb/ "
 - Terminal: `iTerm2`
 - Font: `Menlo Nerd Font`
 - OS: MacOS
-- Theme: Material Shell
+- Color Scheme: Material Design
 
 ```sh
 TERM=xterm-256color
