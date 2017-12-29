@@ -1193,21 +1193,19 @@ prompt_zsh_battery_level() {
 if [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
     then symbol="\uf244" ; color='%F{red}' ;
         #Less than 25
-        fi
-        
-if [ $(bc <<< "scale=2 ; $percentage>25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
+        fi  
+if [ $(bc <<< "scale=2 ; $percentage>=25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
     then symbol='\uf243' ; color='%F{red}' ;
     #25%
     fi
-if [ $(bc <<< "scale=2 ; $percentage>50") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<75") = '1' ]  
+if [ $(bc <<< "scale=2 ; $percentage>=50") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<75") = '1' ]  
      then symbol="\uf242" ; color='%F{yellow}' ;
      #50%
      fi
-if [ $(bc <<< "scale=2 ; $percentage>75") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
+if [ $(bc <<< "scale=2 ; $percentage>=75") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
         then symbol="\uf241" ; color='%F{blue}' ;
         #75%
         fi  
- 
 if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
         then symbol="\uf240" ; color='%F{green}' ;
         #100%
