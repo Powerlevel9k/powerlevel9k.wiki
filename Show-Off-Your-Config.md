@@ -1196,7 +1196,7 @@ if [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
         fi
         
 if [ $(bc <<< "scale=2 ; $percentage>25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
-    then symbol='\uf243' ; color='%F{0;33}' ;
+    then symbol='\uf243' ; color='%F{red}' ;
     #25%
     fi
 if [ $(bc <<< "scale=2 ; $percentage>50") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<75") = '1' ]  
