@@ -1190,7 +1190,7 @@ prompt_zsh_battery_level() {
     percentage=`pmset -g batt | egrep "([0-9]+\%).*" -o --colour=auto | cut -f1 -d';' | grep -oe '\([0-9.]*\)' | awk '{printf("%d\n",$1 + 12)}'`
     local color='%F{red}'
     local symbol="\uf00d"
-if [ $(bc <<< "scale=2 ; $percentage>0") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
+if [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
     then symbol="\uf244" ; color='%F{red}' ;
         #Less than 25
         fi
