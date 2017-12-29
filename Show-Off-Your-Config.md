@@ -1265,7 +1265,7 @@ zsh_internet_signal(){
     then color='%F{blue}' ; symbol="\uf197" ;
   fi
 
-  echo -n "%{$color%}$symbol" # \f1eb is wifi bars
+  echo -n "%{$color%}$symbol " # \f1eb is wifi bars
 }
 
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
