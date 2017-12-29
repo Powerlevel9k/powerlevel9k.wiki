@@ -1190,32 +1190,28 @@ prompt_zsh_battery_level() {
     percentage=`pmset -g batt | egrep "([0-9]+\%).*" -o --colour=auto | cut -f1 -d';' | grep -oe '\([0-9.]*\)'`
     local color='%F{red}'
     local symbol="\uf00d"
-    if [ $(bc <<< "scale=2 ; $percentage>0") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
+if [ $(bc <<< "scale=2 ; $percentage>0") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
     then symbol="\uf244" ; color='%F{red}' ;
         #Less than 25
         fi
         
-    if [ $(bc <<< "scale=2 ; $percentage>25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
+if [ $(bc <<< "scale=2 ; $percentage>25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
     then symbol='\uf243' ; color='%F{0;33}' ;
     #25%
     fi
-    if [ $(bc <<< "scale=2 ; $percentage>50") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<75") = '1' ]  
-     #50%
+if [ $(bc <<< "scale=2 ; $percentage>50") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<75") = '1' ]  
      then symbol="\uf242" ; color='%F{yellow}' ;
+     #50%
      fi
-        if [ $(bc <<< "scale=2 ; $percentage>75") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
-        #75%
+if [ $(bc <<< "scale=2 ; $percentage>75") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
         then symbol="\uf241" ; color='%F{blue}' ;
-        fi
-        
-        
-
-
- if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<101") = '1' ]
+        #75%
+        fi  
+ 
+if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<101") = '1' ]
         then symbol="\uf240" ; color='%F{green}' ;
         #100%
         fi
-        
     echo -n "%{$color%}$symbol " 
 }
 zsh_internet_signal(){
