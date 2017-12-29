@@ -1212,7 +1212,12 @@ if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
         then symbol="\uf240" ; color='%F{green}' ;
         #100%
         fi
-    echo -n "%{$color%}$symbol " 
+if [ $(pmset -g batt | grep "discharging")]
+   then ;
+else ;
+   color='%F{green}' ;
+fi    
+echo -n "%{$color%}$symbol " 
 }
 zsh_internet_signal(){
   #source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
