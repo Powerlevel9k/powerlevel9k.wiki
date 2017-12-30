@@ -8,6 +8,19 @@ If you have a special configuration show it here!
 
 # Configurations
 
+
+## Enrique Betancourt's Configuration: 
+
+![screenshot1](https://github.com/EnriqueBet/zsh_config/blob/master/Screenshot%20from%202017-12-29%2023-41-49.png)
+
+Font is `Droid Sans Mono For PowerLine Nerd Font Book (pt. 12)`.
+
+The theme and the colors are choosen for people who passes lot of time on the terminal. The terminal emulator that I am using is terminix, which I recommend a lot since you can tile lot of terminal windows in the same session.
+
+This theme also allows to check which spotify song is playing. You can find this configuration on my [repo](https://github.com/EnriqueBet/zsh_config)
+
+I hope you like it! :D
+
 ## Tony Lambiris' Configuration: 
 
 ![screenshot1](https://i.imgur.com/3S1JI0V.png)
