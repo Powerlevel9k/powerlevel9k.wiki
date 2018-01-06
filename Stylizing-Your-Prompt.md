@@ -158,6 +158,14 @@ POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='black'
 POWERLEVEL9K_VI_MODE_INSERT_FOREGROUND='teal'
 ```
 
+###### Test Terminal Colors
+Some terminal emulators allow you to customize the colors used by the terminal. P9k provides two commands that you can use to print out the colors & color-codes in use by your emulator to aid you in customization.
+
+```zsh
+getColorCode background
+getColorCode foreground
+```
+
 #### Visual Identifiers For Segments
 
 Most segment have a so called "visual identifier" which is an icon or string that serves as a "logo" for the segment. This identifier is displayed on the left side for left configured segments and on the right for right configured segments.
