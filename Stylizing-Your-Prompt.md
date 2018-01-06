@@ -158,7 +158,7 @@ POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='black'
 POWERLEVEL9K_VI_MODE_INSERT_FOREGROUND='teal'
 ```
 
-###### Test Terminal Colors
+#### Test Terminal Colors
 Some terminal emulators allow you to customize the colors used by the terminal. P9k provides two commands that you can use to print out the colors & color-codes in use by your emulator to aid you in customization.
 
 ```zsh
