@@ -9,6 +9,18 @@ If you have a special configuration show it here!
 # Configurations
 
 
+## Andrea's config: 
+
+![screenshot1](https://i.imgur.com/MxXYDb9.png)
+
+Font is `Source Code Pro Nerd Fonts patched (pt. 11)`.
+
+I'm using Tango as colour scheme in Terminator as well as the Nerd Fonts icons to display the Skull and Arch Linux logo.
+
+You can get my .zshrc file from my [dotfiles repo](https://github.com/da-edra/dotfiles)
+
+Enjoy! ;)
+
 ## Enrique Betancourt's Configuration: 
 
 ![screenshot1](https://github.com/EnriqueBet/zsh_config/blob/master/Screenshot%20from%202017-12-29%2023-41-49.png)
