@@ -227,7 +227,7 @@ Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular pat
 ## AtomicCoding's Configuration
 ![Screenshot](https://i.imgur.com/fLGG5AK.png)
 - Terminal: `iTerm2`
-- Font: `Menlo Full Nerd Font`
+- Font: `Meslo Full Nerd Font`
 - OS: MacOS
 - Color Scheme: Material Design
 
