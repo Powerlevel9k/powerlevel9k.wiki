@@ -106,3 +106,10 @@ This was discovered in [this StackOverflow question](https://stackoverflow.com/q
 #### Deletion of Characters when Tab-Completing
 
 If, when tab-completing, your prompt deletes characters / lines, and you are an Oh-My-ZSH user, try disabling the `COMPLETION_WAITING_DOTS` option in your `zshrc`, [per this issue discussion](https://github.com/bhilburn/powerlevel9k/issues/668). 
+
+#### Turn off `$LANG` and Colors Checking
+If you need to disable terminal `$LANG` and colors checks in P9k, you can do so by defining these environment variables in your `zshrc`:
+```
+export POWERLEVEL9K_IGNORE_TERM_COLORS=false
+export POWERLEVEL9K_IGNORE_TERM_LANG=false
+```
