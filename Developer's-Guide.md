@@ -49,10 +49,10 @@ is displayed at the end.
 So our function could look somewhat like this:
 
 ```zsh
-    prompt_echo() {
-        local content='Hello World!'
-        $1_prompt_segment "$0" "$2" "blue" "red" "$content" "#"
-    }
+prompt_echo() {
+    local content='Hello World!'
+    $1_prompt_segment "$0" "$2" "blue" "red" "$content" "#"
+}
 ```
 
 At this point we can overwrite our blue-on-red segment by putting 
