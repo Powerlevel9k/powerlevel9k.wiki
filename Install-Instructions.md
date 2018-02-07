@@ -35,6 +35,10 @@ Oh-My-Zsh, Prezto, Antigen, Zgen, Antibody, ZPM and ZIM. Some Distributions like
 
 `sudo pacman -S zsh-theme-powerlevel9k`
 
+To enable Powerlevel9k theme for your user type:
+
+`echo 'source /usr/share/zsh-theme-powerlevel9k/powerlevel9k.zsh-theme' >> ~/.zshrc`
+
 ### NixOS
 
 Add this line to your `configuration.nix`
