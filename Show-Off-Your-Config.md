@@ -1385,7 +1385,7 @@ POWERLEVEL9K_RIGHT_SEGMENT_SEPARATOR=$'\uE0B2'
 - Terminal Font: Knack Regular Nerd Font Complete 12pt.
 - OS: macOS High Sierra 10.13.3
 - Theme: [Materialshell Oceanic](https://github.com/carloscuesta/materialshell)
-- Complete config files are in [my dotfiles repo](https://github.com/sambadevi/dotfiles)
+- The rest of the config files (aliases, exports and the antigen stuff) is in [my dotfiles repo](https://github.com/sambadevi/dotfiles)
 
 `.powerlevelrc` file (gets included in .zshrc)
 ```
