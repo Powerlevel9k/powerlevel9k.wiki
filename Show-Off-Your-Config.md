@@ -1457,7 +1457,7 @@ POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='yellow'
 osascript -e 'tell application "iTunes" to if player state is playing then artist of current track & " - " & name of current track'
 ```
 
-## `HipHopCoderS Config`
+## HipHopCoderS Config
 Thanks for you !
 ![Screenshot](https://github.com/HipHopCoderS/ZSH_Config/blob/master/.zsh_demo.png)
 - Font is Source Code Pro Nerd Fonts patched (pt. 13).
