@@ -134,20 +134,39 @@ This segment reads the current Artist and Track from iTunes via `osascript` or f
 
 Create a `.nowplaying` file in your `$HOME` folder and make it executable with `chmod +x`
 
+- **Ubuntu/Debian:**
 If you are using Spotify on Ubuntu/Debian (or probably any other Linux distribution using dbus) download the `sp` script and make it executable
 ```bash
 wget -O $HOME/sp https://gist.githubusercontent.com/wandernauta/6800547/raw/2c2ad0f3849b1b1cd1116b80718d986f1c1e7966/sp
 chmod +x $HOME/sp
 ```
 
-Add the following code to this file
+- **OSX:** Create a new file (`~/current-itunes-track` in this example) and add this applescript
+```
+if application "iTunes" is running then
+	tell application "iTunes"
+		if player state is playing then
+			return artist of current track & " - " & name of current track
+		end if
+	end tell
+end if
+```
+
+- **Both:**
+Add the following code to the `.nowplaying` file
 
 ```bash
-#! /bin/bash
-if [ "$(uname)" = "Darwin" ]; then
-  echo "\uF001 $(osascript -e 'tell application "iTunes" to if player state is playing then artist of current track & " - " & name of current track')"
+#!/bin/bash
+if [ `uname` = "Darwin" ]; then
+  track="$(osascript ~/current-itunes-track)"
+  if [ "$track" ]; then
+    echo "\uF001 $track"
+  fi
 else
-  echo "\uF001 $(~/sp current | sed '3q;d' | awk '{$1=""; print $0}' | sed 's/^ *//g' | sed 's/ *$//g') - $(~/sp current | sed '4q;d' | awk '{$1=""; print $0}' | sed 's/^ *//g' | sed 's/ *$//g')"
+  track="$(~/.dotfiles/bin/sp current | sed '3q;d' | awk '{$1=""; print $0}' | sed 's/^ *//g' | sed 's/ *$//g') - $(~/.dotfiles/bin/sp current | sed '4q;d' | awk '{$1=""; print $0}' | sed 's/^ *//g' | sed 's/ *$//g')"
+  if [ "$track" ]; then
+    echo "\uF001 $track"
+  fi
 fi
 ```
 
