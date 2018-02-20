@@ -115,7 +115,9 @@ export POWERLEVEL9K_IGNORE_TERM_LANG=false
 ```
 
 #### ~/.zshrc:N: character not in range
+
 [original issue][char-not-in-range-link]
+
 This error for some reason happens only when trying to ssh to host with powerlevel9k configured.
 If this error happens, then all the configuration variables following after the line **N** will be ignored..
 
