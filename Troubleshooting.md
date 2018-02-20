@@ -136,4 +136,4 @@ POWERLEVEL9K_LEFT_SEGMENT_SEPARATOR="\uE0B0"
 Otherwise it returns the error above... 
 Also, if it is set properly, but the error still appears (happens on Debian), then it is a locale problem which can be fixed by regenerating locales as described [here](https://askubuntu.com/questions/162391/how-do-i-fix-my-locale-issue)
 
-[char-not-in-range-link]https://github.com/bhilburn/powerlevel9k/issues/750#issuecomment-366787223
+[char-not-in-range-link]: https://github.com/bhilburn/powerlevel9k/issues/750#issuecomment-366787223
