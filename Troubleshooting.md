@@ -113,3 +113,27 @@ If you need to disable terminal `$LANG` and colors checks in P9k, you can do so 
 export POWERLEVEL9K_IGNORE_TERM_COLORS=false
 export POWERLEVEL9K_IGNORE_TERM_LANG=false
 ```
+
+#### ~/.zshrc:N: character not in range
+[original issue][char-not-in-range-link]
+This error for some reason happens only when trying to ssh to host with powerlevel9k configured.
+If this error happens, then all the configuration variables following after the line **N** will be ignored..
+
+This happens because custom config variables set this way:
+```
+...
+POWERLEVEL9K_LEFT_SEGMENT_SEPARATOR=$'\uE0B0'
+...
+```
+
+Although, IT RENDERS THE THEME PROPERLY (That is why it is so hard to find out), it must be set like:
+
+```
+...
+POWERLEVEL9K_LEFT_SEGMENT_SEPARATOR="\uE0B0"
+...
+```
+Otherwise it returns the error above... 
+Also, if it is set properly, but the error still appears (happens on Debian), then it is a locale problem which can be fixed by regenerating locales as described [here](https://askubuntu.com/questions/162391/how-do-i-fix-my-locale-issue)
+
+[char-not-in-range-link]https://github.com/bhilburn/powerlevel9k/issues/750#issuecomment-366787223
