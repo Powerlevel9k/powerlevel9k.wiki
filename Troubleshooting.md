@@ -119,7 +119,15 @@ export POWERLEVEL9K_IGNORE_TERM_LANG=false
 [original issue][char-not-in-range-link]
 
 This error for some reason happens only when trying to ssh to host with powerlevel9k configured.
-If this error happens, then all the configuration variables following after the line **N** will be ignored..
+If this error happens, then all the configuration variables following after the line **N** will be ignored and/or messed up..
+
+The Error rendering results in that case look somewhat like this:
+
+![ssh_incorrect](https://user-images.githubusercontent.com/10493450/36450949-5594d916-1644-11e8-94c5-c3cbc71e7793.png)
+
+Expected results:
+
+![correct](https://user-images.githubusercontent.com/10493450/36450951-55aa5d7c-1644-11e8-8091-43f29ee3520e.png)
 
 This happens because custom config variables set this way:
 ```
