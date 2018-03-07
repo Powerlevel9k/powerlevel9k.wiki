@@ -177,3 +177,74 @@ POWERLEVEL9K_CUSTOM_NOW_PLAYING_BACKGROUND='blue'
 POWERLEVEL9K_CUSTOM_NOW_PLAYING_FOREGROUND='black'
 ```
 Now you can add this segment as `custom_now_playing` to your prompt
+
+### Github Issues for the current Project Directory
+![Screenshot](https://i.imgur.com/UWeWhEG.png)
+
+This segment will fetch open issues from your upstream repository on Github if:
+1. A `.git` folder is present in your current directory
+2. Upsteam/Origin is a legit Github Repository
+
+#### Prerequisites
+1. `autoenv` from Tarrasch/zsh-autoenv (with antigen: `antigen bundle Tarrasch/zsh-autoenv`)
+2. `jq`a json parser for your shell: https://stedolan.github.io/jq/
+
+#### Setup
+Create an executable file (`~/gh-issues.zsh` for this example) and paste the following code into it:
+```zsh
+#!/usr/bin/env zsh
+
+git_url=$(git remote get-url origin)
+repo=$(echo $( echo "$git_url" | perl -pne 's/^.*.com(?:\/|:)(.*)$/$1/g') | sed 's/.git//')
+if [[ -d .git ]] && [[ "$git_url" = *'github.com'* ]]; then
+    curl -s "https://api.github.com/repos/$repo/issues" | jq '. | length'
+fi
+```
+In your Project, add the following `.autoenv.zsh` and `.autoenv_leave.zsh` (these two must be executable as well)
+
+```zsh
+# .autoenv.zsh
+
+if [[ -e ~/.dotfiles/bin/github_issues ]]; then
+	git_url=$(git remote get-url origin)
+	if [[ -d .git ]] && [[ "$git_url" = *'github.com'* ]]; then
+		echo "Fetching Github Issues..."
+		issues=$(~/gh_issues.zsh)
+		if (( issues > 0 )); then
+			echo "$(~/.dotfiles/bin/github_issues)" > .issues
+		fi
+	fi
+fi
+```
+```zsh
+# .autoenv_leave.zsh
+
+if [[ -e $OLDPWD/.issues ]]; then
+  rm $OLDPWD/.issues
+fi
+```
+
+If you enter or leave the directory for the first time you will be prompted if you want to execute the scripts, after that you do not have to confirm this again.
+
+#### Segment Activation
+Add the following snippet to your `.zshrc`
+```
+# Custom segment "github issues"
+POWERLEVEL9K_CUSTOM_GITHUB_ISSUES='if [ -e ./.issues ]; then echo "\uF41B $(/bin/cat ./.issues)"; fi'
+POWERLEVEL9K_CUSTOM_GITHUB_ISSUES_BACKGROUND='$POWERLEVEL9K_VCS_CLEAN_BACKGROUND'
+POWERLEVEL9K_CUSTOM_GITHUB_ISSUES_FOREGROUND='$POWERLEVEL9K_VCS_CLEAN_FOREGROUND'
+```
+Now you can add this segment to your prompt with `custom_github_issues`
+
+#### Notes
+1. This will run **every time** you **enter** a git-controlled directory with github remote
+2. You will have a new file in your directory `.issues` which saves the result from the last github-api call 
+3. You probably might want to add `/.autoenv*` and `/.issues` to your `.gitignore` to avoid committing those files
+4. You can setup a simple function to symlink the `.autoenv` files into your current directory. With a symlink  you do not need to confirm every new .autoenv file once you initialised your project:
+```zsh
+function autoenv_init()
+{
+	ln -s ~/path/to/your/.autoenv.zsh .autoenv.zsh
+	ln -s ~/path/to/your/.autoenv_leave.zsh .autoenv_leave.zsh
+}
+```
