@@ -47,6 +47,8 @@ Then just set the following in your `~/.zshrc`:
 POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 ```
 
+You can configure how many `newlines` are inserted by setting the variable `POWERLEVEL9K_PROMPT_ADD_NEWLINE_COUNT` (defaults to `1`).
+
 #### Disable Right Prompt
 
 If you do not want a right prompt, you can completely disable it by setting:
