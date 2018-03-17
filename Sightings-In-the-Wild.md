@@ -80,3 +80,4 @@
   - [With the Power of Power Mode! ha! | HyperTerm!](https://www.youtube.com/watch?v=VMDjTXT30Ow)
   - [Satisfying Terminal with iTerm2 + ohmyzsh + powerlevel9k](https://www.youtube.com/watch?v=bg-jYamutkQ)
   - [Powerlevel9k Prompt Customizations](https://www.youtube.com/watch?v=0qC8C7utTJQ)
+  - [ZSH 3 - Configuring Prompt](https://www.youtube.com/watch?v=QO5Fas-khew)
