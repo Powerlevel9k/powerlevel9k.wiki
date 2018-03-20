@@ -11,7 +11,7 @@ If you have a special configuration show it here!
 
 ## Andrea's config: 
 
-![screenshot1](https://i.imgur.com/MxXYDb9.png)
+![Zsh config](https://raw.githubusercontent.com/da-edra/dotfiles/master/.zsh-features.png)
 
 Font is `Source Code Pro Nerd Fonts patched (pt. 11)`.
 
