@@ -269,13 +269,12 @@ fi
 echo -n "%{$color%}$symbol " 
 }
 zsh_internet_signal(){
-  #source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
-  #source on signal levels  - http://www.speedguide.net/faq/how-to-read-rssisignal-and-snrnoise-ratings-440
-	local signal=$(airport -I | grep agrCtlRSSI | awk '{print $2}' | sed 's/-//g')
+  # source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
+  # source on signal levels  - http://www.speedguide.net/faq/how-to-read-rssisignal-and-snrnoise-ratings-440
+  local signal=$(airport -I | grep agrCtlRSSI | awk '{print $2}' | sed 's/-//g')
   local noise=$(airport -I | grep agrCtlNoise | awk '{print $2}' | sed 's/-//g')
   local SNR=$(bc <<<"scale=2; $signal / $noise")
 
-  local net=$(curl -D- -o /dev/null -s http://www.google.com | grep HTTP/1.1 | awk '{print $2}')
   local color='%F{yellow}'
   local symbol="\uf197"
 
