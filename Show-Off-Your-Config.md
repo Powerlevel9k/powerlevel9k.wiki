@@ -232,8 +232,6 @@ Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular pat
 - Color Scheme: [Material Design](https://github.com/MartinSeeler/iterm2-material-design)
 
 ```zsh
-TERM=xterm-256color
-ZSH_THEME="powerlevel9k/powerlevel9k"
 POWERLEVEL9K_MODE='nerdfont-complete'
 
 prompt_zsh_battery_level() {
