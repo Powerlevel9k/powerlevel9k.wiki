@@ -237,13 +237,15 @@ ZSH_THEME="powerlevel9k/powerlevel9k"
 POWERLEVEL9K_MODE='nerdfont-complete'
 
 prompt_zsh_battery_level() {
-    percentage=`pmset -g batt | egrep "([0-9]+\%).*" -o --colour=auto | cut -f1 -d';' | grep -oe '\([0-9.]*\)' | awk '{printf("%d\n",$1 + 12)}'`
+     percentage=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
+    percentage=`echo "${percentage//\%}"`
     local color='%F{red}'
     local symbol="\uf00d"
 if [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
     then symbol="\uf244" ; color='%F{red}' ;
         #Less than 25
-        fi  
+        fi
+        
 if [ $(bc <<< "scale=2 ; $percentage>=25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
     then symbol='\uf243' ; color='%F{red}' ;
     #25%
@@ -256,17 +258,18 @@ if [ $(bc <<< "scale=2 ; $percentage>=75") = '1' ] && [ $(bc <<< "scale=2 ; $per
         then symbol="\uf241" ; color='%F{blue}' ;
         #75%
         fi  
+ 
 if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
         then symbol="\uf240" ; color='%F{green}' ;
         #100%
         fi
-pmset -g batt | grep "discharging" >& /dev/null
+pmset -g ps | grep "discharging" >& /dev/null
 if [ $? -eq 0 ]; then
     true;
 else ;
    color='%F{green}' ;
 fi
-echo -n "%{$color%}$symbol " 
+echo -n "%{$color%}$symbol " ;
 }
 zsh_internet_signal(){
   # source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
