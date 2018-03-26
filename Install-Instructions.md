@@ -181,6 +181,8 @@ necessary.
 
 There are now some fonts, meant specifically for software programmers, that not only provide the necessary powerline glyphs but may also have some of the additional glyphs from [Font Awesome](http://fontawesome.io/). The most well-known are [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro) and [Sauce Code Pro](https://github.com/powerline/fonts/tree/master/SourceCodePro), which are usually available from your OS's package manager.
 
+**NOTE:** The default "programmer" fonts have *some* of the glyphs, like the segment separators, but are missing many others. If you plan to use anything more than the basic glyphs, you'll need a patched version of those fonts, like those you would find in Options 3 and 4, below.
+
 Once you have installed the font, configure your terminal to use that font. Powerlevel9k should then work immediately, with no additional configuration.
 
 These fonts usually also have some of the icons from the 'Awesome Font' special character set. If you wish to take advantage of the additional glyphs, put the following in your `~/.zshrc` **before you specify the powerlevel9k theme**:
