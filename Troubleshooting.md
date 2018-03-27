@@ -147,3 +147,26 @@ Otherwise it returns the error above...
 Also, if it is set properly, but the error still appears (happens on Debian), then it is a locale problem which can be fixed by regenerating locales as described [here](https://askubuntu.com/questions/162391/how-do-i-fix-my-locale-issue)
 
 [char-not-in-range-link]: https://github.com/bhilburn/powerlevel9k/issues/750#issuecomment-366787223
+
+---
+
+
+#### Print Icon Function Not Working
+
+Some segments (e.g. [dir](https://github.com/bhilburn/powerlevel9k#dir)) advise to use the `print_icon` function, to change a default icon. Use this can lead to the error message `command not found: print_icon`, depending on your runtime configuration. This is caused by the fact that you have used the function within your configurations before P9K get sourced and the function definition can be found.<br>
+To handle this issue you should source the P9K main file on your own and define the configurations for it afterwards. This is possible, cause P9K will load the segment configuration just at runtime when a new prompt is opened. This is not the fact for the `POWERLEVEL9K_MODE` definition. This have to be placed before P9K get sourced.<br>
+
+**To bringt it down:**
+ * Source P9K on your own to have control where it will be loaded.
+ * Define the mode variable before source P9K.
+ * Configurations that use functions from P9K itself have to be defined after sourcing it.
+ * All other configurations doesn't bother where they are defined.
+
+**Example Configuration:**
+```zsh
+POWERLEVEL9K_MODE="<mode>"
+source $HOME/<where you placed p9k>/powerlevel9k.zsh-theme
+POWERLEVEL9K_DIR_PATH_SEPARATOR=" $(print_icon 'LEFT_SUBSEGMENT_SEPARATOR') "
+```
+
+Furthermore it has to be mentioned, that using `print_icon` require the name of the [icon](https://github.com/bhilburn/powerlevel9k/blob/master/functions/icons.zsh) variable name. By this it does **not** have a leading `POWERLEVEL9K_` in front of the variable name. This could be perplexing, but `print_icon` will extend the given variable name automatically. So using the prefix would lead to `POWERLEVEL9K_POWERLEVEL9K_...` what does simply not exist.
