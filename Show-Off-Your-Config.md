@@ -267,7 +267,7 @@ if [ $? -eq 0 ]; then
 else ;
    color='%F{green}' ;
 fi
-echo -n "%{$color%}$symbol " ;
+echo -n "%{$color%}$symbol" ;
 }
 # Only use this battery widget if you have material icons in your font, otherwise, please use the one above
 #prompt_zsh_battery_level() {
@@ -324,7 +324,7 @@ echo -n "%{$color%}$symbol " ;
 #if [ $charging = "true" ];
 #then color='%F{green}'; if [ $percentage = 100 ]; then symbol='\uf584'; fi
 #fi
-#echo -n "%{$color%}$symbol " ;
+#echo -n "%{$color%}$symbol" ;
 #}
 zsh_internet_signal(){
   # source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
@@ -407,8 +407,8 @@ POWERLEVEL9K_VCS_OUTGOING_CHANGES_ICON='\u2191'
 POWERLEVEL9K_VCS_COMMIT_ICON="\uf417"
 POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX="%F{blue}\u256D\u2500%F{white}"
 POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="%F{blue}\u2570\uf460%F{white} "
-POWERLEVEL9K_CUSTOM_INTERNET_SIGNAL="zsh_internet_signal"
-POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context os_icon custom_internet_signal zsh_battery_level ssh root_indicator dir dir_writable vcs)
+POWERLEVEL9K_CUSTOM_BATTERY_STATUS="prompt_zsh_battery_level"
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context os_icon custom_internet_signal custom_battery_status_joined ssh root_indicator dir dir_writable vcs)
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(command_execution_time  status  time)
 HIST_STAMPS="mm/dd/yyyy"
 DISABLE_UPDATE_PROMPT=true
