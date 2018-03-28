@@ -235,8 +235,8 @@ Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular pat
 POWERLEVEL9K_MODE='nerdfont-complete'
 
 prompt_zsh_battery_level() {
-     percentage=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
-    percentage=`echo "${percentage//\%}"`
+    local percentage=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
+    local percentage=`echo "${percentage//\%}"`
     local color='%F{red}'
     local symbol="\uf00d"
 if [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
@@ -269,13 +269,70 @@ else ;
 fi
 echo -n "%{$color%}$symbol " ;
 }
+# Only use this battery widget if you have material icons in your font, otherwise, please use the one above
+#prompt_zsh_battery_level() {
+#    local percentage=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
+#    local percentage=`echo "${percentage//\%}"`
+#    local color='%F{red}'
+#    local symbol="\uf00d"
+#    pmset -g ps | grep "discharging" > /dev/null
+#    if [ $? -eq 0 ]; then
+#        charging="false";
+#    else
+#      charging="true";
+#    fi
+#if [ $(bc <<< "scale=2 ; $percentage<11") = '1' ]
+#    then symbol='\uf579' ; color='%F{red}' ;
+#    #10%
+#    fi
+#if [ $(bc <<< "scale=2 ; $percentage>19") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<30") = '1' ]  
+#     then symbol="\uf57a" ; color='%F{red}' ;
+#    #20%
+#     fi
+#if [ $(bc <<< "scale=2 ; $percentage>29") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<40") = '1' ]
+#        then symbol="\uf57b" ; color='%F{yellow}' ;
+#        #35%
+#        fi  
+#if [ $(bc <<< "scale=2 ; $percentage>39") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
+#        then symbol="\uf57c" ; color='%F{yellow}' ;
+#        #45%
+#        fi  
+#if [ $(bc <<< "scale=2 ; $percentage>49") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<60") = '1' ]
+#        then symbol="\uf57d" ; color='%F{blue}' ;
+#         #55%
+#         fi  
+#if [ $(bc <<< "scale=2 ; $percentage>59") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<70") = '1' ]
+#          then symbol="\uf57e" ; color='%F{blue}' ;
+#          #65%
+#          fi 
+#if [ $(bc <<< "scale=2 ; $percentage>69") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<80") = '1' ]
+#           then symbol="\uf57f" ; color='%F{blue}' ;
+#           #75%
+#           fi  
+#if [ $(bc <<< "scale=2 ; $percentage>79") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<90") = '1' ]
+#           then symbol="\uf580" ; color='%F{blue}' ;
+#           #85%
+#           fi  
+#if [ $(bc <<< "scale=2 ; $percentage>89") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
+#          then symbol="\uf581" ; color='%F{blue}' ;
+#          #85%
+#          fi            
+#if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
+#        then symbol="\uf578" ; color='%F{green}' ;
+#        #100%
+#        fi
+#if [ $charging = "true" ];
+#then color='%F{green}'; if [ $percentage = 100 ]; then symbol='\uf584'; fi
+#fi
+#echo -n "%{$color%}$symbol " ;
+#}
 zsh_internet_signal(){
   # source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
   # source on signal levels  - http://www.speedguide.net/faq/how-to-read-rssisignal-and-snrnoise-ratings-440
-  local signal=$(airport -I | grep agrCtlRSSI | awk '{print $2}' | sed 's/-//g')
-  local noise=$(airport -I | grep agrCtlNoise | awk '{print $2}' | sed 's/-//g')
+  local airportoutput=$(airport -I)
+  local signal=$(echo "$airportoutput" | grep 'agrCtlRSSI' | awk '{print $2}' | sed 's/-//g')
+  local noise=$(echo "$airportoutput" | grep 'agrCtlNoise' | awk '{print $2}' | sed 's/-//g')
   local SNR=$(bc <<<"scale=2; $signal / $noise")
-
   local color='%F{yellow}'
   local symbol="\uf197"
 
