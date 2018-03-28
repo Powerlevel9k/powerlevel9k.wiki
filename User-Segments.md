@@ -1,4 +1,117 @@
-Did you come up with a cool segment that isn't yet ready to contribute to the the `powerlevel9k` codebase, but that you still want to share? Put them here!
+Did you come up with a cool segment that isn't yet ready to contribute to the `powerlevel9k` codebase, but that you still want to share? Put them here!
+
+### Battery Status (MacOS only)
+
+I felt that the built-in battery status in powerlevel9k was a bit too large and had too much extra info, so I created my own.
+
+Keep in mind, this requires a font patched with Font Awesome (for one of the versions) or Material Icons (for the other).
+
+To install, paste the one that is compatible with your icon set into your zshrc.
+Then, add `POWERLEVEL9K_CUSTOM_BATTERY_STATUS="prompt_zsh_battery_level"` to your zshrc. After that, simply add `custom_battery_status` to one of your prompts.
+
+![Demo](https://i.imgur.com/aCVbHUL.png)
+<h6 align="center">(Image shows Material Icons Version)</p>
+
+#### Material Icons Version
+
+```zsh
+prompt_zsh_battery_level() {
+    local percentage=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
+    local percentage=`echo "${percentage//\%}"`
+    local color='%F{red}'
+    local symbol="\uf00d"
+    pmset -g ps | grep "discharging" > /dev/null
+    if [ $? -eq 0 ]; then
+        charging="false";
+    else
+       charging="true";
+    fi
+if [ $(bc <<< "scale=2 ; $percentage<11") = '1' ]
+    then symbol='\uf579' ; color='%F{red}' ;
+    #10%
+    fi
+if [ $(bc <<< "scale=2 ; $percentage>19") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<30") = '1' ]  
+     then symbol="\uf57a" ; color='%F{red}' ;
+     #20%
+     fi
+if [ $(bc <<< "scale=2 ; $percentage>29") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<40") = '1' ]
+        then symbol="\uf57b" ; color='%F{yellow}' ;
+        #35%
+        fi  
+if [ $(bc <<< "scale=2 ; $percentage>39") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
+        then symbol="\uf57c" ; color='%F{yellow}' ;
+        #45%
+        fi  
+if [ $(bc <<< "scale=2 ; $percentage>49") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<60") = '1' ]
+         then symbol="\uf57d" ; color='%F{blue}' ;
+         #55%
+         fi  
+if [ $(bc <<< "scale=2 ; $percentage>59") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<70") = '1' ]
+          then symbol="\uf57e" ; color='%F{blue}' ;
+          #65%
+          fi 
+if [ $(bc <<< "scale=2 ; $percentage>69") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<80") = '1' ]
+           then symbol="\uf57f" ; color='%F{blue}' ;
+           #75%
+           fi  
+if [ $(bc <<< "scale=2 ; $percentage>79") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<90") = '1' ]
+           then symbol="\uf580" ; color='%F{blue}' ;
+           #85%
+           fi  
+if [ $(bc <<< "scale=2 ; $percentage>89") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
+          then symbol="\uf581" ; color='%F{blue}' ;
+          #85%
+          fi            
+if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
+        then symbol="\uf578" ; color='%F{green}' ;
+        #100%
+        fi
+if [ $charging = "true" ];
+then color='%F{green}'; if [ $percentage = 100 ]; then symbol='\uf584'; fi
+fi
+echo -n "%{$color%}$symbol" ;
+}
+```
+
+#### Font Awesome Version
+
+```zsh
+prompt_zsh_battery_level() {
+    local percentage=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
+    local percentage=`echo "${percentage//\%}"`
+    local color='%F{red}'
+    local symbol="\uf00d"
+if [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
+    then symbol="\uf244" ; color='%F{red}' ;
+        #Less than 25
+        fi
+        
+if [ $(bc <<< "scale=2 ; $percentage>=25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
+    then symbol='\uf243' ; color='%F{red}' ;
+    #25%
+    fi
+if [ $(bc <<< "scale=2 ; $percentage>=50") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<75") = '1' ]  
+     then symbol="\uf242" ; color='%F{yellow}' ;
+     #50%
+     fi
+if [ $(bc <<< "scale=2 ; $percentage>=75") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
+        then symbol="\uf241" ; color='%F{blue}' ;
+        #75%
+        fi  
+ 
+if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
+        then symbol="\uf240" ; color='%F{green}' ;
+        #100%
+        fi
+pmset -g ps | grep "discharging" >& /dev/null
+if [ $? -eq 0 ]; then
+    true;
+else ;
+   color='%F{green}' ;
+fi
+echo -n "%{$color%}$symbol" ;
+}
+```
 
 ### TaskWarrior Segment
 
