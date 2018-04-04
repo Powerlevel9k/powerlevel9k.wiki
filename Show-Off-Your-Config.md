@@ -234,134 +234,65 @@ Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular pat
 ```zsh
 POWERLEVEL9K_MODE='nerdfont-complete'
 
+# Please only use this battery segment if you have material icons in your nerd font (or font)
+# Otherwise, use the font awesome one in "User Segments"
 prompt_zsh_battery_level() {
-    local percentage=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
-    local percentage=`echo "${percentage//\%}"`
-    local color='%F{red}'
-    local symbol="\uf00d"
-if [ $(bc <<< "scale=2 ; $percentage<25") = '1' ]
-    then symbol="\uf244" ; color='%F{red}' ;
-        #Less than 25
-        fi
-        
-if [ $(bc <<< "scale=2 ; $percentage>=25") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<50") = '1' ]
-    then symbol='\uf243' ; color='%F{red}' ;
-    #25%
-    fi
-if [ $(bc <<< "scale=2 ; $percentage>=50") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<75") = '1' ]  
-     then symbol="\uf242" ; color='%F{yellow}' ;
-     #50%
-     fi
-if [ $(bc <<< "scale=2 ; $percentage>=75") = '1' ] && [ $(bc <<< "scale=2 ; $percentage<100") = '1' ]
-        then symbol="\uf241" ; color='%F{blue}' ;
-        #75%
-        fi  
- 
-if [ $(bc <<< "scale=2 ; $percentage>99") = '1' ]
-        then symbol="\uf240" ; color='%F{green}' ;
-        #100%
-        fi
-pmset -g ps | grep "discharging" >& /dev/null
-if [ $? -eq 0 ]; then
-    true;
-else ;
-   color='%F{green}' ;
-fi
-echo -n "%{$color%}$symbol" ;
+  local percentage1=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
+  local percentage=`echo "${percentage1//\%}"`
+  local color='%F{red}'
+  local symbol="\uf00d"
+  pmset -g ps | grep "discharging" > /dev/null
+  if [ $? -eq 0 ]; then
+    local charging="false";
+  else
+    local charging="true";
+  fi
+  if [ $percentage -le 11 ]
+  then symbol='\uf579' ; color='%F{red}' ;
+    #10%
+  elif [ $percentage -gt 19 ] && [ $percentage -le 30 ]
+  then symbol="\uf57a" ; color='%F{red}' ;
+    #20%
+  elif [ $percentage -gt 29 ] && [ $percentage -le 40 ]
+  then symbol="\uf57b" ; color='%F{yellow}' ;
+    #35%
+  elif [ $percentage -gt 39 ] && [ $percentage -le 50 ]
+  then symbol="\uf57c" ; color='%F{yellow}' ;
+    #45%
+  elif [ $percentage -gt 49 ] && [ $percentage -le 60 ]
+  then symbol="\uf57d" ; color='%F{blue}' ;
+    #55%
+  elif [ $percentage -gt 59 ] && [ $percentage -le 70 ]
+  then symbol="\uf57e" ; color='%F{blue}' ;
+    #65%
+  elif [ $percentage -gt 69 ] && [ $percentage -le 80 ]
+  then symbol="\uf57f" ; color='%F{blue}' ;
+    #75%
+  elif [ $percentage -gt 79 ] && [ $percentage -le 90 ]
+  then symbol="\uf580" ; color='%F{blue}' ;
+    #85%
+  elif [ $percentage -gt 89 ] && [ $percentage -le 99 ]
+  then symbol="\uf581" ; color='%F{blue}' ;
+    #85%
+  elif [ $percentage -gt 98 ]
+  then symbol="\uf578" ; color='%F{green}' ;
+    #100%
+  fi
+  if [ $charging = "true" ];
+  then color='%F{green}'; if [ $percentage -gt 98 ]; then symbol='\uf584'; fi
+  fi
+  echo -n "%{$color%}$symbol" ;
 }
-# Only use this battery widget if you have material icons in your font, otherwise, please use the one above
-#prompt_zsh_battery_level() {
-#    local percentage1=`pmset -g ps  |  sed -n 's/.*[[:blank:]]+*\(.*%\).*/\1/p'`
-#  local percentage=`echo "${percentage1//\%}"`
-#  local color='%F{red}'
-#  local symbol="\uf00d"
-#  pmset -g ps | grep "discharging" > /dev/null
-#  if [ $? -eq 0 ]; then
-#    charging="false";
-#  else
-#    charging="true";
-#  fi
-#  if [ $percentage -le 11 ]
-#  then symbol='\uf579' ; color='%F{red}' ;
-#    #10%
-#  elif [ $percentage -gt 19 ] && [ $percentage -le 30 ]
-#  then symbol="\uf57a" ; color='%F{red}' ;
-#    #20%
-#  elif [ $percentage -gt 29 ] && [ $percentage -le 40 ]
-#  then symbol="\uf57b" ; color='%F{yellow}' ;
-#    #35%
-#  elif [ $percentage -gt 39 ] && [ $percentage -le 50 ]
-#  then symbol="\uf57c" ; color='%F{yellow}' ;
-#    #45%
-#  elif [ $percentage -gt 49 ] && [ $percentage -le 60 ]
-#  then symbol="\uf57d" ; color='%F{blue}' ;
-#    #55%
-#  elif [ $percentage -gt 59 ] && [ $percentage -le 70 ]
-#  then symbol="\uf57e" ; color='%F{blue}' ;
-#    #65%
-#  elif [ $percentage -gt 69 ] && [ $percentage -le 80 ]
-#  then symbol="\uf57f" ; color='%F{blue}' ;
-#    #75%
-#  elif [ $percentage -gt 79 ] && [ $percentage -le 90 ]
-#  then symbol="\uf580" ; color='%F{blue}' ;
-#   #85%
-#  elif [ $percentage -gt 89 ] && [ $percentage -le 100 ]
-#  then symbol="\uf581" ; color='%F{blue}' ;
-#    #85%
-#  elif [ $percentage = 100 ]
-#  then symbol="\uf578" ; color='%F{green}' ;
-#    #100%
-#  fi
-#  if [ $charging = "true" ];
-#  then color='%F{green}'; if [ $percentage = 100 ]; then symbol='\uf584'; fi
-#  fi
-#  echo -n "%{$color%}$symbol" ;
-#}
+
 zsh_internet_signal(){
-  # source on quality levels - http://www.wireless-nets.com/resources/tutorials/define_SNR_values.html
-  # source on signal levels  - http://www.speedguide.net/faq/how-to-read-rssisignal-and-snrnoise-ratings-440
-  local airportoutput=$(airport -I)
-  local signal=$(echo "$airportoutput" | grep 'agrCtlRSSI' | awk '{print $2}' | sed 's/-//g')
-  local noise=$(echo "$airportoutput" | grep 'agrCtlNoise' | awk '{print $2}' | sed 's/-//g')
-  local SNR=$(bc <<<"scale=2; $signal / $noise")
-  local color='%F{yellow}'
-  local symbol="\uf197"
-
-  # Excellent Signal (5 bars)
-  if [[ ! -z "${signal// }" ]] && [[ $SNR -gt .40 ]] ; 
-    then color='%F{blue}' ; symbol="\uf1eb" ;
+  local color
+  local symbol="\uf7ba"
+  if ifconfig en0 | grep inactive &> /dev/null; then
+  color="%F{red}"
+  else
+  color="%F{blue}"
   fi
-
-  # Good Signal (3-4 bars)
-  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .40 ]] && [[ $SNR -gt .25 ]] ; 
-    then color='%F{green}' ; symbol="\uf1eb" ;
-  fi
-
-  # Low Signal (2 bars)
-  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .25 ]] && [[ $SNR -gt .15 ]] ; 
-    then color='%F{yellow}' ; symbol="\uf1eb" ;
-  fi
-
-  # Very Low Signal (1 bar)
-  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .15 ]] && [[ $SNR -gt .10 ]] ; 
-    then color='%F{red}' ; symbol="\uf1eb" ;
-  fi
-
-  # No Signal - No Internet
-  if [[ ! -z "${signal// }" ]] && [[ ! $SNR -gt .10 ]] ; 
-    then color='%F{red}' ; symbol="\uf011";
-  fi
-
-  if [[ -z "${signal// }" ]] && [[ "$net" -ne 200 ]] ; 
-    then color='%F{red}' ; symbol="\uf011" ;
-  fi
-
-  # Ethernet Connection (no wifi, hardline)
-  if [[ -z "${signal// }" ]] && [[ "$net" -eq 200 ]] ; 
-    then color='%F{blue}' ; symbol="\uf197" ;
-  fi
-
-  echo -n "%{$color%}$symbol " # \f1eb is wifi bars
+  echo -n "%{$color%}$symbol "
 }
 
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
