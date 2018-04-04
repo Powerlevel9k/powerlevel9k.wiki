@@ -225,9 +225,9 @@ POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular patched with font-awesome
 
 ## AtomicCoding's Configuration
-![Screenshot](https://i.imgur.com/podBa0T.png)
+![Screenshot](https://i.imgur.com/aObm4Mn.png)
 - Terminal: `iTerm2`
-- Font: [Meslo Dotted Zeros Nerd Font Complete](https://github.com/ryanoasis/nerd-fonts)
+- Font: [Meslo Dotted Zeros Nerd Font (v2) Complete](https://github.com/ryanoasis/nerd-fonts)
 - OS: MacOS
 - Color Scheme: [Material Design](https://github.com/MartinSeeler/iterm2-material-design)
 
