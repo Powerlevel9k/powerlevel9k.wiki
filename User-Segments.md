@@ -26,7 +26,7 @@ prompt_zsh_battery_level() {
   else
     charging="true";
   fi
-  if [ $percentage -le 11 ]
+  if [ $percentage -le 20 ]
   then symbol='\uf579' ; color='%F{red}' ;
     #10%
   elif [ $percentage -gt 19 ] && [ $percentage -le 30 ]
