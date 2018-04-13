@@ -84,3 +84,4 @@
   - [Powerlevel9k Prompt Customizations](https://www.youtube.com/watch?v=0qC8C7utTJQ)
   - [ZSH 3 - Configuring Prompt](https://www.youtube.com/watch?v=QO5Fas-khew)
   - [Supercharge Your Terminal with the Zsh Shell (+Addons)](https://youtu.be/KUKAKX26anA?t=745)
+  - [PowerLevel9k -  The Most Cool Linux Shell EVER!](https://www.youtube.com/watch?v=wM1uNqj71Ko)
