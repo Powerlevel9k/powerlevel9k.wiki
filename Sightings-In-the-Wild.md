@@ -53,6 +53,7 @@
   - [Running i3 Window Manager on Bash for Windows](https://brianketelsen.com/blog/i3-windows/)
   - [Badass Terminal in WSL](http://jessicadeen.com/tech/microsoft/badass-terminal-fcu-wsl-edition-oh-my-zsh-powerlevel9k-tmux-and-more/)
   - [ZSH mit Powerlevel9k](https://www.triology.de/blog/zsh-mit-powerlevel9k)
+  - [Beautifying your terminal with Zsh, Prezto, & Powerlevel9k](https://medium.com/@oldwestaction/beautifying-your-terminal-with-zsh-prezto-powerlevel9k-9e8de2023046)
 
 #### Stack Overflow
 
