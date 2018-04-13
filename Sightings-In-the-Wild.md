@@ -56,6 +56,7 @@
   - [Beautifying your terminal with Zsh, Prezto, & Powerlevel9k](https://medium.com/@oldwestaction/beautifying-your-terminal-with-zsh-prezto-powerlevel9k-9e8de2023046)
   - [Get PowerLevel9k — The Most Cool Linux Shell EVER!](https://medium.com/@alex285/get-powerlevel9k-the-most-cool-linux-shell-ever-1c38516b0caa)
   - [Seu terminal pode ser muito, muito mais produtivo](https://medium.com/@ivanaugustobd/seu-terminal-pode-ser-muito-muito-mais-produtivo-3159c8ef77b2)
+  - [Make your terminal more colourful and productive with iTerm2 and Zsh!](https://medium.com/@RyanDavidson/make-your-terminal-more-colourful-and-productive-with-iterm2-and-zsh-11b91607b98c)
 
 #### Stack Overflow
 
