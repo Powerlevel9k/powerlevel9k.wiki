@@ -54,6 +54,7 @@
   - [Badass Terminal in WSL](http://jessicadeen.com/tech/microsoft/badass-terminal-fcu-wsl-edition-oh-my-zsh-powerlevel9k-tmux-and-more/)
   - [ZSH mit Powerlevel9k](https://www.triology.de/blog/zsh-mit-powerlevel9k)
   - [Beautifying your terminal with Zsh, Prezto, & Powerlevel9k](https://medium.com/@oldwestaction/beautifying-your-terminal-with-zsh-prezto-powerlevel9k-9e8de2023046)
+  - [Get PowerLevel9k — The Most Cool Linux Shell EVER!](https://medium.com/@alex285/get-powerlevel9k-the-most-cool-linux-shell-ever-1c38516b0caa)
 
 #### Stack Overflow
 
