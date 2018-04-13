@@ -83,3 +83,4 @@
   - [Satisfying Terminal with iTerm2 + ohmyzsh + powerlevel9k](https://www.youtube.com/watch?v=bg-jYamutkQ)
   - [Powerlevel9k Prompt Customizations](https://www.youtube.com/watch?v=0qC8C7utTJQ)
   - [ZSH 3 - Configuring Prompt](https://www.youtube.com/watch?v=QO5Fas-khew)
+  - [Supercharge Your Terminal with the Zsh Shell (+Addons)](https://youtu.be/KUKAKX26anA?t=745)
