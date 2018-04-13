@@ -57,6 +57,7 @@
   - [Get PowerLevel9k — The Most Cool Linux Shell EVER!](https://medium.com/@alex285/get-powerlevel9k-the-most-cool-linux-shell-ever-1c38516b0caa)
   - [Seu terminal pode ser muito, muito mais produtivo](https://medium.com/@ivanaugustobd/seu-terminal-pode-ser-muito-muito-mais-produtivo-3159c8ef77b2)
   - [Make your terminal more colourful and productive with iTerm2 and Zsh!](https://medium.com/@RyanDavidson/make-your-terminal-more-colourful-and-productive-with-iterm2-and-zsh-11b91607b98c)
+  - [超簡單！十分鐘打造漂亮又好用的 zsh command line 環境](https://medium.com/statementdog-engineering/prettify-your-zsh-command-line-prompt-3ca2acc967f)
 
 #### Stack Overflow
 
