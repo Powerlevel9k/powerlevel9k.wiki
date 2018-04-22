@@ -230,7 +230,7 @@ Colorscheme is Solarized Dark for gnome terminal. Font is Input Mono Regular pat
 - Font: [Meslo Dotted Zeros Nerd Font (v2) Complete](https://github.com/ryanoasis/nerd-fonts)
 - OS: MacOS
 - Color Scheme: [Material Design](https://github.com/MartinSeeler/iterm2-material-design)
-
+- Modified Version of [https://gist.github.com/athityakumar/1bd5e9e24cd2a1891565573a893993eb](https://gist.github.com/athityakumar/1bd5e9e24cd2a1891565573a893993eb)
 ```zsh
 POWERLEVEL9K_MODE='nerdfont-complete'
 
