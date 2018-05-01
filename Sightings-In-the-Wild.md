@@ -64,6 +64,7 @@
   - [Powerlevel9k --- 一个美观而又实用的 ZSH 主题](https://www.jianshu.com/p/f84cf6132d1e)
   - [Pretty Terminal](http://blog.jeffsmits.net/compsci/2016/07/23/pretty-terminal/)
   - [iTerm2 ve Oh My Zsh kurulumu (macOS)](https://burakustn.com/itermohmyzsh/)
+  - [Zsh 3 - Customizing the Prompt](https://zephyrcoding.com/zsh-tutorial/zsh-3/)
 
 #### Stack Overflow
 
