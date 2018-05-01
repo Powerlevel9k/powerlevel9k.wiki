@@ -61,6 +61,7 @@
   - [Configuration of a beautiful (efficient) terminal and prompt on OSX in 7minutes](https://medium.com/@Clovis_app/configuration-of-a-beautiful-efficient-terminal-and-prompt-on-osx-in-7-minutes-827c29391961)
   - [How to seriously upgrade your Mac terminal (and even give it a Matrix theme)](https://medium.freecodecamp.org/how-to-make-a-badass-matrix-terminal-and-maybe-learn-something-about-code-8abc81c6b7a2)
   - [iTerm2 + Oh My Zsh + Powerlevel9k + Monaco Nerd Complete Font](http://luisspuerto.net/2018/01/iterm2-oh-my-zsh-powerlevel9k-monaco-nerd-complete-font/)
+  - [Powerlevel9k --- 一个美观而又实用的 ZSH 主题](https://www.jianshu.com/p/f84cf6132d1e)
 
 #### Stack Overflow
 
