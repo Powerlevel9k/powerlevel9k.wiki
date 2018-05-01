@@ -66,6 +66,7 @@
   - [iTerm2 ve Oh My Zsh kurulumu (macOS)](https://burakustn.com/itermohmyzsh/)
   - [Zsh 3 - Customizing the Prompt](https://zephyrcoding.com/zsh-tutorial/zsh-3/)
   - [Setting up my WSL Environment - Azure CLI, Docker and .NET](http://tattoocoder.com/setting-up-my-wsl-environment-azure-cli-docker-and-net/)
+  - [Cómo tener un terminal](https://www.adictosaltrabajo.com/tutoriales/como-tener-un-terminal/)
 
 #### Stack Overflow
 
