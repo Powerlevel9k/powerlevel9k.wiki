@@ -63,6 +63,7 @@
   - [iTerm2 + Oh My Zsh + Powerlevel9k + Monaco Nerd Complete Font](http://luisspuerto.net/2018/01/iterm2-oh-my-zsh-powerlevel9k-monaco-nerd-complete-font/)
   - [Powerlevel9k --- 一个美观而又实用的 ZSH 主题](https://www.jianshu.com/p/f84cf6132d1e)
   - [Pretty Terminal](http://blog.jeffsmits.net/compsci/2016/07/23/pretty-terminal/)
+  - [iTerm2 ve Oh My Zsh kurulumu (macOS)](https://burakustn.com/itermohmyzsh/)
 
 #### Stack Overflow
 
