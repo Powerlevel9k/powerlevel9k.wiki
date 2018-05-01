@@ -71,6 +71,7 @@
   - [Ubuntu Desktop 17.10](http://blog.51cto.com/brave666/2052641)
   - [Ежедневные инструменты. Терминал](https://igoradamenko.com/blog/all/everyday-tools-terminal/)
   - [讓 Visual Studio Code Terminal 漂漂（Zsh）](https://www.jazz321254.com/visual-studio-code-zsh/)
+  - [Wifi signal strength in oh-my-zsh](http://tacticalnuclearstrike.com/2017/04/wifi-signal-in-zsh)
 
 #### Stack Overflow
 
