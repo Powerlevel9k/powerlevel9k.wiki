@@ -72,6 +72,7 @@
   - [Ежедневные инструменты. Терминал](https://igoradamenko.com/blog/all/everyday-tools-terminal/)
   - [讓 Visual Studio Code Terminal 漂漂（Zsh）](https://www.jazz321254.com/visual-studio-code-zsh/)
   - [Wifi signal strength in oh-my-zsh](http://tacticalnuclearstrike.com/2017/04/wifi-signal-in-zsh)
+  - [iTerm 美化筆記](https://bookishcow.net/iterm-customize-note/)
 
 #### Stack Overflow
 
