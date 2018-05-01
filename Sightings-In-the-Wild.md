@@ -69,6 +69,7 @@
   - [Cómo tener un terminal](https://www.adictosaltrabajo.com/tutoriales/como-tener-un-terminal/)
   - [macOS 终端个性化](https://blog.masterliu.net/macos-terminal/)
   - [Ubuntu Desktop 17.10](http://blog.51cto.com/brave666/2052641)
+  - [Ежедневные инструменты. Терминал](https://igoradamenko.com/blog/all/everyday-tools-terminal/)
 
 #### Stack Overflow
 
