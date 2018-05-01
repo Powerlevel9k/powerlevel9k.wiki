@@ -68,6 +68,7 @@
   - [Setting up my WSL Environment - Azure CLI, Docker and .NET](http://tattoocoder.com/setting-up-my-wsl-environment-azure-cli-docker-and-net/)
   - [Cómo tener un terminal](https://www.adictosaltrabajo.com/tutoriales/como-tener-un-terminal/)
   - [macOS 终端个性化](https://blog.masterliu.net/macos-terminal/)
+  - [Ubuntu Desktop 17.10](http://blog.51cto.com/brave666/2052641)
 
 #### Stack Overflow
 
