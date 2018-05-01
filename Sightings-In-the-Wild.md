@@ -70,6 +70,7 @@
   - [macOS 终端个性化](https://blog.masterliu.net/macos-terminal/)
   - [Ubuntu Desktop 17.10](http://blog.51cto.com/brave666/2052641)
   - [Ежедневные инструменты. Терминал](https://igoradamenko.com/blog/all/everyday-tools-terminal/)
+  - [讓 Visual Studio Code Terminal 漂漂（Zsh）](https://www.jazz321254.com/visual-studio-code-zsh/)
 
 #### Stack Overflow
 
