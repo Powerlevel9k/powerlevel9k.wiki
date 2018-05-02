@@ -73,6 +73,7 @@
   - [讓 Visual Studio Code Terminal 漂漂（Zsh）](https://www.jazz321254.com/visual-studio-code-zsh/)
   - [Wifi signal strength in oh-my-zsh](http://tacticalnuclearstrike.com/2017/04/wifi-signal-in-zsh)
   - [iTerm 美化筆記](https://bookishcow.net/iterm-customize-note/)
+  - [MacBook Pro Web Developer Setup — From clean slate to dev machine](https://medium.com/@tretuna/macbook-pro-web-developer-setup-from-clean-slate-to-dev-machine-1befd4121ba8)
 
 #### Stack Overflow
 
