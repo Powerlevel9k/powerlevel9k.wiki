@@ -108,3 +108,4 @@
   - [PowerLevel9k -  The Most Cool Linux Shell EVER!](https://www.youtube.com/watch?v=wM1uNqj71Ko)
   - [Heroku - [Python] Hello World](https://vimeo.com/147784643)
   - [La CLI, c'est la vie, épisode 30 : Powerlevel9k, le oh-my-zsh allégé](https://www.youtube.com/watch?v=-ujUE4qnFM0)
+  - [Debian Package of the Day S01E11 - #11: zsh-theme-powerlevel9k](https://www.youtube.com/watch?v=eeRCVPzzbHo)
