@@ -138,7 +138,7 @@ Segments with state are:
 | dir            | `HOME`, `HOME_SUBFOLDER`, `DEFAULT`                 |
 | dir_writable   | `FORBIDDEN`                                         |
 | host           | `LOCAL`, `REMOTE`                                   |
-| load           | `CRITICAL`, `WARNING`, `DEFAULT`                    |
+| load           | `CRITICAL`, `WARNING`, `NORMAL`                     |
 | rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
 | status         | `ERROR`, `OK` (note: only, if verbose is not false) |
 | symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
