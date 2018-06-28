@@ -62,7 +62,4 @@ At this point we can overwrite our blue-on-red segment by putting
 
 in our `~/.zshrc`. We now have a pink-on-green segment. Yay!
 
-##### Throughput
-
-[![Throughput Graph](https://graphs.waffle.io/bhilburn/powerlevel9k/throughput.svg)](https://waffle.io/bhilburn/powerlevel9k/metrics)
 
