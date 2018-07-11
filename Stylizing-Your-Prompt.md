@@ -142,7 +142,7 @@ Segments with state are:
 | rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
 | status         | `ERROR`, `OK` (note: only, if verbose is not false) |
 | symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
-| user           | `DEFAULT`, `ROOT`                                   |
+| user           | `DEFAULT`, `SUDO`, `ROOT`                           |
 | vcs            | `CLEAN`, `UNTRACKED`, `MODIFIED`                    |
 | vi_mode        | `NORMAL`, `INSERT`                                  |
 
