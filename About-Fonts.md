@@ -21,11 +21,18 @@ But there are fonts out there that contain a *lot* of icons, like [Nerd-Fonts](h
 
 The different `POWERLEVEL9K_MODE`s are for:
 
-default | `awesome-fontconfig` | `awesome-patched` | `nerdfont-complete`
-------- | ---------------------- | ----------------- | ----------------------
-regular powerline | Awesome Terminal Fonts (`fontconfig`) | Awesome Terminal Fonts (pre-patched) | Nerd-Font (pre-patched)
+ Configuration value         | description
+-----------------------------|--------------
+ default                     | For regular powerline fonts, or if you want a (mostly) icon less terminal.
+ `awesome-fontconfig`        | If you use [Awesome Terminal Fonts](https://github.com/gabrielelana/awesome-terminal-fonts) with `fontconfig`, _without_ the named icons.
+ `awesome-mapped-fontconfig` | If you use [Awesome Terminal Fonts](https://github.com/gabrielelana/awesome-terminal-fonts) with `fontconfig`, including named icons (e.g. `$CODEPOINT_OF_AWESOME_CHECK`).
+ `awesome-patched`           | If you use [Awesome Terminal Fonts](https://github.com/gabrielelana/awesome-terminal-fonts) with a [pre-patched font](https://github.com/gabrielelana/awesome-terminal-fonts/tree/patching-strategy/patched).
+ `nerdfont-complete`         | If you use [Nerdfonts](https://github.com/ryanoasis/nerd-fonts) in `complete` variant.
+ `nerdfont-fontconfig`       | If you use [Nerdfonts](https://github.com/ryanoasis/nerd-fonts) in a `fontconfig` setup.
 
 To configure your system, you need to install the font or font-package of your choosing, tell your terminal to use that font, and set your `POWERLEVEL9K_MODE` appropriately. Remember to set the `POWERLEVEL9K_MODE` before you apply/specify the theme in your `~/.zshrc`.
+
+If in doubt, take a already patched font (`awesome-patched` or `nerdfont-complete`). These are far easier to setup, than a full fontconfig setup.
 
 ## Installing Fonts
 
