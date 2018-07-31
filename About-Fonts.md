@@ -19,11 +19,11 @@ But there are fonts out there that contain a *lot* of icons, like [Nerd-Fonts](h
 
 ![](https://cloud.githubusercontent.com/assets/1544760/24270034/d8c166a2-1013-11e7-9a15-6aa1a78e8e79.png)
 
-The different `POWERLEVEL9K_MODE`s are for:
+The different `POWERLEVEL9K_MODE`s are:
 
- Configuration value         | description
+ Configuration value         | Description
 -----------------------------|--------------
- default                     | For regular powerline fonts, or if you want a (mostly) icon less terminal.
+ *default*                   | For regular powerline fonts, or if you want a (mostly) icon less terminal.
  `awesome-fontconfig`        | If you use [Awesome Terminal Fonts](https://github.com/gabrielelana/awesome-terminal-fonts) with `fontconfig`, _without_ the named icons.
  `awesome-mapped-fontconfig` | If you use [Awesome Terminal Fonts](https://github.com/gabrielelana/awesome-terminal-fonts) with `fontconfig`, including named icons (e.g. `$CODEPOINT_OF_AWESOME_CHECK`).
  `awesome-patched`           | If you use [Awesome Terminal Fonts](https://github.com/gabrielelana/awesome-terminal-fonts) with a [pre-patched font](https://github.com/gabrielelana/awesome-terminal-fonts/tree/patching-strategy/patched).
