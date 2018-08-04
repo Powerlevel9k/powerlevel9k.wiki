@@ -59,7 +59,7 @@ To install this theme for use in
 [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh), clone this repository
 into your OMZ `custom/themes` directory.
 
-    $ git clone https://github.com/bhilburn/powerlevel9k.git ~/.oh-my-zsh/themes/powerlevel9k
+    $ git clone https://github.com/bhilburn/powerlevel9k.git ~/.oh-my-zsh/custom/themes/powerlevel9k
 
 You then need to select this theme in your `~/.zshrc`:
 
