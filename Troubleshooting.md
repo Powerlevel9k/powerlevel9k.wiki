@@ -156,7 +156,7 @@ Also, if it is set properly, but the error still appears (happens on Debian), th
 Some segments (e.g. [dir](https://github.com/bhilburn/powerlevel9k#dir)) advise to use the `print_icon` function, to change a default icon. Use this can lead to the error message `command not found: print_icon`, depending on your runtime configuration. This is caused by the fact that you have used the function within your configurations before P9K get sourced and the function definition can be found.<br>
 To handle this issue you should source the P9K main file on your own and define the configurations for it afterwards. This is possible, cause P9K will load the segment configuration just at runtime when a new prompt is opened. This is not the fact for the `POWERLEVEL9K_MODE` definition. This have to be placed before P9K get sourced.<br>
 
-**To bringt it down:**
+**To bring it down:**
  * Source P9K on your own to have control where it will be loaded.
  * Define the mode variable before source P9K.
  * Configurations that use functions from P9K itself have to be defined after sourcing it.
