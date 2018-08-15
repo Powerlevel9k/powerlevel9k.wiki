@@ -3,6 +3,7 @@
 
 #### Blog Posts
 
+  - [How you can style your terminal like Medium, freeCodeCamp, or any way you want](https://medium.freecodecamp.org/how-you-can-style-your-terminal-like-medium-freecodecamp-or-any-way-you-want-f499234d48bc)
   - [ZSH: A shell on steroids](https://blog.confirm.ch/zsh-a-shell-on-steroids/)
   - [Antigen + Powerlevel9k](https://plus.google.com/+WorldofGnomeOrg/posts/MRMAichX8EF)
   - [Zsh, TMux, Oh-My-Zsh, Powerline, Powerlevel9k](https://plus.google.com/+WorldofGnomeOrg/posts/9YmaV3Nvtdj)
