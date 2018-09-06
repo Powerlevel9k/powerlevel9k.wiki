@@ -148,8 +148,6 @@ Also, if it is set properly, but the error still appears (happens on Debian), th
 
 [char-not-in-range-link]: https://github.com/bhilburn/powerlevel9k/issues/750#issuecomment-366787223
 
----
-
 
 #### Print Icon Function Not Working
 
@@ -170,3 +168,17 @@ POWERLEVEL9K_DIR_PATH_SEPARATOR=" $(print_icon 'LEFT_SUBSEGMENT_SEPARATOR') "
 ```
 
 Furthermore it has to be mentioned, that using `print_icon` require the name of the [icon](https://github.com/bhilburn/powerlevel9k/blob/master/functions/icons.zsh) variable name. By this it does **not** have a leading `POWERLEVEL9K_` in front of the variable name. This could be perplexing, but `print_icon` will extend the given variable name automatically. So using the prefix would lead to `POWERLEVEL9K_POWERLEVEL9K_...` what does simply not exist.
+
+#### P9k in the VSCode Terminal
+To use P9k in VSCode, install a powerline font and then configure VSCode to use it, [as explained in this comment](https://github.com/bhilburn/powerlevel9k/issues/672#issuecomment-343748848). You can use a configuration like this in your `settings.json` for VSCode:
+
+```
+{
+  "terminal.external.osxExec": "iTerm.app",
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.enableBold": true,
+  "terminal.integrated.fontFamily": "MesloLGL Nerd Font",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.rightClickCopyPaste": true,
+}
+```
