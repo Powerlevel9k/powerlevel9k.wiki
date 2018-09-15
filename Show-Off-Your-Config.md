@@ -1645,7 +1645,6 @@ export ZSH="$HOME/.oh-my-zsh"
 
 ZSH_THEME="powerlevel9k/powerlevel9k"
 POWERLEVEL9K_MODE="nerdfont-complete"
-##POWERLEVEL9K_DISABLE_RPROMPT=true
 POWERLEVEL9K_PROMPT_ON_NEWLINE=true
 POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(os_icon user dir_writable dir vcs)
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status command_execution_time root_indicator background_jobs time disk_usage ram)
@@ -1685,6 +1684,8 @@ if [ -f ~/.bash_profile ]; then
     . ~/.bash_profile;
 fi
 ```
-<sub> Inspired by [v1rguls](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#v1rguls-configuration).</sub>
+<sub> Inspired by [v1rgul's configuration](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#v1rguls-configuration).</sub>
+
+[Step by step tutorial](https://github.com/haccks/zsh-config) for zsh and oh my zsh installation and configuration for beginners.
 
 
