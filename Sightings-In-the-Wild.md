@@ -94,7 +94,7 @@
   - [Hexbin Stickers](http://hexb.in/)
 
 #### Videos
-
+  - [Customize your terminal like a PRO!!! Powerlevel9k theme and ZSH plugins](https://www.youtube.com/watch?v=iwH1XqVjZOE)
   - [Zsh, TMux, Oh-My-Zsh, Powerline, Powerlevel9k ..Linux!](https://www.youtube.com/watch?v=_GozEp88OA0)
   - [A visualization of the git activity](https://www.youtube.com/watch?v=WlT8f4TNpac)
   - [Linux Weekly Daily Newsletter - Final Flashdown](https://youtu.be/NSYxQLbsm7Y?t=1077)
