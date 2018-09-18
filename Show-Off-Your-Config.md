@@ -1632,7 +1632,7 @@ Enjoy!
 
 ## haccks's Config
 
-![Terminal](https://github.com/haccks/zsh-config/blob/master/images/terminal.gif?raw=true)  
+![Terminal](https://github.com/haccks/zsh-config/blob/master/media/terminal.gif?raw=true)  
 
 + OS : macOS High Sierra
 + Terminal : iTerm2 (Build 3.2.1beta4)
