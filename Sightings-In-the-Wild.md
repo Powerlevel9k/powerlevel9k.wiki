@@ -77,6 +77,7 @@
   - [MacBook Pro Web Developer Setup — From clean slate to dev machine](https://medium.com/@tretuna/macbook-pro-web-developer-setup-from-clean-slate-to-dev-machine-1befd4121ba8)
   - [Hey dude, pimp my cygwin](https://medium.com/@kazakov.a.s.90/hey-dude-pimp-my-cygwin-35a3ef4cb748)
   - [Linux Power Terminal with Oh My Zsh and Powerlevel9k](https://medium.com/@diego_pacheco/linux-power-terminal-with-oh-my-zsh-and-powerlevel9k-31dc195aa06b)
+  - [5 tips to improve productivity with zsh](https://opensource.com/article/18/9/tips-productivity-zsh)
 
 #### Stack Overflow
 
