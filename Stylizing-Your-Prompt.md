@@ -136,6 +136,7 @@ Segments with state are:
 | battery        | `LOW`, `CHARGING`, `CHARGED`, `DISCONNECTED`        |
 | context        | `DEFAULT`, `ROOT`, `SUDO`, `REMOTE`, `REMOTE_SUDO`  |
 | dir            | `HOME`, `HOME_SUBFOLDER`, `DEFAULT`, `ETC`          |
+| dir_usage      | `NORMAL`, `WARNING`, `CRITICAL`                     |
 | dir_writable   | `FORBIDDEN`                                         |
 | host           | `LOCAL`, `REMOTE`                                   |
 | load           | `CRITICAL`, `WARNING`, `NORMAL`                     |
