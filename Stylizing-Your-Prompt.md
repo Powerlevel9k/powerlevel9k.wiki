@@ -36,9 +36,9 @@ POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX="↱"
 POWERLEVEL9K_MULTILINE_LAST_PROMPT_PREFIX="↳ "
 ```
 
-#### Adding Newline After Prompt
+#### Adding Newline Before Each Prompt
 
-If you would like to add a newline after each prompt / print loop, like what's shown in the picture below:
+If you would like to add a newline before each prompt / print loop, like what's shown in the picture below:
 
 ![](https://cloud.githubusercontent.com/assets/13166286/23095963/5b3d05da-f64e-11e6-8334-58e9cb1da3ab.png)
 
