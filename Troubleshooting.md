@@ -43,6 +43,18 @@ a.k.a. "Mediumgate". If you use `POWERLEVEL9K_MODE="awesome-fontconfig"` and som
 
 ![](https://cloud.githubusercontent.com/assets/1544760/24082770/2bd1a600-0ccb-11e7-82bc-9f7fa0989376.png)
 
+#### Strange Characters in a Segment Icon / Multiline Prompt Prefix
+
+If you are seeing strings like this `\uXXXX` (where the XXXX are digits and letters), you need to change the way you declared your icon / prefix. In order to show a Unicode character and not the string, you have to use `$'\uXXX'`, e.g.
+```zsh
+P9K_MULTILINE_FIRST_PROMPT_PREFIX_ICON=$'\uF054 '
+```
+instead of
+```zsh
+P9K_MULTILINE_FIRST_PROMPT_PREFIX_ICON='\uF054 '   # this line won't work correctly
+P9K_MULTILINE_FIRST_PROMPT_PREFIX_ICON="\uF054 "   # neither will this line
+```
+
 #### Strange Character / Segment Spacing
 
 If your prompt looks like this:
