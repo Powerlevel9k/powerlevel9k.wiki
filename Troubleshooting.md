@@ -25,8 +25,11 @@ If the segment separators in your prompt are a different shade than the segments
 
 ![](https://raw.githubusercontent.com/wiki/bhilburn/powerlevel9k/images/terminal.png)
 
-
 then the issue is your terminal emulator. This issue is most common in OSX's default `Terminal` application. If you are on OSX, you will need to use an alternative emulator, like [iTerm2](https://www.iterm2.com/) to see the proper colors.
+
+This may also happen, if use `iTerm` and did not set your minimum contrast settings to zero:
+
+![](https://user-images.githubusercontent.com/1544760/47321916-8adbeb00-d656-11e8-8583-e7045cc3ed00.png)
 
 #### Strange Characters in Prompt
 
