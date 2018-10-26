@@ -1688,4 +1688,60 @@ fi
 
 [Step by step tutorial](https://github.com/haccks/zsh-config) for zsh and oh my zsh installation and configuration for beginners.
 
+## ndc07's configuration:
 
+![image](https://user-images.githubusercontent.com/34389409/47568716-0a6e0080-d95c-11e8-91eb-d7e3e0de1265.png)
+
+* OS: Elementary OS ( `Juno 5.0` )
+* Terminal: Pantheon Terminal
+* Font: [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)
+* Color scheme: *Custom* - Palette:
+``` 
+#4d4d4d:#ff5555:#50fa7b:#f1fa8c:#bd93f9:#ff79c6:#8be9fd:#bbbbbb:#555555:#ff5555:#50fa7b:#f1fa8c:#bd93f9:#ff79c6:#8be9fd:#ffffff
+```
+
+### Config `.zshrc`:
+
+```
+ZSH_THEME="powerlevel9k/powerlevel9k"
+
+POWERLEVEL9K_MODE="nerdfont-complete"
+
+POWERLEVEL9K_DISABLE_RPROMPT=false
+POWERLEVEL9K_PROMPT_ON_NEWLINE=true
+POWERLEVEL9K_MULTILINE_LAST_PROMPT_PREFIX="↳ "
+POWERLEVEL9K_MULTILINE_FIRST_PROMPT_PREFIX=""
+
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(custom_elementary_icon dir vcs)
+POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status node_version command_execution_time)
+
+POWERLEVEL9K_NODE_VERSION_BACKGROUND='seagreen1'
+POWERLEVEL9K_NODE_VERSION_FOREGROUND='grey30'
+
+POWERLEVEL9K_COMMAND_EXECUTION_TIME_BACKGROUND='pink1'
+POWERLEVEL9K_COMMAND_EXECUTION_TIME_FOREGROUND='grey30'
+
+POWERLEVEL9K_CUSTOM_ELEMENTARY_ICON="echo   `whoami` "
+POWERLEVEL9K_CUSTOM_ELEMENTARY_ICON_BACKGROUND='lightcoral'
+POWERLEVEL9K_CUSTOM_ELEMENTARY_ICON_FOREGROUND='grey30'
+
+POWERLEVEL9K_VCS_GIT_GITHUB_ICON=$'\uF408 '
+
+ZSH_DISABLE_COMPFIX=true
+```
+
+### Config `Color Scheme` for `Pantheon Terminal`:
+
+```
+echo 'Theme : Dracula'
+
+gsettings set org.pantheon.terminal.settings palette "#4d4d4d:#ff5555:#50fa7b:#f1fa8c:#bd93f9:#ff79c6:#8be9fd:#bbbbbb:#555555:#ff5555:#50fa7b:#f1fa8c:#bd93f9:#ff79c6:#8be9fd:#ffffff"
+
+gsettings set org.pantheon.terminal.settings background "#282a36"
+
+gsettings set org.pantheon.terminal.settings cursor_color "#f6f7ec"
+
+gsettings set org.pantheon.terminal.settings foreground "#f8f8f2";;
+```
+
+You can find this configuration on my [Repository](https://github.com/ndc07/zsh-config). Thank you so much!
