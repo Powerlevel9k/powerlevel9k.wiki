@@ -1733,15 +1733,13 @@ ZSH_DISABLE_COMPFIX=true
 ### Config `Color Scheme` for `Pantheon Terminal`:
 
 ```
-echo 'Theme : Dracula'
-
 gsettings set org.pantheon.terminal.settings palette "#4d4d4d:#ff5555:#50fa7b:#f1fa8c:#bd93f9:#ff79c6:#8be9fd:#bbbbbb:#555555:#ff5555:#50fa7b:#f1fa8c:#bd93f9:#ff79c6:#8be9fd:#ffffff"
 
 gsettings set org.pantheon.terminal.settings background "#282a36"
 
 gsettings set org.pantheon.terminal.settings cursor_color "#f6f7ec"
 
-gsettings set org.pantheon.terminal.settings foreground "#f8f8f2";;
+gsettings set org.pantheon.terminal.settings foreground "#f8f8f2"
 ```
 
 You can find this configuration on my [Repository](https://github.com/ndc07/zsh-config). Thank you so much!
