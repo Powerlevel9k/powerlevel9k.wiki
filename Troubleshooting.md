@@ -184,6 +184,7 @@ POWERLEVEL9K_DIR_PATH_SEPARATOR=" $(print_icon 'LEFT_SUBSEGMENT_SEPARATOR') "
 
 Furthermore it has to be mentioned, that using `print_icon` require the name of the [icon](https://github.com/bhilburn/powerlevel9k/blob/master/functions/icons.zsh) variable name. By this it does **not** have a leading `POWERLEVEL9K_` in front of the variable name. This could be perplexing, but `print_icon` will extend the given variable name automatically. So using the prefix would lead to `POWERLEVEL9K_POWERLEVEL9K_...` what does simply not exist.
 
+#### Print_icon not found in Arch Linux
 This issue has also been found in Arch Linux. Be sure to verify that your locale is set correctly. In LXC for example this is not done by default. Uncomment your locale in `/etc/locale.gen`, then run `locale-gen` and add your locale to `/etc/locale.conf`, as shown in the [Arch Wiki](https://wiki.archlinux.org/index.php/Installation_guide#Localization). The comments in [issue 639][print-icon-not-found-link] may be of interest as well.
 
 [print-icon-not-found-link]: https://github.com/bhilburn/powerlevel9k/issues/639#issuecomment-337495818
