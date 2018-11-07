@@ -20,7 +20,7 @@ Enjoy :)
 
 ![Zsh config](https://gitlab.com/onizukka/dotfiles/raw/master/.oh-my-zsh/custom/powerline9k.png)
 
-### `.zshrc`:
+### `.zshrc` (may be updated, check my gitlab repo):
 
 ```
 POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
