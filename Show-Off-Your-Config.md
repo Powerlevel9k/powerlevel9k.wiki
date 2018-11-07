@@ -18,6 +18,7 @@ Enjoy :)
 * Color scheme: base16-onedark
 * .zshrc: (https://gitlab.com/onizukka/dotfiles/blob/master/.oh-my-zsh/custom/powerline.zsh)
 
+![Zsh config zoom](https://gitlab.com/onizukka/dotfiles/raw/master/.oh-my-zsh/custom/powerline9k-zoom.png)
 ![Zsh config](https://gitlab.com/onizukka/dotfiles/raw/master/.oh-my-zsh/custom/powerline9k.png)
 
 ### `.zshrc` (may be updated, check my gitlab repo):
