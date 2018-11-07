@@ -13,7 +13,7 @@ Simplicity and :heart:
 Enjoy :)
 
 * OS: Debian 4.9.110
-* Terminal: neovim
+* Terminal: neovim (xfce4-terminal)
 * Font: SauceCodePro Nerd Font Mono Regular (https://github.com/ryanoasis/nerd-fonts/releases/download/v2.0.0/SourceCodePro.zip)
 * Color scheme: base16-onedark
 * .zshrc: (https://gitlab.com/onizukka/dotfiles/blob/master/.oh-my-zsh/custom/powerline.zsh)
