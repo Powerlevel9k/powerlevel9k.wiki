@@ -3,15 +3,16 @@ There are two steps to start using this theme:
 1. [Install the Powerlevel9k Theme](#step-1-install-powerlevel9k)
     1. [Arch Linux](#arch-linux)
     2. [NixOS](#nixos)
-    3. [Vanilla ZSH Install](#option-1-install-for-vanilla-zsh)
-    4. [Oh-My-ZSH Install](#option-2-install-for-oh-my-zsh)
-    5. [Prezto Install](#option-3-install-for-prezto)
-    6. [Antigen Install](#option-4-install-for-antigen)
-    7. [Zplug Install](#option-5-install-for-zplug)
-    8. [Zgen Install](#option-6-install-for-zgen)
-    9. [Antibody Install](#option-7-install-for-antibody)
-    10. [ZPM Install](#option-8-install-for-zpm)
-    11. [ZIM Install](#option-9-install-for-zim)
+    3. [macOS with homebrew](#macos-with-homebrew)
+    4. [Vanilla ZSH Install](#option-1-install-for-vanilla-zsh)
+    5. [Oh-My-ZSH Install](#option-2-install-for-oh-my-zsh)
+    6. [Prezto Install](#option-3-install-for-prezto)
+    7. [Antigen Install](#option-4-install-for-antigen)
+    8. [Zplug Install](#option-5-install-for-zplug)
+    9. [Zgen Install](#option-6-install-for-zgen)
+    10. [Antibody Install](#option-7-install-for-antibody)
+    11. [ZPM Install](#option-8-install-for-zpm)
+    12. [ZIM Install](#option-9-install-for-zim)
 2. [Install a Powerline Font](#step-2-install-a-powerline-font)
     1. [Option 1: Install Powerline Fonts](#option-1-install-powerline-fonts)
     2. [Option 2: Use a Programmer Font](#option-2-use-a-programmer-font)
@@ -44,6 +45,33 @@ To enable Powerlevel9k theme for your user type:
 Add this line to your `configuration.nix`
 
 `programs.zsh.promptInit = "source ${pkgs.zsh-powerlevel9k}/share/zsh-powerlevel9k/powerlevel9k.zsh-theme";`
+
+### macOS with homebrew
+
+First get the homebrew tap 
+
+`brew tap sambadevi/powerlevel9k`
+
+Then install `powerlevel9k` via brew
+
+`brew install powerlevel9k`
+
+As an alternative you can also install a specific version (0.6.3 as an example)
+
+`brew install powerlevel9k@0.6.3`
+
+Further steps, how to integrate p9k into your `.zshrc`, will be shown after installation:
+```
+$ brew install powerlevel9k@0.6.3
+...
+If you want to load powerlevel9k in your zsh simply add the following line to your .zshrc:
+
+  source /usr/local/opt/powerlevel9k@0.6.3/powerlevel9k.zsh-theme
+
+Alternatively you can run this command to append the line to your .zshrc
+
+  echo "source /usr/local/opt/powerlevel9k@0.6.3/powerlevel9k.zsh-theme" >> ~/.zshrc
+```
 
 ### Option 1: Install for Vanilla ZSH
 
