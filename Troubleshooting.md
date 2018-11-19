@@ -40,6 +40,11 @@ If your prompt shows strange character like this:
 it is most likely that you set `POWERLEVEL9K_MODE="awesome-patched"`, but
 did not install an [awesome-terminal-font](https://github.com/gabrielelana/awesome-terminal-fonts). For most other modes, you need a [powerline-patched](https://github.com/powerline/fonts) font.
 
+#### Character duplication on completion
+
+This happens if your terminal does not use a correct encoding. To fix this in iTerm, got to `iTerm Preferences > Profiles > Text` and tick `Use Unicode Version 9 Width`.
+![](https://user-images.githubusercontent.com/2707291/32367050-c47508be-c091-11e7-892d-efbfde8a7e24.png)
+
 #### Wrong Icons in prompt
 
 a.k.a. "Mediumgate". If you use `POWERLEVEL9K_MODE="awesome-fontconfig"` and some icons are wrong (like status showing the green Medium.com-"M" instead of a checkmark, this is most likely because the codepoints of your font changed. We try to fix these as soon as we discover that fonts have changed codepoints, and updating your Powerlevel9k code should solve the problem (see [#382](https://github.com/bhilburn/powerlevel9k/issues/382) for an example).
