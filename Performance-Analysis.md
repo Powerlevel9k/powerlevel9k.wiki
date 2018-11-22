@@ -39,6 +39,7 @@ The rankings and delta timings are summarized below for each isolated segment:
 | Bash Baseline (ms) |                    | 9.62065066666662 |
 | Baseline (ms)  |                        | 69.622016        |
 | Increase (ms)  |                        | 253.187585230234 |
+| Actual Increase (ms) |                  | 300.6417408      |
 | Percent Error  |                        | 15.78%           |
 
-A 15.78% percent error was calculated from combining all segments together in one prompt (rather than individually).
+A 15.78% percent error was calculated from combining all segments together in one prompt (rather than individually) during the full experimental test.
