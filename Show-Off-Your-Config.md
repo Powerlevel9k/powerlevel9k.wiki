@@ -7,6 +7,17 @@ If you have a special configuration show it here!
 3. Share your color scheme & font.
 
 # Configurations
+
+## Black7375's configuration:
+
+![BVZSH](https://i.imgur.com/043POEf.png)
+
+* OS: Kubuntu 18.10
+* Terminal: Konsole
+* Font: Hack
+* Color Scheme: Breeze
+* .zshrc: [BlaCk-Void-Zsh](https://github.com/black7375/BlaCk-Void-Zsh)
+
 ## Onizukka's configuration:
 
 Simplicity and :heart:  
