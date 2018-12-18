@@ -112,3 +112,4 @@
   - [La CLI, c'est la vie, épisode 30 : Powerlevel9k, le oh-my-zsh allégé](https://www.youtube.com/watch?v=-ujUE4qnFM0)
   - [Debian Package of the Day S01E11 - #11: zsh-theme-powerlevel9k](https://www.youtube.com/watch?v=eeRCVPzzbHo)
   - [Linux Mind #39 - A ZSH Telepítése](https://www.youtube.com/watch?v=gkZaukcebG0)
+  - [iTerm2 + Oh My Zsh + Powerlevel9k + Nerd Fonts + Dimmed Monokai](https://www.youtube.com/watch?v=sn1lkcQl7UU)
