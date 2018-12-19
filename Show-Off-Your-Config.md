@@ -124,7 +124,7 @@ ZSH_THEME='powerlevel9k/powerlevel9k'
 
 ## Andrea's config: 
 
-![Zsh config](https://raw.githubusercontent.com/da-edra/dotfiles/master/.zsh-features.png)
+![Zsh config](https://github.com/da-edra/dotfiles/blob/efcc03852074f1c84d14ef4c2978cfdc0f7d3f17/.screenshots/zsh-features.png)
 
 Font is `Source Code Pro Nerd Fonts patched (pt. 11)`.
 
