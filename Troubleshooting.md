@@ -207,3 +207,7 @@ To use P9k in VSCode, install a powerline font and then configure VSCode to use 
   "terminal.integrated.rightClickCopyPaste": true,
 }
 ```
+
+### Issues with Awesome-Terminal-Fonts having ? in the prompts.
+
+One note on Awesome-Terminal-Fonts: they do not come with the powerline icons (the segment-separator triangles) included. If you do not use a base font that has them already included, you have to include them yourself. One option for doing this is to copy the original powerline font into ~/.fonts (and to configure it in your fontconfig-configuration, of course).  You will need to configure them as a fallback font as you did for the rest of the fonts in these detailed [instructions](https://github.com/gabrielelana/awesome-terminal-fonts/wiki/OS-X).
