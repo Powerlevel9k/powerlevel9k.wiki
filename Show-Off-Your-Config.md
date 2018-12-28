@@ -27,10 +27,10 @@ Enjoy :)
 * Terminal: neovim (xfce4-terminal)
 * Font: SauceCodePro Nerd Font Mono Regular (https://github.com/ryanoasis/nerd-fonts/releases/download/v2.0.0/SourceCodePro.zip)
 * Color scheme: base16-onedark
-* .zshrc: (https://gitlab.com/onizukka/dotfiles/blob/master/.oh-my-zsh/custom/powerline.zsh)
+* .zshrc: (https://gitlab.com/onizukka/dotfiles/raw/631d1b0b76d0a49fd74195160c603196fbda972e/powerlevel9k/.oh-my-zsh/custom/powerlevel9k.zsh)
 
-![Zsh config zoom](https://gitlab.com/onizukka/dotfiles/raw/master/powerlevel9k/.oh-my-zsh/custom/powerlevel9k-zoom.png)
-![Zsh config](https://gitlab.com/onizukka/dotfiles/raw/master/powerlevel9k/.oh-my-zsh/custom/powerlevel9k.png)
+![Zsh config zoom](https://gitlab.com/onizukka/dotfiles/raw/631d1b0b76d0a49fd74195160c603196fbda972e/powerlevel9k/.oh-my-zsh/custom/powerlevel9k-zoom.png)
+![Zsh config](https://gitlab.com/onizukka/dotfiles/raw/631d1b0b76d0a49fd74195160c603196fbda972e/powerlevel9k/.oh-my-zsh/custom/powerlevel9k.png)
 
 ### `.zshrc` (may be updated, check my gitlab repo):
 
@@ -136,7 +136,7 @@ Enjoy! ;)
 
 ## Enrique Betancourt's Configuration: 
 
-![screenshot1](https://github.com/EnriqueBet/zsh_config/blob/master/Screenshot%20from%202017-12-29%2023-41-49.png)
+![screenshot1](https://github.com/EnriqueBet/zsh_config/blob/1eb307766c943db2e3545abbc80f0872b1b893fb/Screenshot%20from%202017-12-29%2023-41-49.png)
 
 Font is `Droid Sans Mono For PowerLine Nerd Font Book (pt. 12)`.
 
@@ -468,9 +468,9 @@ POWERLEVEL9K_CHANGESET_HASH_LENGTH=6
 ```
 Used font is 13pt `SourceCodePro+Powerline+Awesome+Regular`.
 
-Used color scheme is: [Solarized Darcula](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Darcula.itermcolors)
+Used color scheme is: [Solarized Darcula](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/63415cad8f11ee54052146bc44a476dbf40f6759/schemes/Solarized%20Darcula.itermcolors)
 
-##### Kayant's configuration:
+## Kayant's configuration:
 
 ![Anthony's configuration screenshot](https://cloud.githubusercontent.com/assets/569571/12373633/b73e0de8-bc34-11e5-80af-38d512280601.png)
 
@@ -497,7 +497,7 @@ POWERLEVEL9K_TIME_FORMAT="%D{%H:%M:%S %d/%m/%Y}"
 POWERLEVEL9K_NODE_VERSION_BACKGROUND='022'
 ```
 
-The font is 16pt `Inconsolata for Powerline`, with the [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Dark.itermcolors) color scheme.
+The font is 16pt `Inconsolata for Powerline`, with the [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/63415cad8f11ee54052146bc44a476dbf40f6759/schemes/Solarized%20Dark.itermcolors) color scheme.
 
 ## natemccurdy's configuration:
 
@@ -511,13 +511,13 @@ POWERLEVEL9K_SHORTEN_STRATEGY="truncate_middle"
 POWERLEVEL9K_SHORTEN_DIR_LENGTH=3
 ```
 
-Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Dark.itermcolors) iterm2 colors.
+Font is 14pt `Iconsolata for Powerline` with [Solarized Dark](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/63415cad8f11ee54052146bc44a476dbf40f6759/schemes/Solarized%20Dark.itermcolors) iterm2 colors.
 
 ## rjorgenson's configuration:
 
 ![rjorgenson powerlevel9k](https://camo.githubusercontent.com/271270ea1d1d922b273047e87dda206b95e80e5b/687474703a2f2f692e696d6775722e636f6d2f4c634c31566e502e706e67)
 
-Font is [SourceCodePro+Powerline+Awesome Regular at 10pt](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) with [Solarized Dark High Contrast](https://gist.github.com/heisters/1015503) color scheme for [iTerm2](https://www.iterm2.com/).
+Font is [SourceCodePro+Powerline+Awesome Regular at 10pt](https://github.com/gabrielelana/awesome-terminal-fonts/blob/c24e7e1e8c2106ef8a136b0861c11ce95b555443/patched/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) with [Solarized Dark High Contrast](https://gist.github.com/heisters/1015503) color scheme for [iTerm2](https://www.iterm2.com/).
 
 ```zsh
 POWERLEVEL9K_MODE='awesome-patched'
@@ -603,7 +603,7 @@ POWERLEVEL9K_NVM_FOREGROUND='15'
 POWERLEVEL9K_TIME_FORMAT="%D{%H:%M \uE868  %d.%m}"
 ```
 Used font is 13pt `SourceCodePro+Powerline+Awesome+Regular`.
-Used color scheme is: [Neutron](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Neutron.itermcolors)
+Used color scheme is: [Neutron](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/63415cad8f11ee54052146bc44a476dbf40f6759/schemes/Neutron.itermcolors)
 
 To get the Currently playing Spotify track to work:
 OSX
@@ -629,11 +629,11 @@ prompt_zsh_showStatus () {
 
 
 ## Falkor's configuration:
-![Falkor powerlevel9k](https://github.com/Falkor/dotfiles/blob/master/screenshots/screenshot_falkor_iterm.png)
+![Falkor powerlevel9k](https://github.com/Falkor/dotfiles/blob/ac6cf07bc17aa13ced2580d2b886e83294f6f1fa/screenshots/screenshot_falkor_iterm.png)
 
 ~~~zsh
 # See also https://github.com/Falkor/dotfiles/blob/master/oh-my-zsh/
-# Font taken from https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf
+# Font taken from https://github.com/gabrielelana/awesome-terminal-fonts/blob/c24e7e1e8c2106ef8a136b0861c11ce95b555443/patched/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf
 #
 POWERLEVEL9K_MODE='awesome-patched'
 
@@ -667,14 +667,14 @@ POWERLEVEL9K_STATUS_VERBOSE=false
 export DEFAULT_USER="$USER"
 ~~~
 
-* Font is [Source Code Pro + Powerline Awesome Regular](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) at 14pt (for bot Regular and Non-ASCII font)
-* Color scheme is [Darkside](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Darkside.itermcolors)
+* Font is [Source Code Pro + Powerline Awesome Regular](https://github.com/gabrielelana/awesome-terminal-fonts/blob/c24e7e1e8c2106ef8a136b0861c11ce95b555443/patched/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) at 14pt (for bot Regular and Non-ASCII font)
+* Color scheme is [Darkside](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/63415cad8f11ee54052146bc44a476dbf40f6759/schemes/Darkside.itermcolors)
 
 
 ## letientai299's configuration
 Two lines prompt with time segment on the second line left promt.
 
-![letientai299 terminal theme](https://raw.githubusercontent.com/letientai299/dotfiles/master/images/terminal.png)
+![letientai299 terminal theme](https://github.com/letientai299/dotfiles/blob/0bf644c46496b31714765e703503750b1e4b1129/images/terminal.png)
 
 ```bash
 POWERLEVEL9K_SHORTEN_DIR_LENGTH=2
@@ -699,8 +699,8 @@ POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context dir vcs)
 POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status nvm rvm background_jobs ram battery)
 ```
 
-* Font is [Source Code Pro + Powerline Awesome Regular](https://github.com/stefano-meschiari/dotemacs/blob/master/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) at 14pt (for bot Regular and Non-ASCII font). Copied from Falkor's config.
-* The color scheme is [aci](https://github.com/Mayccoll/Gogh/blob/master/content/themes.md#aci) from [Mayccoll/Gogh](https://github.com/Mayccoll/Gogh)
+* Font is [Source Code Pro + Powerline Awesome Regular](https://github.com/gabrielelana/awesome-terminal-fonts/blob/c24e7e1e8c2106ef8a136b0861c11ce95b555443/patched/SourceCodePro%2BPowerline%2BAwesome%2BRegular.ttf) at 14pt (for bot Regular and Non-ASCII font). Copied from Falkor's config.
+* The color scheme is aci from [Mayccoll/Gogh](http://mayccoll.github.io/Gogh/)
 
 ## Tritlo's configuration
 
@@ -852,13 +852,13 @@ POWERLEVEL9K_MULTILINE_LAST_PROMPT_PREFIX=" ❯ "
 * OS is Arch Linux
 * Font is [Source Code Pro Medium 11pt](https://github.com/adobe-fonts/source-code-pro)
 * The terminal is [Terminix](https://github.com/gnunn1/terminix)
-* The color scheme is [Material Colors](https://github.com/Mayccoll/Gogh/blob/master/content/themes.md#material-colors)
+* The color scheme is [Material Colors](http://mayccoll.github.io/Gogh/)
 
 
 
 ## Nselimis's configuration:
 
-![Nselimis's terminal](https://i.imgur.com/9WwwSTo.png)
+![Nselimis's terminal](https://user-images.githubusercontent.com/1544760/50508525-84b52100-0a82-11e9-800a-5ca1117095c0.png)
 
 ```sh
 POWERLEVEL9K_MODE='awesome-fontconfig'
@@ -925,7 +925,7 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=('load' 'ram' 'history' 'todo' 'time')
 
 ## V1rgul's configuration:
 
-![V1rgul's terminal](http://gifyu.com/images/p9knew.gif)
+![V1rgul's terminal](https://user-images.githubusercontent.com/1544760/50508572-bcbc6400-0a82-11e9-8dc6-7cad6a5fdfea.gif)
 
 ```sh
 export DEFAULT_USER="v1rgul"
@@ -1017,13 +1017,13 @@ zle -N ranger-cd
 bindkey '^o' ranger-cd
 ```
 * OS is Ubuntu
-* Font is DejaVuSansMono Book https://github.com/powerline/fonts/tree/master/DejaVuSansMono (see https://github.com/bhilburn/powerlevel9k/issues/370#issuecomment-290494529 )
+* Font is [DejaVuSansMono Book](https://github.com/powerline/fonts/tree/e80e3eba9091dac0655a0a77472e10f53e754bb0/DejaVuSansMono) (see https://github.com/bhilburn/powerlevel9k/issues/370#issuecomment-290494529 )
 * The terminal is gnome-terminal
 * The color scheme is `Base 16 3024 Dark`
 
 ## mavam's Configuration: 
 
-[![mavams's terminal](http://i.imgur.com/lQWBtAF.png)](https://github.com/mavam/dotfiles)
+[![mavams's terminal](https://user-images.githubusercontent.com/53797/46028848-ee273b80-c0f1-11e8-9e32-a750cd84692b.png)](https://github.com/mavam/dotfiles)
 
 Terminal:
 
@@ -1075,7 +1075,7 @@ POWERLEVEL9K_BACKGROUND_JOBS_FOREGROUND='green'
 
 ## MenkeTechnologies' Configuration: 
 
-[![MenkeTechnologies' terminal](https://github.com/MenkeTechnologies/TutorialFiles/blob/master/prompt.png)](https://github.com/MenkeTechnologies/TutorialFiles)
+[![MenkeTechnologies' terminal](https://github.com/MenkeTechnologies/TutorialFiles/blob/3bdb83655d3b54b646c62acc6198925617a503fc/prompt.png)](https://github.com/MenkeTechnologies/TutorialFiles)
 
 Terminal:
 
@@ -1246,7 +1246,7 @@ POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 ```
 
 # Martmists's configuration:
-![](https://light-theme-hurts.my-ey.es/8c14c3.png)
+![](https://user-images.githubusercontent.com/1544760/50508781-8d5a2700-0a83-11e9-941b-a68ef56b7096.png)
 
 - Terminal: `Termite`
 - Font: `Noto Mono 11`
@@ -1383,7 +1383,7 @@ Whole .zshrc along with Terminator config etc. can be found in my [dotfiles](htt
 
 # EmilZahariev's config:
 
-![Screenshot](https://i.imgur.com/39sFwsk.png)
+![Screenshot](https://user-images.githubusercontent.com/1544760/50508835-d0b49580-0a83-11e9-9930-39df8a509b5e.png)
 
 - Terminal: `mate-terminal`
 - Terminal Font: `IBM 3270 Medium, 12`
@@ -1430,7 +1430,7 @@ POWERLEVEL9K_MULTILINE_SECOND_PROMPT_PREFIX="\u03bb/ "
 
 # XEngine's config:
 
-![Screenshot](https://image.ibb.co/nb7mSR/image.png)
+![Screenshot](https://user-images.githubusercontent.com/1544760/50508873-f93c8f80-0a83-11e9-8a04-058f16582646.png)
 
 - Terminal: iterm2
 - Terminal Font: 11pt Menlo Complete Nerd Font
@@ -1476,12 +1476,11 @@ POWERLEVEL9K_RIGHT_SEGMENT_SEPARATOR=$'\uE0B2'
 ```
 
 ## Tim's config
-![Screenshot](https://i.imgur.com/UOrn045.png)
+![Screenshot](https://user-images.githubusercontent.com/1544760/50508926-2721d400-0a84-11e9-868f-71907407310c.png)
 - Terminal: Terminal.app
 - Terminal Font: Knack Regular Nerd Font Complete 12pt.
 - OS: macOS High Sierra 10.13.3
 - Theme: [Materialshell Oceanic](https://github.com/carloscuesta/materialshell)
-- The rest of the config files (aliases, exports and the antigen stuff) is in [my dotfiles repo](https://github.com/sambadevi/dotfiles)
 
 `.powerlevelrc` file (gets included in .zshrc)
 ```
@@ -1551,9 +1550,9 @@ osascript -e 'tell application "iTunes" to if player state is playing then artis
 
 ## HipHopCoderS Config
 Thanks for you !
-![Screenshot](https://github.com/HipHopCoderS/ZSH_Config/blob/master/.zsh_demo.png)
+![Screenshot](https://github.com/HipHopCoderS/ZSH_Config/blob/40f3c082d5ce2196b9dc175e19df35032263ccf7/.zsh_demo.png)
 - Font is Source Code Pro Nerd Fonts patched (pt. 13).
-- Used color scheme is: [Solarized Darcula](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/schemes/Solarized%20Darcula.itermcolors)
+- Used color scheme is: [Solarized Darcula](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/63415cad8f11ee54052146bc44a476dbf40f6759/schemes/Solarized%20Darcula.itermcolors)
 - Terminal: iTerm2
 You can get my .zshrc file from [Zsh_config](https://github.com/HipHopCoderS/ZSH_Config)
 follow
@@ -1601,7 +1600,7 @@ Thanks!
 
 ## Tony Config
 Thanks for you all! A combination of multiple configurations with changes.
-![Screenshot](https://github.com/StarryTony/neofetch/blob/master/example/terminal_animation_t.gif)
+![Screenshot](https://github.com/StarryTony/neofetch/blob/1375b292c34961b8c17b6ca513c2fb6dda1beb05/example/terminal_animation_t.gif)
 - Font: Knack Nerd (pt. 12)
 - Color scheme: [TangoDark]
 - Terminal: iTerm2
@@ -1745,11 +1744,11 @@ Enjoy!
 
 ## haccks's Config
 
-![Terminal](https://github.com/haccks/zsh-config/blob/master/media/terminal.gif?raw=true)  
+![Terminal](https://github.com/haccks/zsh-config/blob/c10189a917fab9758c637c5ef0f6166980d524ba/media/terminal.gif)  
 
 + OS : macOS High Sierra
 + Terminal : iTerm2 (Build 3.2.1beta4)
-+ Font : [Meslo LG L DZ Regular Nerd Font Complete](https://github.com/ryanoasis/nerd-fonts/blob/master/patched-fonts/Meslo/L-DZ/complete/Meslo%20LG%20L%20DZ%20Regular%20Nerd%20Font%20Complete.otf) (Size: 14pt)
++ Font : [Meslo LG L DZ Regular Nerd Font Complete](https://github.com/ryanoasis/nerd-fonts/blob/e9ec3ae4548e59eb9a6531f38370cb99ca591e16/patched-fonts/Meslo/L-DZ/complete/Meslo%20LG%20L%20DZ%20Regular%20Nerd%20Font%20Complete.otf) (Size: 14pt)
 + Color scheme : [Material Design](https://github.com/MartinSeeler/iterm2-material-design)
 
 ### `.zshrc` file: 
@@ -1859,7 +1858,7 @@ You can find this configuration on my [Repository](https://github.com/ndc07/zsh-
 
 ## mol's configuration:
 
-![Terminal](https://i.imgur.com/CROIJd5.png)
+![Terminal](https://user-images.githubusercontent.com/1544760/50509061-d1016080-0a84-11e9-92ff-d2bc922845d3.png)
 
 * OS: Arch Linux 2018
 * Terminal: suckless st
