@@ -122,6 +122,10 @@ For a full list of supported colors, run this little code in your terminal:
 for code ({000..255}) print -P -- "$code: %F{$code}This is how your text would look like%f"
 ```
 
+You can also reference this color chart:
+
+![](https://user-images.githubusercontent.com/704406/43988708-64c0fa52-9d4c-11e8-8cf9-c4d4b97a5200.png)
+
 #### Special Segment Colors
 
 Some segments have state. For example, if you become root, or modify a file in your version
