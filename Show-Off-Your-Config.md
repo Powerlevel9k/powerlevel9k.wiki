@@ -10,7 +10,7 @@ If you have a special configuration show it here!
 
 ## Sudhindra's config:
 
-![Terminal](https://raw.githubusercontent.com/sudhindrasajjal/dotfiles/master/iterm.png)
+![Terminal](https://github.com/sudhindrasajjal/dotfiles/blob/9824e6f0658e1a9b2cd5cd7f84c85056012a2523/iterm.png)
 
 * OS is MacOS
 * Terminal is iTerm2
