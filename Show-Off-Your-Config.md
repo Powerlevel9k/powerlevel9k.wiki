@@ -8,6 +8,20 @@ If you have a special configuration show it here!
 
 # Configurations
 
+## Tony Lambiris' Configuration: 
+
+![screenshot2](https://raw.githubusercontent.com/tonylambiris/dotfiles/master/7F2ANZ.png)
+
+![screenshot1](https://raw.githubusercontent.com/tonylambiris/dotfiles/master/ZDHKNZ.png)
+
+Font is `mononoki Nerd Font Mono Regular (pt. 13)`.
+
+I recommend you fork it as I am not opposed to changing things on a whim as I personally see fit.
+
+The zshrc for this can be located in the **devel** branch of my personal [dotfiles repository](https://github.com/tonylambiris/dotfiles/tree/devel).
+
+Hope you enjoy, thanks!
+
 ## Sudhindra's config:
 
 ![Terminal](https://github.com/sudhindrasajjal/dotfiles/blob/9824e6f0658e1a9b2cd5cd7f84c85056012a2523/iterm.png)
@@ -222,22 +236,6 @@ The theme and the colors are choosen for people who passes lot of time on the te
 This theme also allows to check which spotify song is playing. You can find this configuration on my [repo](https://github.com/EnriqueBet/zsh_config)
 
 I hope you like it! :D
-
-## Tony Lambiris' Configuration: 
-
-![screenshot1](https://i.imgur.com/3S1JI0V.png)
-
-![screenshot2](https://i.imgur.com/2ILKrow.png)
-
-Font is `ShureTechMono Nerd Font Regular (pt. 13)`.
-
-Ever-evolving scheme which leans heavily towards a sort of LCARS interface.
-
-Take the bits and pieces you need or use it out of the box, but I recommend you fork it as I am not opposed to changing things on a whim as I personally want to or see fit.
-
-The zshrc for this can be located in my personal [dotfiles repository](https://github.com/tonylambiris/dotfiles).
-
-Hope you enjoy, thanks!
 
 ## Semartin's Configuration: 
 Several stacked terminal windows below to show different internet states...
