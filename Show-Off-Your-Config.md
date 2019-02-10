@@ -10,9 +10,9 @@ If you have a special configuration show it here!
 
 ## Tony Lambiris' Configuration: 
 
-![screenshot2](https://raw.githubusercontent.com/tonylambiris/dotfiles/master/7F2ANZ.png)
+![screenshot2](https://github.com/tonylambiris/dotfiles/blob/799a7fa53358a849c656cf27b07c5ebdfafa8d15/7F2ANZ.png)
 
-![screenshot1](https://raw.githubusercontent.com/tonylambiris/dotfiles/master/ZDHKNZ.png)
+![screenshot1](https://github.com/tonylambiris/dotfiles/blob/799a7fa53358a849c656cf27b07c5ebdfafa8d15/ZDHKNZ.png)
 
 Font is `mononoki Nerd Font Mono Regular (pt. 13)`.
 
