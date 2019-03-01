@@ -105,7 +105,7 @@ POWERLEVEL9K_STATUS_CROSS=true
 
 * OS: Kubuntu 18.10
 * Terminal: Konsole
-* Font: Hack
+* Font: Hack Nerd Font
 * Color Scheme: Breeze
 * .zshrc: [BlaCk-Void-Zsh](https://github.com/black7375/BlaCk-Void-Zsh)
 
