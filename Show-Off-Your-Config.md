@@ -1973,3 +1973,54 @@ POWERLEVEL9K_STATUS_OK_FOREGROUND='black'
 POWERLEVEL9K_STATUS_ERROR_BACKGROUND='red'
 POWERLEVEL9K_STATUS_ERROR_FOREGROUND='black'
 ```
+
+## n1kk's config
+
+![n1kk's powerlevel9k theme](https://github.com/n1kk/p9k-config/raw/master/screens/style-bullet.png)
+
+I had to implement some extra functionality to achieve this but now my PR is merged and you can just get the `next` branch of [powerlevel9k repo](https://github.com/bhilburn/powerlevel9k/tree/next) to get this working. Exact config and shell files are in [my repo](https://github.com/n1kk/p9k-config).
+
+- OS: MacOS
+- Terminal: iTerm2
+- Fonts: Used two to achieve best glyphs alignment. (feat. of iTerm2)
+  - Text font: 11pt `Hack Regular Nerd Font Complete`
+  - Non ACSII chars font: 12pt `Literation Mono Nerd Font Complete`
+- Color palette: [slightly modified version](https://github.com/n1kk/p9k-config/blob/master/colors/modified-material.itermcolors) of Martin's [Material Design](https://github.com/MartinSeeler/iterm2-material-design) palette
+
+```bash
+P9K_MODE="nerdfont-complete"
+
+P9K_PROMPT_ON_NEWLINE=true
+P9K_RPROMPT_ICON_LEFT=true
+
+P9K_LEFT_PROMPT_ELEMENTS=(dir_writable user dir vcs )
+P9K_RIGHT_PROMPT_ELEMENTS=(status command_execution_time root_indicator background_jobs  disk_usage ram time )
+# time os_icon
+P9K_NODE_VERSION_FOREGROUND="black"
+P9K_TIME_ICON=""
+P9K_NEWLINE_ICON="\uF09C"
+P9K_TIME_ICON_COLOR='green'
+
+P9K_LEFT_PROMPT_FIRST_SEGMENT_START_SYMBOL="\ue0b2"
+
+P9K_RIGHT_PROMPT_LAST_SEGMENT_END_SYMBOL="\ue0b0"
+
+P9K_WHITESPACE_BETWEEN_LEFT_SEGMENTS=" "
+P9K_WHITESPACE_BETWEEN_RIGHT_SEGMENTS=""
+
+P9K_LEFT_SEGMENT_SEPARATOR_ICON="\ue0b0"
+P9K_LEFT_SUBSEGMENT_SEPARATOR_ICON="\ue0b1"
+P9K_RIGHT_SEGMENT_SEPARATOR_ICON="\ue0b2"
+P9K_RIGHT_SUBSEGMENT_SEPARATOR_ICON="\ue0b3"
+
+P9K_MULTILINE_FIRST_PROMPT_PREFIX_ICON="%F{blue}"$'\u256D\u2500'"%F{white}"
+P9K_MULTILINE_LAST_PROMPT_PREFIX_ICON="%F{blue}"$'\u2570\uf460'"%F{white}"
+
+P9K_USER_ROOT_ICON="\uF09C"
+P9K_USER_SUDO_ICON="\uF09C"
+P9K_TIME_FORMAT="%D{%H:%M}"
+
+P9K_CUSTOM_SEGMENT="echo "
+P9K_CUSTOM_SEGMENT_BACKGROUND="black"
+P9K_CUSTOM_SEGMENT_FOREGROUND="white"
+```
