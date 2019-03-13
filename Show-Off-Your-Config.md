@@ -1984,7 +1984,7 @@ I had to implement some extra functionality to achieve this but now my PR is mer
 - Terminal: iTerm2
 - Fonts: Used two to achieve best glyphs alignment. (feat. of iTerm2)
   - Text font: 11pt `Hack Regular Nerd Font Complete`
-  - Non ACSII chars font: 12pt `Literation Mono Nerd Font Complete`
+  - Non ASCII chars font: 12pt `Literation Mono Nerd Font Complete`
 - Color palette: [slightly modified version](https://github.com/n1kk/p9k-config/blob/master/colors/modified-material.itermcolors) of Martin's [Material Design](https://github.com/MartinSeeler/iterm2-material-design) palette
 
 ```bash
