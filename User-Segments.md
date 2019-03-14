@@ -352,3 +352,20 @@ function autoenv_init()
 	ln -s ~/path/to/your/.autoenv_leave.zsh .autoenv_leave.zsh
 }
 ```
+### In link directory
+
+For some tasks I found it useful to know whether the current directory was a symlink. I added a simple prompt flag that indicated the status with a single character icon.
+
+```zsh
+POWERLEVEL9K_DIR_LINK_ICON="\uf838" # 
+POWERLEVEL9K_DIR_LINK_FOREGROUND=$POWERLEVEL9K_DIR_FOREGROUND
+POWERLEVEL9K_DIR_LINK_BACKGROUND=$POWERLEVEL9K_DIR_BACKGROUND
+
+prompt_dir_link() {
+    if [ -h `pwd` ] ; then
+	echo -n "$POWERLEVEL9K_DIR_LINK_ICON "
+    else
+	echo -n "";
+    fi
+}
+```
