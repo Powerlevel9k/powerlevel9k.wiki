@@ -8,6 +8,15 @@ If you have a special configuration show it here!
 
 # Configurations
 
+## Pure Power
+
+![Pure Power](https://raw.githubusercontent.com/romkatv/dotfiles-public/master/dotfiles/purepower.png)
+[Pure Power](https://github.com/romkatv/dotfiles-public/blob/master/.purepower) config will make your prompt look like Pure. Works both with Powerlevel9k and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) (a 10-100 times faster drop-in replacement for Powerlevel9k).
+
+In `portable` mode, Pure Power uses only ASCII symbols. For `fancy` mode you'll need a capable font. The screenshot above is made in `fancy` mode with _MesloLGS Nerd Font Mono_.
+
+See [documentation and installation instructions](https://github.com/romkatv/dotfiles-public/blob/master/.purepower).
+
 ## Tony Lambiris' Configuration: 
 
 ![screenshot2](https://github.com/tonylambiris/dotfiles/blob/799a7fa53358a849c656cf27b07c5ebdfafa8d15/7F2ANZ.png)
