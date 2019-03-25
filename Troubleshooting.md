@@ -31,6 +31,8 @@ This may also happen, if use `iTerm` and did not set your minimum contrast setti
 
 ![](https://user-images.githubusercontent.com/1544760/47321916-8adbeb00-d656-11e8-8583-e7045cc3ed00.png)
 
+Or if you have a transparency set without checking 'Keep background colors opaque'
+
 #### Strange Characters in Prompt
 
 If your prompt shows strange character like this:
