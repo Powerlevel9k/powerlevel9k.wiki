@@ -153,7 +153,7 @@ Segments with state are:
 
 Example:
 ```zsh
-# Advanced `vcs` color customization
+# `vcs` color customization
 POWERLEVEL9K_VCS_CLEAN_FOREGROUND='blue'
 POWERLEVEL9K_VCS_CLEAN_BACKGROUND='black'
 POWERLEVEL9K_VCS_UNTRACKED_FOREGROUND='yellow'
@@ -161,7 +161,7 @@ POWERLEVEL9K_VCS_UNTRACKED_BACKGROUND='black'
 POWERLEVEL9K_VCS_MODIFIED_FOREGROUND='red'
 POWERLEVEL9K_VCS_MODIFIED_BACKGROUND='black'
 
-# Advanced `vi_mode` color customization
+# `vi_mode` color customization
 POWERLEVEL9K_VI_MODE_INSERT_FOREGROUND='teal'
 ```
 
