@@ -114,7 +114,7 @@ POWERLEVEL9K_TIME_BACKGROUND='blue'
 ```
 Note that you can also use a colorcode value. Example:
 ```zsh
-POWERLEVEL9K_VCS_FOREGROUND='021' # Dark blue
+POWERLEVEL9K_TIME_FOREGROUND='021' # Dark blue
 ```
 For a full list of supported colors, run this little code in your terminal:
 
