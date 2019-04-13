@@ -10,72 +10,100 @@ If you have a special configuration show it here!
 
 ## P9KGT
 
-P9KGT is a theme tailored specifically for GNOME Terminal, designed to be at the same time easy to configure, minimalist and elegant. It can easily be configured for the GNOME Terminal's light and dark themes, and to use either default or bright colors.
+P9KGT is a theme tailored specifically for GNOME Terminal (and Terminator), designed to be at the same time easy to configure, minimalist and elegant. It can be easily configured for the GNOME Terminal's light or dark themes (and for the Terminator's dark theme), and to use either light, dark or "cool" colors.
 
-**'dark' theme, 'default' colors:**
-!['dark' theme, 'default' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_default.png)
+**'dark' theme, 'cool' colors:**
+!['dark' theme, 'cool' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_cool.png)
 
-**'dark' theme, 'bright' colors:**
-!['dark' theme, 'bright' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_bright.png)
+**'dark' theme, 'dark' colors:**
+!['dark' theme, 'dark' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_dark.png)
 
-**'light' theme, 'default' colors:**
-!['light' theme, 'default' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_default.png)
+**'dark' theme, 'light' colors:**
+!['dark' theme, 'light' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_light.png)
 
-**'light' theme, 'bright' colors:**
-!['light' theme, 'bright' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_bright.png)
+**'light' theme, 'cool' colors:**
+!['light' theme, 'cool' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_cool.png)
+
+**'light' theme, 'dark' colors:**
+!['light' theme, 'dark' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_dark.png)
+
+**'light' theme, 'light' colors:**
+!['light' theme, 'light' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_light.png)
 
 To enable P9KGT, simply copy the following lines in your `~/.zshrc` file and set the following variables:
-* `DEFAULT_USER`: username to consider a "default context", which will not be shown.
-* `P9KGT_THEME`: GNOME Terminal theme, either 'light' or 'dark'.
-* `P9KGT_COLORS`: P9KGT color scheme, either 'default' or 'bright'.
+* `DEFAULT_USER`: username to consider a "default context", which by default will not be shown.
+* `P9KGT_BACKGROUND`: either 'light', 'dark' or 'dark-terminator' (this should match your terminal theme).
+* `P9KGT_FOREGROUND`: either 'light', 'dark' or 'cool' (choose by preference).
 
 ```zsh
-# Set username to consider a "default context", which will not be shown.
+# Set username to consider a "default context", which by default will not be shown.
 DEFAULT_USER='luca'
 
-# Set GNOME Terminal theme, either 'light' or 'dark'.
-P9KGT_THEME='dark'
-if [[ $P9KGT_THEME != 'light' ]] && [[ $P9KGT_THEME != 'dark' ]]
+# Set P9KGT background color, either 'light', 'dark' or 'dark-terminator' (this should match your terminal theme).
+P9KGT_BACKGROUND='dark'
+if [[ $P9KGT_BACKGROUND != 'light' ]] && [[ $P9KGT_BACKGROUND != 'dark' ]] && [[ $P9KGT_BACKGROUND != 'dark-terminator' ]]
 then
     P9KGT_ERROR=true
-    echo "P9KGT error: variable 'P9KGT_THEME' should either be 'light' or 'dark'"
+    echo "P9KGT error: variable 'P9KGT_BACKGROUND' should be either 'light', 'dark' or 'dark-terminator'"
 fi
 
-# Set P9KGT color scheme, either 'default' or 'bright'.
-P9KGT_COLORS='default'
-if [[ $P9KGT_COLORS != 'default' ]] && [[ $P9KGT_COLORS != 'bright' ]]
+# Set P9KGT foreground colors scheme, either 'light', 'dark' or 'cool' (choose by preference).
+P9KGT_FOREGROUND='cool'
+if [[ $P9KGT_FOREGROUND != 'light' ]] && [[ $P9KGT_FOREGROUND != 'dark' ]] && [[ $P9KGT_FOREGROUND != 'cool' ]]
 then
     P9KGT_ERROR=true
-    echo "P9KGT error: variable 'P9KGT_COLORS' should either be 'default' or 'bright'"
+    echo "P9KGT error: variable 'P9KGT_FOREGROUND' should be either 'light', 'dark' or 'cool'"
+fi
+
+# Set P9KGT fonts mode, either 'default', 'awesome-fontconfig', 'awesome-mapped-fontconfig', 'awesome-patched', 'nerdfont-complete' or 'nerdfont-fontconfig'.
+# See: https://github.com/bhilburn/powerlevel9k/wiki/About-Fonts
+P9KGT_FONTS='awesome-fontconfig'
+if [[ $P9KGT_FONTS != 'default' ]] && [[ $P9KGT_FONTS != 'awesome-fontconfig' ]] && [[ $P9KGT_FONTS != 'awesome-mapped-fontconfig' ]] &&
+    [[ $P9KGT_FONTS != 'awesome-patched' ]] && [[ $P9KGT_FONTS != 'nerdfont-complete' ]] && [[ $P9KGT_FONTS != 'nerdfont-fontconfig' ]]
+then
+    P9KGT_ERROR=true
+    echo "P9KGT error: variable 'P9KGT_FONTS' should be either 'default', 'awesome-fontconfig', 'awesome-mapped-fontconfig', 'awesome-patched', 'nerdfont-complete' or 'nerdfont-fontconfig'"
+else
+    P9K_MODE=$P9KGT_FONTS
 fi
 
 if [[ $P9KGT_ERROR != true ]]
 then
 
-    # Set P9KGT default colors.
-    if [[ $P9KGT_THEME == 'light' ]]
+    # Set P9KGT background color
+    if [[ $P9KGT_BACKGROUND == 'light' ]]
     then
         P9K_COLOR_SCHEME='light'
         P9KGT_TERMINAL_BACKGROUND='grey100'
-    else
+    elif [[ $P9KGT_BACKGROUND == 'dark' ]]
+    then
         P9K_COLOR_SCHEME='dark'
-        P9KGT_TERMINAL_BACKGROUND='grey15'
+        P9KGT_TERMINAL_BACKGROUND='grey19'
+    elif [[ $P9KGT_BACKGROUND == 'dark-terminator' ]]
+    then
+        P9K_COLOR_SCHEME='dark'
+        P9KGT_TERMINAL_BACKGROUND='grey3'
     fi
-    if [[ $P9KGT_COLORS == 'default' ]]
+
+    # Set P9KGT foreground colors
+    if [[ $P9KGT_FOREGROUND == 'light' ]]
+    then
+        P9KGT_RED='lightred'
+        P9KGT_GREEN='lightgreen'
+        P9KGT_YELLOW='lightyellow';
+        P9KGT_BLUE='lightblue'
+    elif [[ $P9KGT_FOREGROUND == 'dark' ]]
     then
         P9KGT_RED='red'
         P9KGT_GREEN='green'
         P9KGT_YELLOW='yellow'
         P9KGT_BLUE='blue'
-        P9KGT_MAGENTA='magenta'
-        P9KGT_CYAN='cyan'
-    else
-        P9KGT_RED='lightred'
-        P9KGT_GREEN='lightgreen'
-        P9KGT_YELLOW='lightyellow';
-        P9KGT_BLUE='lightblue'
-        P9KGT_MAGENTA='lightmagenta'
-        P9KGT_CYAN='lightcyan'
+    elif [[ $P9KGT_FOREGROUND == 'cool' ]]
+    then
+        P9KGT_RED='red1'
+        P9KGT_GREEN='yellow3'
+        P9KGT_YELLOW='gold1';
+        P9KGT_BLUE='steelblue1'
     fi
 
     # Customize prompt.
@@ -137,7 +165,8 @@ then
 fi
 ```
 
-You can also find the `zsh` script file at the following link: https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT.zsh
+Find my full `.zshrc` and `.antigenrc` script files at my personal [dotfiles repository](https://github.com/lucatrv/dotfiles/tree/master/P9KGT).
+
 
 ## Pure Power
 
