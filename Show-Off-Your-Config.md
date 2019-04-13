@@ -10,7 +10,7 @@ If you have a special configuration show it here!
 
 ## P9KGT
 
-P9KGT is a theme tailored specifically for GNOME Terminal (and Terminator), designed to be at the same time easy to configure, minimalist and elegant. It can be easily configured for the GNOME Terminal's light or dark themes (and for the Terminator's dark theme), and to use either light, dark or "cool" colors.
+P9KGT is a theme tailored specifically for GNOME Terminal (and Terminator), designed to be at the same time easy to configure, minimalist and elegant. It can be easily configured for the GNOME Terminal's light or dark themes (or for the Terminator's dark theme), and to use either light, dark or "cool" colors.
 
 **'dark' theme, 'cool' colors:**
 !['dark' theme, 'cool' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_cool.png)
