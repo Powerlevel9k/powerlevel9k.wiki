@@ -173,7 +173,7 @@ fi
 ```
 
 Note: if you customize your terminal colors, do not change the background as [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) suits the GNOME Terminal's default background colors. For instance if you use [base16-shell
-](https://github.com/chriskempson/base16-shell), set `BASE16_SHELL_SET_BACKGROUND=false` in your `.zshrc` file before sourcing [`profile_helper.sh`](https://github.com/chriskempson/base16-shell#bashzsh), or otherwise use a theme with background color similar to the default one (such as `base16_eighties`, `base16_gruvbox-dark-soft` or `base16_railscasts` for the GNOME Terminal's dark theme).
+](https://github.com/chriskempson/base16-shell), set `BASE16_SHELL_SET_BACKGROUND=false` in your `.zshrc` file before sourcing [`profile_helper.sh`](https://github.com/chriskempson/base16-shell#bashzsh), or otherwise use a theme with a background color similar to the default one (such as `base16_eighties`, `base16_gruvbox-dark-soft` or `base16_railscasts` for the GNOME Terminal's dark theme).
 
 Here is a screenshot of my GNOME Terminal themed with [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) and [base16](http://chriskempson.com/projects/base16/) (`default-dark` theme) showing a colorful list of files and directories with [exa](https://the.exa.website/) in all its splendor :)
 
