@@ -10,7 +10,7 @@ If you have a special configuration show it here!
 
 ## P9KGT
 
-P9KGT is a theme tailored specifically for GNOME Terminal (and Terminator), designed to be at the same time easy to configure, minimalist and elegant. It can be easily configured for the GNOME Terminal's light or dark themes (or for the Terminator's dark theme), and to use either light, dark or "cool" colors.
+P9KGT is a theme tailored specifically for GNOME Terminal (and Tilix), designed to be at the same time easy to configure, minimalist and elegant. It can be easily configured for the GNOME Terminal's light or dark themes, and to use either light, dark or "cool" colors.
 
 **'dark' theme, 'cool' colors:**
 !['dark' theme, 'cool' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_cool.png)
@@ -31,21 +31,21 @@ P9KGT is a theme tailored specifically for GNOME Terminal (and Terminator), desi
 !['light' theme, 'light' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_light.png)
 
 To enable P9KGT, simply copy the following lines in your `~/.zshrc` file and set the following variables:
-* `DEFAULT_USER`: username to consider a "default context", which by default will not be shown.
-* `P9KGT_BACKGROUND`: either 'light', 'dark' or 'dark-terminator' (this should match your terminal theme).
+* `DEFAULT_USER`: username to consider a default context, which by default will not be shown.
+* `P9KGT_BACKGROUND`: either 'light' or 'dark' (this should match the GNOME Terminal's theme).
 * `P9KGT_FOREGROUND`: either 'light', 'dark' or 'cool' (choose by preference).
 
 ```zsh
-# Set username to consider a "default context", which by default will not be shown.
+# Set username to consider a default context, which by default will not be shown.
 # https://github.com/bhilburn/powerlevel9k/blob/next/segments/context/README.md
 DEFAULT_USER='luca'
 
-# Set P9KGT background color, either 'light', 'dark' or 'dark-terminator' (this should match your terminal theme).
+# Set P9KGT background color, either 'light' or 'dark' (this should match the GNOME Terminal's theme).
 P9KGT_BACKGROUND='dark'
-if [[ $P9KGT_BACKGROUND != 'light' ]] && [[ $P9KGT_BACKGROUND != 'dark' ]] && [[ $P9KGT_BACKGROUND != 'dark-terminator' ]]
+if [[ $P9KGT_BACKGROUND != 'light' ]] && [[ $P9KGT_BACKGROUND != 'dark' ]]
 then
     P9KGT_ERROR=true
-    echo "P9KGT error: variable 'P9KGT_BACKGROUND' should be either 'light', 'dark' or 'dark-terminator'"
+    echo "P9KGT error: variable 'P9KGT_BACKGROUND' should be either 'light' or 'dark'"
 fi
 
 # Set P9KGT foreground colors scheme, either 'light', 'dark' or 'cool' (choose by preference).
@@ -81,10 +81,6 @@ then
     then
         P9K_COLOR_SCHEME='dark'
         P9KGT_TERMINAL_BACKGROUND='grey19'
-    elif [[ $P9KGT_BACKGROUND == 'dark-terminator' ]]
-    then
-        P9K_COLOR_SCHEME='dark'
-        P9KGT_TERMINAL_BACKGROUND='grey3'
     fi
 
     # Set P9KGT foreground colors
@@ -176,7 +172,7 @@ then
 fi
 ```
 
-Note: if you customize your terminal color theme, do not change the background color as [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) adapts to the GNOME Terminal (or Terminator) default background colors. For instance if you use [base16-shell
+Note: if you customize your terminal color theme, do not change the background color as [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) adapts to the GNOME Terminal's default background color. For instance if you use [base16-shell
 ](https://github.com/chriskempson/base16-shell), you can set `BASE16_SHELL_SET_BACKGROUND=false` in your `.zshrc` file before executing the [`profile_helper.sh`](https://github.com/chriskempson/base16-shell#bashzsh) script, or otherwise use a theme with background color similar to the default one (such as `base16_eighties`, `base16_gruvbox-dark-soft` or `base16_railscasts` for the GNOME Terminal dark theme).
 
 Here is a screenshot of my GNOME Terminal themed with [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) and [base16](http://chriskempson.com/projects/base16/) (`default-dark` theme) showing a colorful list of files and directories with [exa](https://the.exa.website/) in all its splendor :)
