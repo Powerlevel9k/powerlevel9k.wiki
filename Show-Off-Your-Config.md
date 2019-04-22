@@ -176,7 +176,8 @@ then
 fi
 ```
 
-Note: if you customize your terminal theme, do not change the background color. For instance if you use [base16](http://chriskempson.com/projects/base16/), set 'BASE16_SHELL_SET_BACKGROUND=false' before loading the theme script.
+Note: if you customize your terminal theme, do not change the background color. For instance if you use [base16-shell
+](https://github.com/chriskempson/base16-shell), set 'BASE16_SHELL_SET_BACKGROUND=false' before evaluating the `profile_helper.sh` script.
 
 Find my full `.zshrc` and `.antigenrc` script files at my personal [dotfiles repository](https://github.com/lucatrv/dotfiles/tree/master/P9KGT).
 
