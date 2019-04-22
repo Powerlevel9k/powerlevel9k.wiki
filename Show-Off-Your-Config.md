@@ -176,8 +176,11 @@ then
 fi
 ```
 
-Note: if you customize your terminal color theme, do not change the background color as P9KGT adapts to the default GNOME Terminal (or Terminator) background colors. For instance if you use [base16-shell
+Note: if you customize your terminal color theme, do not change the background color as [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) adapts to the GNOME Terminal (or Terminator) default background colors. For instance if you use [base16-shell
 ](https://github.com/chriskempson/base16-shell), set `BASE16_SHELL_SET_BACKGROUND=false` in your `.zshrc` file before executing the [`profile_helper.sh`](https://github.com/chriskempson/base16-shell#bashzsh) script.
+
+Here is a screenshot of my GNOME Terminal fully themed with [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) and [base16](http://chriskempson.com/projects/base16/) showing a colored list of files and directories with [exa](https://the.exa.website/) in all its splendor :)
+!['dark' theme, 'cool' colors, 'base16' theme, running 'exa'](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_cool_base16_exa.png)
 
 Find my full `.zshrc` and `.antigenrc` script files at my personal [dotfiles repository](https://github.com/lucatrv/dotfiles/tree/master/P9KGT).
 
