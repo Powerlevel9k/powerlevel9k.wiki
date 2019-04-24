@@ -10,30 +10,30 @@ If you have a special configuration show it here!
 
 ## P9KGT
 
-P9KGT is a theme tailored specifically for GNOME Terminal (and Tilix), designed to be at the same time easy to configure, minimalist and elegant. It can be easily configured for the GNOME Terminal's light or dark themes, and to use either light, dark or "cool" colors.
+P9KGT is a theme tailored specifically for GNOME Terminal (and Tilix), designed to be at the same time easy to configure, minimalist and elegant. It can easily be configured for the GNOME Terminal's light or dark themes, and can use either light, dark or bright color schemes.
 
-**'dark' theme, 'cool' colors:**
-!['dark' theme, 'cool' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_cool.png)
+**'dark' theme, 'bright' colors:**
+!['dark' theme, 'bright' colors](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_dark_bright.png)
 
 **'dark' theme, 'dark' colors:**
-!['dark' theme, 'dark' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_dark.png)
+!['dark' theme, 'dark' colors](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_dark_dark.png)
 
 **'dark' theme, 'light' colors:**
-!['dark' theme, 'light' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_light.png)
+!['dark' theme, 'light' colors](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_dark_light.png)
 
-**'light' theme, 'cool' colors:**
-!['light' theme, 'cool' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_cool.png)
+**'light' theme, 'bright' colors:**
+!['light' theme, 'bright' colors](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_light_bright.png)
 
 **'light' theme, 'dark' colors:**
-!['light' theme, 'dark' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_dark.png)
+!['light' theme, 'dark' colors](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_light_dark.png)
 
 **'light' theme, 'light' colors:**
-!['light' theme, 'light' colors](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_light_light.png)
+!['light' theme, 'light' colors](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_light_light.png)
 
 To enable P9KGT, simply copy the following lines in your `~/.zshrc` file and set the following variables:
 * `DEFAULT_USER`: username to consider a default context, which by default will not be shown.
 * `P9KGT_BACKGROUND`: either 'light' or 'dark' (this should match the GNOME Terminal's theme).
-* `P9KGT_FOREGROUND`: either 'light', 'dark' or 'cool' (choose by preference).
+* `P9KGT_COLORS`: either 'light', 'dark' or 'bright' (choose by preference).
 
 ```zsh
 # Set username to consider a default context, which by default will not be shown.
@@ -48,12 +48,12 @@ then
     echo "P9KGT error: variable 'P9KGT_BACKGROUND' should be either 'light' or 'dark'"
 fi
 
-# Set P9KGT foreground colors scheme, either 'light', 'dark' or 'cool' (choose by preference).
-P9KGT_FOREGROUND='cool'
-if [[ $P9KGT_FOREGROUND != 'light' ]] && [[ $P9KGT_FOREGROUND != 'dark' ]] && [[ $P9KGT_FOREGROUND != 'cool' ]]
+# Set P9KGT color scheme, either 'light', 'dark' or 'bright' (choose by preference).
+P9KGT_COLORS='bright'
+if [[ $P9KGT_COLORS != 'light' ]] && [[ $P9KGT_COLORS != 'dark' ]] && [[ $P9KGT_COLORS != 'bright' ]]
 then
     P9KGT_ERROR=true
-    echo "P9KGT error: variable 'P9KGT_FOREGROUND' should be either 'light', 'dark' or 'cool'"
+    echo "P9KGT error: variable 'P9KGT_COLORS' should be either 'light', 'dark' or 'bright'"
 fi
 
 # Set P9KGT fonts mode, either 'default', 'awesome-fontconfig', 'awesome-mapped-fontconfig', 'awesome-patched', 'nerdfont-complete' or 'nerdfont-fontconfig'.
@@ -76,32 +76,33 @@ then
     then
         # https://github.com/bhilburn/powerlevel9k/wiki/Stylizing-Your-Prompt#light-color-theme
         P9K_COLOR_SCHEME='light'
-        P9KGT_TERMINAL_BACKGROUND='grey100'
+        P9KGT_TERMINAL_BACKGROUND=231
     elif [[ $P9KGT_BACKGROUND == 'dark' ]]
     then
         P9K_COLOR_SCHEME='dark'
-        P9KGT_TERMINAL_BACKGROUND='grey19'
+        P9KGT_TERMINAL_BACKGROUND=236
     fi
 
     # Set P9KGT foreground colors
-    if [[ $P9KGT_FOREGROUND == 'light' ]]
+    if [[ $P9KGT_COLORS == 'light' ]]
     then
-        P9KGT_RED='lightred'
-        P9KGT_GREEN='lightgreen'
-        P9KGT_YELLOW='lightyellow';
-        P9KGT_BLUE='lightblue'
-    elif [[ $P9KGT_FOREGROUND == 'dark' ]]
+        P9KGT_RED=009
+        P9KGT_GREEN=010
+        P9KGT_YELLOW=011
+        P9KGT_BLUE=012
+    elif [[ $P9KGT_COLORS == 'dark' ]]
     then
-        P9KGT_RED='red'
-        P9KGT_GREEN='green'
-        P9KGT_YELLOW='yellow'
-        P9KGT_BLUE='blue'
-    elif [[ $P9KGT_FOREGROUND == 'cool' ]]
+        P9KGT_RED=001
+        P9KGT_GREEN=002
+        P9KGT_YELLOW=003
+        P9KGT_BLUE=004
+    elif [[ $P9KGT_COLORS == 'bright' ]]
     then
-        P9KGT_RED='red1'
-        P9KGT_GREEN='yellow3'
-        P9KGT_YELLOW='gold1';
-        P9KGT_BLUE='steelblue1'
+        P9KGT_RED=196
+        #P9KGT_GREEN=148
+        P9KGT_GREEN=154
+        P9KGT_YELLOW=220
+        P9KGT_BLUE=075
     fi
 
     # Customize prompt
@@ -175,9 +176,9 @@ fi
 Note: if you customize your terminal colors, do not change the background as [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) suits the GNOME Terminal's default background colors. For instance if you use [base16-shell
 ](https://github.com/chriskempson/base16-shell), set `BASE16_SHELL_SET_BACKGROUND=false` in your `.zshrc` file before sourcing [`profile_helper.sh`](https://github.com/chriskempson/base16-shell#bashzsh), or otherwise use a theme with a background color similar to the default one (such as `base16_eighties`, `base16_gruvbox-dark-soft` or `base16_railscasts` for the GNOME Terminal's dark theme).
 
-Here is a screenshot of my GNOME Terminal themed with [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) and [base16](http://chriskempson.com/projects/base16/) (`default-dark` theme) showing a colorful list of files and directories with [exa](https://the.exa.website/) in all its splendor :)
+Here is a screenshot of my GNOME Terminal themed with [P9KGT](https://github.com/bhilburn/powerlevel9k/wiki/Show-Off-Your-Config#p9kgt) ('dark' background, 'bright' colors) and [base16](http://chriskempson.com/projects/base16/) (`default-dark` theme) showing a colorful list of files and directories with [exa](https://the.exa.website/) in all its splendor :)
 
-!['dark' theme, 'cool' colors, 'base16' theme, running 'exa'](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_cool_base16_exa.png)
+!['dark' theme, 'bright' colors, 'base16' theme, running 'exa'](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_dark_bright_base16_exa.png)
 
 Find my full `zsh` configuration scripts at my personal [dotfiles repository](https://github.com/lucatrv/dotfiles/tree/master/zsh).
 
