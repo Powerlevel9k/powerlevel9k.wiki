@@ -179,7 +179,7 @@ Here is a screenshot of my GNOME Terminal themed with [P9KGT](https://github.com
 
 !['dark' theme, 'cool' colors, 'base16' theme, running 'exa'](https://github.com/lucatrv/dotfiles/blob/master/P9KGT/P9KGT_dark_cool_base16_exa.png)
 
-Find my full `.zshrc` and `.antigenrc` script files at my personal [dotfiles repository](https://github.com/lucatrv/dotfiles/tree/master/P9KGT).
+Find my full `zsh` configuration scripts at my personal [dotfiles repository](https://github.com/lucatrv/dotfiles/tree/master/zsh).
 
 
 ## Pure Power
