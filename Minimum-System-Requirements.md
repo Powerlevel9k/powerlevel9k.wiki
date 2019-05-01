@@ -2,15 +2,3 @@ Powerlevel9k is build around some advanced features of ZSH and a lot of other to
 
 ## ZSH
 This is obviously the most used software in P9K. The minimum supported Version is ZSH 5.1
-
-## VCS
-### Git
-TBD
-
-### Mercurial
-TBD
-
-### SVN
-TBD
-
-## Battery
