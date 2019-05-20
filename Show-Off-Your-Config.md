@@ -11,7 +11,7 @@ If you have a special configuration show it here!
 ## Pure Power
 
 ![Pure Power](https://raw.githubusercontent.com/romkatv/dotfiles-public/master/dotfiles/purepower.png)
-[Pure Power](https://github.com/romkatv/dotfiles-public/blob/master/.purepower) config will make your prompt sleek and functional, without needless ornaments that grab your attention without communicating useful information. Works both with Powerlevel9k and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) (a 10-100 times faster drop-in replacement for Powerlevel9k).
+[Pure Power](https://github.com/romkatv/dotfiles-public/blob/master/.purepower) config will make your prompt sleek and functional. It works both with Powerlevel9k and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) (a 10-100 times faster drop-in replacement for Powerlevel9k).
 
 Pure Power doesn't require patched custom fonts. You can use it with the default system font.
 
