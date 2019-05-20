@@ -8,6 +8,15 @@ If you have a special configuration show it here!
 
 # Configurations
 
+## Pure Power
+
+![Pure Power](https://raw.githubusercontent.com/romkatv/dotfiles-public/master/dotfiles/purepower.png)
+[Pure Power](https://github.com/romkatv/dotfiles-public/blob/master/.purepower) config will make your prompt sleek and functional, without needless ornaments that grab your attention without communicating useful information. Works both with Powerlevel9k and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) (a 10-100 times faster drop-in replacement for Powerlevel9k).
+
+Pure Power doesn't require patched custom fonts. You can use it with the default system font.
+
+See [documentation and installation instructions](https://github.com/romkatv/dotfiles-public/blob/master/.purepower).
+
 ## P9KGT
 
 P9KGT is a theme tailored specifically for GNOME Terminal (and Tilix), designed to be at the same time easy to configure, minimalist and elegant. It can easily be configured for the GNOME Terminal's light or dark themes, and can use either light, dark or bright color schemes.
@@ -181,16 +190,6 @@ Here is a screenshot of my GNOME Terminal themed with [P9KGT](https://github.com
 !['dark' theme, 'bright' colors, 'base16' theme, running 'exa'](https://github.com/lucatrv/dotfiles/blob/master/screenshots/P9KGT_dark_bright_base16_exa.png)
 
 Find my full `zsh` configuration scripts at my personal [dotfiles repository](https://github.com/lucatrv/dotfiles/tree/master/zsh).
-
-
-## Pure Power
-
-![Pure Power](https://raw.githubusercontent.com/romkatv/dotfiles-public/master/dotfiles/purepower.png)
-[Pure Power](https://github.com/romkatv/dotfiles-public/blob/master/.purepower) config will make your prompt look like Pure. Works both with Powerlevel9k and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) (a 10-100 times faster drop-in replacement for Powerlevel9k).
-
-In `portable` mode, Pure Power uses only ASCII symbols. For `fancy` mode you'll need a capable font. The screenshot above is made in `fancy` mode with _MesloLGS Nerd Font Mono_.
-
-See [documentation and installation instructions](https://github.com/romkatv/dotfiles-public/blob/master/.purepower).
 
 ## Tony Lambiris' Configuration: 
 
