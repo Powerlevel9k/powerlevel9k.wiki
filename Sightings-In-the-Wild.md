@@ -5,7 +5,6 @@
 
   - [How you can style your terminal like Medium, freeCodeCamp, or any way you want](https://medium.freecodecamp.org/how-you-can-style-your-terminal-like-medium-freecodecamp-or-any-way-you-want-f499234d48bc)
   - [ZSH: A shell on steroids](https://blog.confirm.ch/zsh-a-shell-on-steroids/)
-  - [DNF integration with Gnome on Fedora](https://plus.google.com/+WorldofGnomeOrg/posts/ft5Vv7yPLkA)
   - [Keep your sh together](https://www.outcoldman.com/en/archive/2015/09/13/keep-your-sh-together/)
   - [Apreendendo a automatizar tarefas da pior maneira possível - Portuguese](https://medium.com/@ViniciusSouza/apreendendo-a-automatizar-tarefas-da-pior-maneira-poss%C3%ADvel-e431c82e0885#.q8ojddcdd)
   - [Developer Street Cred](http://www.mikelindegarde.com/post/2016/03/10/feeling-like-a-real-developer.aspx)
