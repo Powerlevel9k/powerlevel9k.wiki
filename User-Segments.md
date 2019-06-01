@@ -369,3 +369,13 @@ prompt_dir_link() {
     fi
 }
 ```
+
+### A "built with" segment showing framework/language/library/build-tool icons.
+
+![powerlevel9k-built-with-segment example](https://res.cloudinary.com/automattech/image/upload/v1559387150/powerlevel9k-built-with-segment/angular.png "powerlevel9k-built-with-segment example")
+
+[powerlevel9k-built-with-segment](https://github.com/MatthewAlner/powerlevel9k-built-with-segment "powerlevel9k-built-with-segment") shows icons and optionally version numbers for framework/language/library/build-tool your project is built with.
+
+It's easily configurable via a `json` file so you can add your own rules, icons and whether to show a version number or not.
+
+More info in the [README](https://github.com/MatthewAlner/powerlevel9k-built-with-segment "powerlevel9k-built-with-segment")
