@@ -2207,3 +2207,11 @@ P9K_CUSTOM_SEGMENT="echo "
 P9K_CUSTOM_SEGMENT_BACKGROUND="black"
 P9K_CUSTOM_SEGMENT_FOREGROUND="white"
 ```
+
+## Modified Abyss for VSCode
+
+![Modified Abyss](https://github.com/DRsabadash/dotfiles/blob/master/sc2.png)
+[Modified Abyss](https://github.com/DRsabadash/dotfiles/blob/master/.zshrc) A P9K theme to compliment VSCode's abyss theme. 
+
+Font- Hack Nerd Font
+Terminal- ZSH running in VSCode's integrated terminal
