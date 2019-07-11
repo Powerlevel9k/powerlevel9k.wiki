@@ -149,7 +149,7 @@ Segments with state are:
 | symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
 | user           | `DEFAULT`, `SUDO`, `ROOT`                           |
 | vcs            | `CLEAN`, `UNTRACKED`, `MODIFIED`                    |
-| vi_mode        | `NORMAL`, `INSERT`                                  |
+| vi_mode        | `NORMAL`, `INSERT`, `VISUAL`                        |
 
 Example:
 ```zsh
