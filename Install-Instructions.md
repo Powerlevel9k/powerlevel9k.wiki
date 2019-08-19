@@ -93,6 +93,8 @@ You then need to select this theme in your `~/.zshrc`:
 
     ZSH_THEME="powerlevel9k/powerlevel9k"
 
+Please note if you plan to set a `POWERLEVEL9K_MODE` to use a specific font, [as described in this section of the Wiki](https://github.com/bhilburn/powerlevel9k/wiki/Install-Instructions#option-2-install-awesome-powerline-fonts), you must set the `MODE` **before** OMZ is loaded (look for `source $ZSH/oh-my-zsh.sh` in your `~/.zshrc`).
+
 ### Option 3: Install for Prezto
 
 To install this theme for use in Prezto, clone this repository into your
