@@ -155,13 +155,12 @@ in your `~/.zshrc`:
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-### Option 8: Install for ZPM
+### Option 8: Install for zpm
 
-To install this theme for use in [ZPM](https://github.com/horosgrisa/ZPM), just add this 
+To install this theme for use in [zpm](https://github.com/zpm-zsh/zpm), just add this 
 in your `~/.zshrc`:
 
-    Plug bhilburn/powerlevel9k
-    source ~/.local/share/zpm/plugins/powerlevel9k/powerlevel9k.zsh-theme
+    zpm load bhilburn/powerlevel9k
 
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
