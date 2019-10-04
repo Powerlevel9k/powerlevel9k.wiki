@@ -293,8 +293,15 @@ POWERLEVEL9K_STATUS_CROSS=true
 * Complete zshrc file can be found at my repo [dotfiles](https://github.com/sudhindrasajjal/dotfiles)
 
 ## Black7375's configuration:
-
+Have 4 themes.
+#### Powerline Theme
 ![BVZSH](https://i.imgur.com/043POEf.png)
+#### Powerline Single Theme
+![BVZSH-Powerline-Single](https://user-images.githubusercontent.com/25581533/66234908-d71a2100-e729-11e9-83d8-79fd08150728.png)
+#### Simple Theme
+![BVZSH-Simple](https://user-images.githubusercontent.com/25581533/55165124-306c2b00-51b0-11e9-9871-9ee998ed5bbd.png)
+#### Simple Single Theme
+![BVZSH-Simple-Single](https://user-images.githubusercontent.com/25581533/66234895-cff31300-e729-11e9-8d13-07212c736b89.png)
 
 * OS: Kubuntu 18.10
 * Terminal: Konsole
