@@ -26,15 +26,6 @@ color theme is a customized version of breeze.
 [ghostwheel theme](https://raw.githubusercontent.com/sevenfoxes/dotfiles/master/.theme)
 [ghostwheel zshrc](https://raw.githubusercontent.com/sevenfoxes/dotfiles/master/.zshrc)
 
-## Pure Power
-
-![Pure Power](https://raw.githubusercontent.com/romkatv/dotfiles-public/master/dotfiles/purepower.png)
-[Pure Power](https://github.com/romkatv/dotfiles-public/blob/master/.purepower) config will make your prompt sleek and functional. It works both with Powerlevel9k and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) (a 10-100 times faster drop-in replacement for Powerlevel9k).
-
-Pure Power doesn't require patched custom fonts. You can use it with the default system font.
-
-See [documentation and installation instructions](https://github.com/romkatv/dotfiles-public/blob/master/.purepower).
-
 ## P9KGT
 
 P9KGT is a theme tailored specifically for GNOME Terminal (and Tilix), designed to be at the same time easy to configure, minimalist and elegant. It can easily be configured for the GNOME Terminal's light or dark themes, and can use either light, dark or bright color schemes.
