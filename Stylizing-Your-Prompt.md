@@ -135,21 +135,21 @@ For these segments you still can modify the color to your needs by setting a var
 
 Segments with state are:
 
-| Segment        | States                                              |
-|----------------|-----------------------------------------------------|
-| battery        | `LOW`, `CHARGING`, `CHARGED`, `DISCONNECTED`        |
-| context        | `DEFAULT`, `ROOT`, `SUDO`, `REMOTE`, `REMOTE_SUDO`  |
-| dir            | `HOME`, `HOME_SUBFOLDER`, `DEFAULT`, `ETC`          |
-| dir_writable   | `FORBIDDEN`                                         |
-| disk_usage     | `NORMAL`, `WARNING`, `CRITICAL`                     |
-| host           | `LOCAL`, `REMOTE`                                   |
-| load           | `CRITICAL`, `WARNING`, `NORMAL`                     |
-| rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`              |
-| status         | `ERROR`, `OK` (note: only, if verbose is not false) |
-| symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`              |
-| user           | `DEFAULT`, `SUDO`, `ROOT`                           |
-| vcs            | `CLEAN`, `UNTRACKED`, `MODIFIED`                    |
-| vi_mode        | `NORMAL`, `INSERT`, `VISUAL`                        |
+| Segment        | States                                                              |
+|----------------|---------------------------------------------------------------------|
+| battery        | `LOW`, `CHARGING`, `CHARGED`, `DISCONNECTED`                        |
+| context        | `DEFAULT`, `ROOT`, `SUDO`, `REMOTE`, `REMOTE_SUDO`                  |
+| dir            | `HOME`, `HOME_SUBFOLDER`, `DEFAULT`, `ETC`, `NOT_WRITABLE`          |
+| dir_writable   | `FORBIDDEN`                                                         |
+| disk_usage     | `NORMAL`, `WARNING`, `CRITICAL`                                     |
+| host           | `LOCAL`, `REMOTE`                                                   |
+| load           | `CRITICAL`, `WARNING`, `NORMAL`                                     |
+| rspec_stats    | `STATS_GOOD`, `STATS_AVG`, `STATS_BAD`                              |
+| status         | `ERROR`, `OK` (note: only, if verbose is not false)                 |
+| symfony2_tests | `TESTS_GOOD`, `TESTS_AVG`, `TESTS_BAD`                              |
+| user           | `DEFAULT`, `SUDO`, `ROOT`                                           |
+| vcs            | `CLEAN`, `UNTRACKED`, `MODIFIED`                                    |
+| vi_mode        | `NORMAL`, `INSERT`, `VISUAL`                                        |
 
 Example:
 ```zsh
