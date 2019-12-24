@@ -2238,7 +2238,7 @@ Terminal- ZSH running in VSCode's integrated terminal
 
 * OS is Ubuntu 19.10
 * Terminal is Oh-My-Zsh
-* Font is `Source Code Pro for Powerline (12pt)`.
+* Font is `SauceCodePro Nerd Font`.
 * Terminal background: #262335
 * Terminal font color: #FFFF5F
 
