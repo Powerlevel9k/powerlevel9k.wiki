@@ -217,6 +217,7 @@ Hope you enjoy, thanks!
 ## Sudhindra's config:
 
 ![Terminal](https://github.com/sudhindrasajjal/dotfiles/blob/9824e6f0658e1a9b2cd5cd7f84c85056012a2523/iterm.png)
+![Terminal2](https://github.com/sudhindrasajjal/dotfiles/raw/master/iterm2.png)
 
 * OS is MacOS
 * Terminal is iTerm2
