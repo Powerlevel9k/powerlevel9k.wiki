@@ -12,7 +12,7 @@ There are two steps to start using this theme:
     9. [Zgen Install](#option-6-install-for-zgen)
     10. [Antibody Install](#option-7-install-for-antibody)
     11. [ZPM Install](#option-8-install-for-zpm)
-    12. [ZIM Install](#option-9-install-for-zim)
+    12. [Zim Install](#option-9-install-for-zim)
 2. [Install a Powerline Font](#step-2-install-a-powerline-font)
     1. [Option 1: Install Powerline Fonts](#option-1-install-powerline-fonts)
     2. [Option 2: Use a Programmer Font](#option-2-use-a-programmer-font)
@@ -165,23 +165,11 @@ in your `~/.zshrc`:
 Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
-### Option 9: Install for ZIM
+### Option 9: Install for Zim
 
-To install this theme for use in ZIM, clone this repository into your
-[ZIM](https://github.com/Eriner/zim) `prompt/external-themes` directory.
+Add `zmodule bhilburn/powerlevel9k` to your `.zimrc` and run `zimfw install`.
 
-    $ git clone https://github.com/bhilburn/powerlevel9k.git ~/.zim/modules/prompt/external-themes/powerlevel9k
-    $ ln -s ~/.zim/modules/prompt/external-themes/powerlevel9k/powerlevel9k.zsh-theme ~/.zim/modules/prompt/functions/prompt_powerlevel9k_setup
-
-Add this at the beginning of your `~/.zshrc`:
-
-    POWERLEVEL9K_INSTALLATION_PATH=~/.zim/modules/prompt/external-themes/powerlevel9k/powerlevel9k.zsh-theme
-
-You then need to select this theme in your `~/.zimrc`:
-
-    zprompt_theme='powerlevel9k'
-
-Note that you should define any customizations at the top of your `.zshrc` just below `POWERLEVEL9K_INSTALLATION_PATH`
+Note that you should define any customizations at the top of your `.zshrc`
 (i.e. setting the `POWERLEVEL9K_*` variables) in your `.zshrc`.
 
 ## Step 2: Install a Powerline Font
