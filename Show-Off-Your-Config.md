@@ -2303,7 +2303,7 @@ source $ZSH/oh-my-zsh.sh
 source ~/.fonts/*.sh
 ```
 
-##isar's configuration:
+## isar's configuration:
 
 ![Terminal](https://i.imgur.com/BaGpGEf.png)
 
