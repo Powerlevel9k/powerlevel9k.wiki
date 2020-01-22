@@ -2308,11 +2308,11 @@ source ~/.fonts/*.sh
 ![Terminal](https://i.imgur.com/BaGpGEf.png)
 
 * Terminal: terminator
-* Font: mononokiki nerd font bold
+* Font: mononoki nerd font bold
 * OS: Linux Lite 4.6  
 
 .zshrc file:
-```
+```sh
 export ZSH="/home/isar/.oh-my-zsh"
 
 ZSH_THEME="powerlevel9k/powerlevel9k"
