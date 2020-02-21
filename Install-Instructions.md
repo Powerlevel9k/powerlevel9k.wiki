@@ -56,6 +56,16 @@ Then install `powerlevel9k` via brew
 
 `brew install powerlevel9k`
 
+```
+To load powerlevel9k in your zsh simply add the following line to your .zshrc:
+
+  source /usr/local/opt/powerlevel9k/powerlevel9k.zsh-theme
+
+Alternatively you can run this command to append the line to your .zshrc
+
+  echo "source /usr/local/opt/powerlevel9k/powerlevel9k.zsh-theme" >> ~/.zshrc
+```
+
 As an alternative you can also install a specific version (0.6.3 as an example)
 
 `brew install powerlevel9k@0.6.3`
