@@ -6,7 +6,7 @@
 
 * Terminal Konsole: [Photonica](https://store.kde.org/p/1364808/)
 
-`
+```
 #### Photonica Rainbow Dark
 
 ## General
@@ -93,4 +93,4 @@
 		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_THRESHOLD="#00C878"
 	# Show this many fractional digits. Zero means round to seconds.
 		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_PRECISION="#FAFAFA"
-`
+```
