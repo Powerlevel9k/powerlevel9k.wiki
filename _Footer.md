@@ -155,24 +155,7 @@
 	# Show duration of the last command if takes longer than this many seconds.
 		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_THRESHOLD="#00C878"
 	# Show this many fractional digits. Zero means round to seconds.
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_PRECISION="#FAFAFA"# 		typeset -g POWERLEVEL9K_TIME_FOREGROUND="#FAFAFA"
+		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_PRECISION="#FAFAFA"
 		typeset -g POWEREVEL9K_TIME_BACKGROUND="#28A0F5"
 
-## command_execution_time: duration of the last command
-	# Execution time color.
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_FOREGROUND="#FAFAFA"
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_BACKGROUND="#00C878"
-	# Show duration of the last command if takes longer than this many seconds.
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_THRESHOLD="#00C878"
-	# Show this many fractional digits. Zero means round to seconds.
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_PRECISION="#FAFAFA"LEVEL9K_TIME_BACKGROUND="#28A0F5"
-
-## command_execution_time: duration of the last command
-	# Execution time color.
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_FOREGROUND="#FAFAFA"
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_BACKGROUND="#00C878"
-	# Show duration of the last command if takes longer than this many seconds.
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_THRESHOLD="#00C878"
-	# Show this many fractional digits. Zero means round to seconds.
-		typeset -g POWERLEVEL9K_COMMAND_EXECUTION_TIME_PRECISION="#FAFAFA"
 ```
