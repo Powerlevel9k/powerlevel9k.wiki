@@ -1,4 +1,4 @@
-# Photonica Rain bow
+# Photonica Rainbow
 
 ![Screenshot](https://raw.githubusercontent.com/Photonico/Sync/master/Notes%20for%20ZSH/Screenshot%200.2.png?token=AEHMLH3YK33PU6GGNQF6E3C6POK4W)
 
