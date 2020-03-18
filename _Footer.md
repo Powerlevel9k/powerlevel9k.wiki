@@ -1,6 +1,6 @@
 # Photonica Rain bow
 
-![Screenshot](https://raw.githubusercontent.com/Photonico/Theme_Photonica/master/ZSH%3A%20Powerlevel/Screenshot%200.1.png)
+![Screenshot](https://raw.githubusercontent.com/Photonico/Sync/master/Notes%20for%20ZSH/Screenshot%200.2.png?token=AEHMLH3YK33PU6GGNQF6E3C6POK4W)
 
 * Monospaced Font: [Fira Comp](https://github.com/Photonico/Fira_Comp)
 
